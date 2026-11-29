@@ -1,0 +1,4 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Utils.cpp:18:10: fatal error: 'Lmcons.h' file not found
+   18 | #include "Lmcons.h"     // define UNLEN
+      |          ^~~~~~~~~~
+1 error generated.

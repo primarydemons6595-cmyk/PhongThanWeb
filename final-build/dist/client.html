@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phong Thần — Web (Emscripten)</title>
+<style>
+  body { font-family: sans-serif; margin: 12px; background: #1a1a1a; color: #ddd; }
+  #screen { background: #000; display: block; max-width: 100%; touch-action: none; }
+  #log { background: #111; color: #9c9; height: 180px; overflow: auto;
+         white-space: pre-wrap; font-size: 12px; padding: 6px; }
+  #status { margin: 6px 0; font-weight: bold; }
+  button, select { margin-right: 6px; }
+  /* Hidden soft-keyboard anchor: must stay INSIDE the viewport and
+     focusable -- a -9999px off-screen input makes Android Chrome refuse
+     to open the soft keyboard. 24x24 transparent at the corner is
+     invisible in practice but counts as a real editable field. */
+  #ime { position: fixed; left: 2px; bottom: 2px; width: 24px; height: 24px;
+         opacity: 0; border: 0; padding: 0; font-size: 16px; z-index: 5; }
+</style>
+</head>
+<body>
+<h3>Phong Thần — bản Web</h3>
+<div id="status">Đang khởi tạo…</div>
+<canvas id="screen" width="800" height="600" tabindex="0"></canvas>
+<div style="margin:8px 0">
+  <button id="btn-fullscreen" type="button">Toàn màn hình</button>
+  <label>Khung hiển thị:
+    <select id="sel-scale">
+      <option value="1">100%</option>
+      <option value="1.25">125%</option>
+      <option value="1.5">150%</option>
+      <option value="fit">Vừa cửa sổ</option>
+    </select>
+  </label>
+  <button id="btn-sync" type="button">Đồng bộ dữ liệu người dùng ngay</button>
+  <button id="btn-keyboard" type="button">⌨ Hiện bàn phím</button>
+</div>
+<input id="ime" type="text" autocomplete="off" autocorrect="off"
+       autocapitalize="none" spellcheck="false" aria-hidden="true">
+<pre id="log"></pre>
+
+<script>
+window.__ptwPhase = 'shell-start';
+window.__ptwHb = 0;
+setInterval(function () {
+  window.__ptwHb++;
+  document.title = 'PTW ' + window.__ptwPhase + ' hb=' + window.__ptwHb +
+    ' frames=' + (window.__ptwFrames || 0) + ' f=' + (window.__ptwLastFile || '');
+}, 500);
+</script>
+<script>
+'use strict';
+// ---------------------------------------------------------------------------
+// Phong Than web shell (phase B). Data layout next to this file:
+//   client.js / client.wasm  -- Emscripten output (phase E)
+//   data/                    -- loose game tree + game-manifest.json
+//                               + game-hotlist.json (step 5 tools)
+// Verification hooks: window.__ptwLog, window.__ptwInputQueue,
+// window.__ptwFrames / __ptwLastPresent / __ptwAccessLog (ptweb-library.js).
+// ---------------------------------------------------------------------------
+window.__ptwLog = [];
+window.__ptwInputQueue = [];
+window.__ptwAccessLog = window.__ptwAccessLog || [];
+window.__ptwDataBase = 'data/';
+
+var logEl = document.getElementById('log');
+var statusEl = document.getElementById('status');
+function ptwLog(line) {
+  try { navigator.sendBeacon('/__log', String(line)); } catch (e) {}
+  window.__ptwLog.push(line);
+  if (logEl) {
+    logEl.textContent += line + '\n';
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+}
+function ptwStatus(text) {
+  if (statusEl) statusEl.textContent = text;
+  window.__ptwStatus = text;
+}
+window.__ptwLogLine = ptwLog;
+window.__ptwSetStatus = ptwStatus;
+
+// --- IndexedDB userdata ('phongthan-web-userdata', store 'files') ----------
+var PTW_DB = 'phongthan-web-userdata';
+function ptwOpenDb() {
+  return new Promise(function (resolve, reject) {
+    var req = indexedDB.open(PTW_DB, 1);
+    req.onupgradeneeded = function () {
+      req.result.createObjectStore('files', { keyPath: 'path' });
+    };
+    req.onsuccess = function () { resolve(req.result); };
+    req.onerror = function () { reject(req.error); };
+  });
+}
+function ptwIdbGetAll() {
+  return ptwOpenDb().then(function (db) {
+    return new Promise(function (resolve, reject) {
+      var out = [];
+      var tx = db.transaction('files', 'readonly');
+      var cur = tx.objectStore('files').openCursor();
+      cur.onsuccess = function () {
+        var c = cur.result;
+        if (c) { out.push(c.value); c.continue(); } else { resolve(out); }
+      };
+      cur.onerror = function () { reject(cur.error); };
+    });
+  });
+}
+function ptwIdbPut(path, bytes) {
+  return ptwOpenDb().then(function (db) {
+    return new Promise(function (resolve, reject) {
+      var tx = db.transaction('files', 'readwrite');
+      tx.objectStore('files').put({ path: path, data: bytes });
+      tx.oncomplete = resolve;
+      tx.onerror = function () { reject(tx.error); };
+    });
+  });
+}
+
+// Scan MEMFS for /config.ini (any case at root) and the UserData tree.
+function ptwCollectUserdata() {
+  var found = [];
+  if (typeof FS === 'undefined') return found;
+  function walk(dir) {
+    var names;
+    try { names = FS.readdir(dir); } catch (e) { return; }
+    names.forEach(function (name) {
+      if (name === '.' || name === '..') return;
+      var p = (dir === '/' ? '' : dir) + '/' + name;
+      var st;
+      try { st = FS.stat(p); } catch (e) { return; }
+      if (FS.isDir(st.mode)) { walk(p); }
+      else {
+        try { found.push({ path: p, data: FS.readFile(p) }); }
+        catch (e) { /* unreadable: skip */ }
+      }
+    });
+  }
+  var rootNames;
+  try { rootNames = FS.readdir('/'); } catch (e) { return found; }
+  rootNames.forEach(function (name) {
+    var lower = name.toLowerCase();
+    if (lower === 'config.ini') {
+      try { found.push({ path: '/' + name, data: FS.readFile('/' + name) }); }
+      catch (e) { /* skip */ }
+    } else if (lower === 'userdata') {
+      walk('/' + name);
+    }
+  });
+  return found;
+}
+var ptwSyncBusy = false;
+function ptwSyncUserdata(reason) {
+  if (ptwSyncBusy || typeof FS === 'undefined') return Promise.resolve(0);
+  ptwSyncBusy = true;
+  var files = ptwCollectUserdata();
+  var chain = Promise.resolve();
+  files.forEach(function (f) {
+    chain = chain.then(function () { return ptwIdbPut(f.path, f.data); });
+  });
+  return chain.then(function () {
+    ptwSyncBusy = false;
+    if (files.length) {
+      ptwLog('[shell] Đã đồng bộ ' + files.length +
+             ' file userdata xuống IndexedDB (' + reason + ')');
+    }
+    return files.length;
+  }).catch(function (err) {
+    ptwSyncBusy = false;
+    ptwLog('[shell] Lỗi đồng bộ userdata: ' + err);
+    return 0;
+  });
+}
+window.__ptwSyncUserdata = ptwSyncUserdata;
+
+// --- Preload: userdata (IndexedDB) + manifest/hotlist files into MEMFS -----
+function ptwFetchJson(url) {
+  return fetch(url).then(function (r) {
+    if (!r.ok) throw new Error(url + ' -> HTTP ' + r.status);
+    return r.json();
+  });
+}
+function ptwWriteMemfs(path, bytes) {
+    var slash = path.lastIndexOf('/');
+    if (slash > 0) {
+      var dir = '';
+      path.substring(0, slash).split('/').forEach(function (part) {
+        if (!part) return;
+        dir += '/' + part;
+        try { FS.mkdir(dir); } catch (e) { /* exists */ }
+      });
+    }
+    FS.writeFile('/' + path, bytes);
+    // The game's own non-Win32 open path lowercases the whole path before
+    // fopen (KFile::Open), so mirror a fully-lowercased copy too.
+    try {
+      var lp = path.toLowerCase();
+      var lslash = lp.lastIndexOf('/');
+      if (lslash > 0) {
+        var ldir = '';
+        lp.substring(0, lslash).split('/').forEach(function (part) {
+          if (!part) return;
+          ldir += '/' + part;
+          try { FS.mkdir(ldir); } catch (e) { /* exists */ }
+        });
+      }
+      try { FS.symlink('/' + path, '/' + lp); }
+      catch (e2) { FS.writeFile('/' + lp, bytes); }
+    } catch (e) {}
+    // PtWeb packaging fix: the game opens many files with Windows-style
+    // backslash paths (e.g. "\\config.ini", "UI\\ErrorMsg.ini"). MEMFS
+    // treats a backslash path as one flat filename, so mirror every file
+    // under its backslash name at the MEMFS root as well.
+    try {
+      var bs = path.replace(/\//g, '\\');
+      var seg = bs.split('\\');
+      var up = seg.slice(); if (up.length) up[0] = up[0].toUpperCase();
+      var lbs = bs.toLowerCase();
+      var variants = [bs, '\\' + bs, up.join('\\'), '\\' + up.join('\\'),
+                      lbs, '\\' + lbs];
+      for (var vi = 0; vi < variants.length; vi++) {
+        try { FS.symlink('/' + path, '/' + variants[vi]); }
+        catch (e) {
+          try { FS.writeFile('/' + variants[vi], bytes); } catch (e2) {}
+        }
+      }
+    } catch (e) {}
+    window.__ptwAccessLog.push(path);
+}
+function ptwFetchToMemfs(path) {
+  window.__ptwLastFile = path;
+  return fetch(window.__ptwDataBase + path).then(function (r) {
+    if (!r.ok) throw new Error(path + ' -> HTTP ' + r.status);
+    return r.arrayBuffer();
+  }).then(function (buf) {
+    ptwWriteMemfs(path, new Uint8Array(buf));
+    return true;
+  });
+}
+
+// --- One-file preload bundle (PRELOAD-FIX) ----------------------------------
+// dist/data/ptw-bundle.bin packs every file the per-file preload would
+// fetch (same selection as make-bundle.js); the .gz twin is what we
+// actually download: ONE request instead of ~7.500. The raw bundle is
+// cached in IndexedDB ('phongthan-web-bundle') keyed by the meta id, so
+// later visits skip the download entirely. Any failure -> return false
+// and ptwPreload falls back to the original per-file chains.
+var PTW_BUNDLE_DB = 'phongthan-web-bundle';
+function ptwBundleOpenDb() {
+  return new Promise(function (resolve, reject) {
+    var req = indexedDB.open(PTW_BUNDLE_DB, 1);
+    req.onupgradeneeded = function () { req.result.createObjectStore('kv'); };
+    req.onsuccess = function () { resolve(req.result); };
+    req.onerror = function () { reject(req.error); };
+  });
+}
+function ptwBundleGet() {
+  return ptwBundleOpenDb().then(function (db) {
+    return new Promise(function (resolve) {
+      var req = db.transaction('kv', 'readonly').objectStore('kv').get('bundle');
+      req.onsuccess = function () { resolve(req.result || null); };
+      req.onerror = function () { resolve(null); };
+    });
+  }).catch(function () { return null; });
+}
+function ptwBundlePut(id, buf) {
+  return ptwBundleOpenDb().then(function (db) {
+    return new Promise(function (resolve) {
+      var tx = db.transaction('kv', 'readwrite');
+      tx.objectStore('kv').put({ id: id, data: buf }, 'bundle');
+      tx.oncomplete = resolve;
+      tx.onerror = function () { resolve(); };
+    });
+  }).catch(function () {});
+}
+function ptwBundleProgress(pct, note) {
+  window.__ptwPreloadPct = pct;
+  window.__ptwLastFile = 'bundle ' + pct + '%';
+  ptwStatus('Đang tải dữ liệu game (gói 1 file): ' + pct + '%' +
+            (note ? ' — ' + note : ''));
+}
+function ptwFetchWithProgress(url, total) {
+  return fetch(url).then(function (r) {
+    if (!r.ok) throw new Error(url + ' -> HTTP ' + r.status);
+    if (!r.body || !r.body.getReader) return r.arrayBuffer();
+    var reader = r.body.getReader();
+    var chunks = [], received = 0, lastPct = -1;
+    function pump() {
+      return reader.read().then(function (res) {
+        if (res.done) {
+          var out = new Uint8Array(received), off = 0;
+          chunks.forEach(function (c) { out.set(c, off); off += c.length; });
+          return out.buffer;
+        }
+        chunks.push(res.value);
+        received += res.value.length;
+        if (total > 0) {
+          var pct = Math.floor(received * 100 / total);
+          if (pct !== lastPct) { lastPct = pct; ptwBundleProgress(pct); }
+        }
+        return pump();
+      });
+    }
+    return pump();
+  });
+}
+function ptwApplyBundle(buf) {
+  var u8 = new Uint8Array(buf);
+  if (u8.length < 8 || u8[0] !== 0x50 || u8[1] !== 0x54 ||
+      u8[2] !== 0x57 || u8[3] !== 0x42) {
+    throw new Error('bundle: sai magic');
+  }
+  var dv = new DataView(buf);
+  var hlen = dv.getUint32(4, true);
+  var header = JSON.parse(new TextDecoder('utf-8')
+    .decode(new Uint8Array(buf, 8, hlen)));
+  var dataStart = 8 + hlen;
+  var files = header.files;
+  var i = 0;
+  ptwLog('[shell] [bundle] Bung gói: ' + files.length + ' file…');
+  function step() {
+    var t0 = Date.now();
+    while (i < files.length && Date.now() - t0 < 40) {
+      var f = files[i++];
+      try {
+        ptwWriteMemfs(f[0], new Uint8Array(buf, dataStart + f[1], f[2]));
+      } catch (e) { /* skip unreadable entry */ }
+    }
+    var pct = Math.floor(i * 100 / files.length);
+    window.__ptwPreloadPct = pct;
+    ptwStatus('Đang bung dữ liệu game vào bộ nhớ: ' + pct + '% (' +
+              i + '/' + files.length + ' file)');
+    if (i < files.length) return new Promise(function (res) {
+      setTimeout(function () { res(step()); }, 0);
+    });
+    ptwLog('[shell] [bundle] Tiền nạp MEMFS từ gói: ' + files.length +
+           ' file xong');
+    return null;
+  }
+  return Promise.resolve().then(step).then(function () { return files.length; });
+}
+function ptwTryBundle() {
+  window.__ptwPhase = 'preload-bundle';
+  return ptwFetchJson(window.__ptwDataBase + 'ptw-bundle.json')
+    .then(function (meta) {
+      return ptwBundleGet().then(function (cached) {
+        if (cached && cached.id === meta.id && cached.data) {
+          ptwLog('[shell] [bundle] Dùng gói đã lưu trong IndexedDB (' +
+                 meta.fileCount + ' file), không tải lại');
+          ptwBundleProgress(100, 'đã có trong máy');
+          return ptwApplyBundle(cached.data).then(function () { return true; });
+        }
+        var dl;
+        if (typeof DecompressionStream !== 'undefined') {
+          dl = ptwFetchWithProgress(window.__ptwDataBase + 'ptw-bundle.bin.gz',
+                                    meta.gzSize)
+            .then(function (gzBuf) {
+              ptwStatus('Đang giải nén gói dữ liệu…');
+              var stream = new Blob([gzBuf]).stream()
+                .pipeThrough(new DecompressionStream('gzip'));
+              return new Response(stream).arrayBuffer();
+            });
+        } else {
+          dl = ptwFetchWithProgress(window.__ptwDataBase + 'ptw-bundle.bin',
+                                    meta.binSize);
+        }
+        return dl.then(function (buf) {
+          if (buf.byteLength !== meta.binSize) {
+            throw new Error('bundle: kích thước ' + buf.byteLength +
+                            ' != meta ' + meta.binSize);
+          }
+          ptwBundlePut(meta.id, buf); // fire-and-forget cache write
+          return ptwApplyBundle(buf).then(function () { return true; });
+        });
+      });
+    })
+    .catch(function (err) {
+      ptwLog('[shell] [bundle] Không dùng được gói 1 file (' + err.message +
+             ') — quay về nạp từng file');
+      return false;
+    });
+}
+
+function ptwPreloadPerFileLegacy() {
+  return ptwFetchJson(window.__ptwDataBase + 'game-manifest.json')
+    .then(function (manifest) {
+      window.__ptwManifest = manifest;
+      var inManifest = {};
+      manifest.forEach(function (e) { inManifest[String(e[0]).toLowerCase()] = e[0]; });
+      var wanted = [];
+      ['config.ini', 'package.ini', 'loose_only.flag', 'loose_index.bin', 'serverlist.ini'].forEach(function (name) {
+        if (inManifest[name]) wanted.push(inManifest[name]);
+      });
+      return ptwFetchJson(window.__ptwDataBase + 'game-hotlist.json')
+        .then(function (hotlist) {
+          window.__ptwHotlist = hotlist;
+          var cap = 5000; // bản test E: nạp toàn bộ hotlist seed (1.309 file)
+          hotlist.forEach(function (entry) {
+            if (entry[1] === 1 && wanted.length < cap &&
+                wanted.indexOf(entry[0]) < 0) {
+              wanted.push(entry[0]);
+            }
+          });
+        })
+        .catch(function (err) {
+          ptwLog('[shell] Cảnh báo: không có game-hotlist.json (' + err.message +
+                 ') — chỉ nạp file khởi động tối thiểu');
+        })
+        .then(function () {
+          var chain = Promise.resolve();
+          var ok = 0, failed = 0;
+          wanted.forEach(function (path) {
+            chain = chain.then(function () {
+              return ptwFetchToMemfs(path).then(function () { ok++; })
+                .catch(function (err) {
+                  failed++;
+                  ptwLog('[shell] Cảnh báo: không nạp được ' + err.message);
+                });
+            });
+          });
+          return chain.then(function () {
+            // PtWeb packaging: preload the whole Ui/ config tree too --
+            // GameInit opens Ui ini files that are not in the hotlist seed.
+            var uiChain = Promise.resolve();
+            manifest.forEach(function (e) {
+              if (typeof e[1] === 'number' && /^Ui\//i.test(e[0]) &&
+                  wanted.indexOf(e[0]) < 0) {
+                uiChain = uiChain.then(function () {
+                  return ptwFetchToMemfs(e[0]).then(function () { ok++; })
+                    .catch(function () { failed++; });
+                });
+              }
+            });
+            return uiChain.then(function () {
+              // PtWeb packaging: CoreShell loads its data tables from
+              // settings/** at startup; preload the text configs too.
+              var sChain = Promise.resolve();
+              manifest.forEach(function (e) {
+                if (typeof e[1] === 'number' && /^settings\//i.test(e[0]) &&
+                    /\.(txt|ini|lua)$/i.test(e[0]) &&
+                    wanted.indexOf(e[0]) < 0) {
+                  sChain = sChain.then(function () {
+                    return ptwFetchToMemfs(e[0]).then(function () { ok++; })
+                      .catch(function () { failed++; });
+                  });
+                }
+              });
+              return sChain.then(function () {
+                // PtWeb packaging: the core enumerates the script/
+                // directory tree (opendir/readdir) to build the Lua
+                // registry -- preload every script file as a real
+                // MEMFS directory tree.
+                var scChain = Promise.resolve();
+                manifest.forEach(function (e) {
+                  if (typeof e[1] === 'number' && /^script\//i.test(e[0]) &&
+                      wanted.indexOf(e[0]) < 0) {
+                    scChain = scChain.then(function () {
+                      return ptwFetchToMemfs(e[0]).then(function () { ok++; })
+                        .catch(function () { failed++; });
+                    });
+                  }
+                });
+                return scChain.then(function () {
+                  // PtWeb packaging: login-flow artwork (pt_login,
+                  // PhongThan/Login, PhongThan/char, ui) -- small SPR
+                  // trees the login/server/role screens draw.
+                  var sprChain = Promise.resolve();
+                  manifest.forEach(function (e) {
+                    if (typeof e[1] === 'number' && /^spr\//i.test(e[0]) &&
+                        wanted.indexOf(e[0]) < 0) {
+                      sprChain = sprChain.then(function () {
+                        return ptwFetchToMemfs(e[0]).then(function () { ok++; })
+                          .catch(function () { failed++; });
+                      });
+                    }
+                  });
+                  return sprChain;
+                });
+              });
+            });
+          }).then(function () {
+            ptwLog('[shell] [v5-spr] Tiền nạp MEMFS: ' + ok + ' file xong, ' +
+                   failed + ' lỗi (bỏ qua)');
+          });
+        });
+    })
+    .catch(function (err) {
+      ptwLog('[shell] Cảnh báo: không đọc được game-manifest.json (' +
+             err.message + ') — game sẽ nạp file theo yêu cầu qua ptw_js_fetch_file');
+    });
+}
+function ptwPreload() {
+  var jobs = [];
+  // 1) Restore userdata first so the game sees saved config/characters.
+  jobs.push(ptwIdbGetAll().then(function (rows) {
+    rows.forEach(function (row) {
+      try {
+        var slash = row.path.lastIndexOf('/');
+        if (slash > 0) {
+          var dir = '';
+          row.path.substring(1, slash).split('/').forEach(function (part) {
+            if (!part) return;
+            dir += '/' + part;
+            try { FS.mkdir(dir); } catch (e) { /* exists */ }
+          });
+        }
+        FS.writeFile(row.path, row.data);
+      } catch (e) { ptwLog('[shell] Không nạp lại được ' + row.path + ': ' + e); }
+    });
+    if (rows.length) ptwLog('[shell] Đã nạp lại ' + rows.length + ' file userdata từ IndexedDB');
+  }).catch(function (err) {
+    ptwLog('[shell] Cảnh báo: không đọc được IndexedDB userdata: ' + err);
+  }));
+  // 2) Manifest + hotlist: preload boot files (whole-file hotlist entries,
+  //    capped) plus config.ini / package.ini when present in the manifest.
+  // 2b) Manifest first (ptweb-library needs window.__ptwManifest for
+  //     fetch-on-miss / size lookups), then the one-file bundle; the
+  //     original per-file chains run only as fallback.
+  jobs.push(ptwFetchJson(window.__ptwDataBase + 'game-manifest.json')
+    .then(function (manifest) { window.__ptwManifest = manifest; })
+    .catch(function () { /* manifest is optional in bundle mode */ })
+    .then(function () {
+      return ptwTryBundle().then(function (viaBundle) {
+        if (viaBundle) return;
+        return ptwPreloadPerFileLegacy();
+      });
+    }));
+  return Promise.all(jobs);
+}
+
+// --- Emscripten Module ------------------------------------------------------
+var canvasEl = document.getElementById('screen');
+var Module = {
+  canvas: canvasEl,
+  print: function (text) { ptwLog(text); },
+  printErr: function (text) { ptwLog('[err] ' + text); },
+  onRuntimeInitialized: function () {
+    ptwStatus('Đã chạy (runtime sẵn sàng)');
+    window.__ptwPhase='runtime-init'; ptwLog('[shell] onRuntimeInitialized');
+    setInterval(function () { ptwSyncUserdata('định kỳ'); }, 15000);
+  },
+  onExit: function () { ptwStatus('Đã thoát'); },
+  preRun: [function () {
+    window.__ptwPhase = 'preload';
+    Module.addRunDependency('ptw-preload');
+    ptwPreload().then(function () {
+      window.__ptwPhase = 'preload-done';
+      Module.removeRunDependency('ptw-preload');
+    }).catch(function (err) {
+      ptwLog('[shell] Cảnh báo tiền nạp: ' + err);
+      Module.removeRunDependency('ptw-preload');
+    });
+  }]
+};
+window.Module = Module;
+window.addEventListener('beforeunload', function () { ptwSyncUserdata('unload'); });
+document.addEventListener('visibilitychange', function () {
+  if (document.visibilityState === 'hidden') ptwSyncUserdata('tab ẩn');
+});
+
+// --- Input queue (temporary channel until the C++ input shim consumes it) ---
+function ptwPushInput(ev) {
+  window.__ptwInputQueue.push(ev);
+  if (window.__ptwInputQueue.length > 1024) window.__ptwInputQueue.shift();
+}
+function ptwCanvasPos(evt) {
+  var rect = canvasEl.getBoundingClientRect();
+  var sx = rect.width ? canvasEl.width / rect.width : 1;
+  var sy = rect.height ? canvasEl.height / rect.height : 1;
+  return { x: Math.round((evt.clientX - rect.left) * sx),
+           y: Math.round((evt.clientY - rect.top) * sy) };
+}
+// --- Soft-keyboard bridge (touch devices) ----------------------------------
+// The game only receives input through window.__ptwInputQueue. A physical
+// keyboard reaches it via window keydown, but Android/iOS soft keyboards
+// do not send usable key events: characters arrive as DOM 'input' /
+// 'compositionend' events on a focused editable element. So the hidden
+// #ime input is the keyboard anchor: tapping the canvas (or the explicit
+// keyboard button) focuses it, the OS keyboard opens, and everything the
+// user types there is forwarded into the same queue as {type:'text'}
+// (Backspace as key events). Two traps are handled here:
+//   * The canvas has tabindex=0, so the browser's default mousedown
+//     action would focus the CANVAS right after our handler and blur
+//     #ime again -> preventDefault on mousedown, and re-focus on
+//     pointerup/touchend (after the default action has settled).
+//   * Soft keyboards edit the field in batches (autocomplete/Gboard):
+//     diff the field value against the previous one instead of assuming
+//     one event == one char; a shrink means Backspace(s).
+var imeEl = document.getElementById('ime');
+var imeComposing = false;
+var imeLastValue = '';
+var imeEventCounter = 0; // bumped whenever the bridge forwards something;
+// lets the window keydown handler tell "keyboard edited the field"
+// (an 'input' event followed) apart from a bare keydown-only keyboard.
+function ptwFocusIme() {
+  if (!imeEl) return;
+  try { imeEl.focus({ preventScroll: true }); } catch (e) { imeEl.focus(); }
+}
+window.__ptwFocusIme = ptwFocusIme;
+function ptwPushBackspaces(n) {
+  for (var i = 0; i < n; i++) {
+    ptwPushInput({ type: 'keydown', key: 'Backspace', code: 'Backspace' });
+    ptwPushInput({ type: 'keyup', key: 'Backspace', code: 'Backspace' });
+  }
+}
+if (imeEl) {
+  imeEl.addEventListener('compositionstart', function () { imeComposing = true; });
+  imeEl.addEventListener('compositionend', function (evt) {
+    imeComposing = false;
+    imeEventCounter++;
+    if (evt.data) ptwPushInput({ type: 'text', text: evt.data });
+    imeLastValue = imeEl.value;
+  });
+  imeEl.addEventListener('input', function (evt) {
+    if (imeComposing) return;
+    imeEventCounter++;
+    var v = imeEl.value;
+    if (evt && evt.inputType === 'deleteContentBackward' && v === imeLastValue) {
+      ptwPushBackspaces(1); // keyboard deleted from an already-empty mirror
+    } else if (v.indexOf(imeLastValue) === 0) {
+      var add = v.substring(imeLastValue.length);
+      if (add) ptwPushInput({ type: 'text', text: add });
+    } else if (imeLastValue.indexOf(v) === 0) {
+      ptwPushBackspaces(imeLastValue.length - v.length);
+    } else if (v) {
+      ptwPushInput({ type: 'text', text: v }); // wholesale replace (rare)
+    }
+    imeLastValue = v;
+    if (v.length >= 32) { imeEl.value = ''; imeLastValue = ''; }
+  });
+}
+
+canvasEl.addEventListener('mousedown', function (evt) {
+  // Keep the browser from focusing the canvas itself (tabindex=0), which
+  // would blur #ime and kill the soft keyboard before it opens.
+  evt.preventDefault();
+  var p = ptwCanvasPos(evt);
+  ptwPushInput({ type: 'mousedown', x: p.x, y: p.y, button: evt.button });
+  ptwFocusIme();
+});
+canvasEl.addEventListener('touchend', function () { ptwFocusIme(); },
+                          { passive: true });
+canvasEl.addEventListener('pointerup', function () { ptwFocusIme(); });
+canvasEl.addEventListener('dblclick', function () { ptwFocusIme(); });
+canvasEl.addEventListener('mouseup', function (evt) {
+  var p = ptwCanvasPos(evt);
+  ptwPushInput({ type: 'mouseup', x: p.x, y: p.y, button: evt.button });
+});
+canvasEl.addEventListener('mousemove', function (evt) {
+  var p = ptwCanvasPos(evt);
+  ptwPushInput({ type: 'mousemove', x: p.x, y: p.y, button: evt.buttons });
+});
+window.addEventListener('keydown', function (evt) {
+  if (evt.key === 'Backspace' || evt.key === 'Tab') evt.preventDefault();
+  // While #ime has focus, character keys and Backspace normally edit
+  // THAT field and come back as 'input' events, which the soft-keyboard
+  // bridge forwards -- forwarding the raw keydown too would type every
+  // character twice and delete two characters per Backspace press.
+  // But a few keyboards send ONLY a bare keydown and never touch the
+  // field. Defer 60 ms: if no 'input' event followed (counter moved),
+  // the bridge already delivered it; if nothing followed, deliver the
+  // key press ourselves. (Enter/Tab/arrows never edit the field, so
+  // they always pass straight through below.)
+  if (imeEl && evt.target === imeEl &&
+      (evt.key === 'Backspace' || (evt.key && evt.key.length === 1))) {
+    var c0 = imeEventCounter, k0 = evt.key, cd0 = evt.code;
+    setTimeout(function () {
+      if (imeEventCounter === c0) {
+        ptwPushInput({ type: 'keydown', key: k0, code: cd0 });
+        ptwPushInput({ type: 'keyup', key: k0, code: cd0 });
+      }
+    }, 60);
+    return;
+  }
+  ptwPushInput({ type: 'keydown', key: evt.key, code: evt.code });
+});
+window.addEventListener('keyup', function (evt) {
+  if (imeEl && evt.target === imeEl &&
+      (evt.key === 'Backspace' || (evt.key && evt.key.length === 1))) return;
+  ptwPushInput({ type: 'keyup', key: evt.key, code: evt.code });
+});
+// (#ime 'input'/'compositionend' handlers live in the soft-keyboard
+// bridge above; the old push-whole-value handler was removed -- it
+// double-sent text once the diff-based bridge was added.)
+
+// --- Smoke test (only with ?autotest=input): click the account field and
+// type a probe string through the same DOM events a user produces. -------
+if (/[?&]autotest=input/.test(location.search)) {
+  var atTries = 0;
+  var atIv = setInterval(function () {
+    atTries++;
+    if ((window.__ptwFrames || 0) > 3 || atTries > 300) {
+      clearInterval(atIv);
+      setTimeout(function () {
+        var rect = canvasEl.getBoundingClientRect();
+        function fireMouse(type, cx, cy) {
+          canvasEl.dispatchEvent(new MouseEvent(type, {
+            clientX: rect.left + cx * rect.width / canvasEl.width,
+            clientY: rect.top + cy * rect.height / canvasEl.height,
+            button: 0, bubbles: true }));
+        }
+        fireMouse('mousedown', 520, 335);
+        fireMouse('mouseup', 520, 335);
+        var s = 'testweb', i = 0;
+        var kiv = setInterval(function () {
+          if (i >= s.length) { clearInterval(kiv); return; }
+          var ch = s[i++];
+          window.dispatchEvent(new KeyboardEvent('keydown',
+            { key: ch, code: 'Key' + ch.toUpperCase(), bubbles: true }));
+          window.dispatchEvent(new KeyboardEvent('keyup',
+            { key: ch, code: 'Key' + ch.toUpperCase(), bubbles: true }));
+        }, 200);
+      }, 2000);
+    }
+  }, 500);
+}
+
+// --- Controls ---------------------------------------------------------------
+document.getElementById('btn-fullscreen').addEventListener('click', function () {
+  if (canvasEl.requestFullscreen) canvasEl.requestFullscreen();
+});
+document.getElementById('btn-sync').addEventListener('click', function () {
+  ptwSyncUserdata('thủ công');
+});
+document.getElementById('btn-keyboard').addEventListener('click', function () {
+  ptwFocusIme(); // direct click gesture: the most reliable way to make
+                 // Android/iOS show the soft keyboard
+});
+document.getElementById('sel-scale').addEventListener('change', function (evt) {
+  var v = evt.target.value;
+  if (v === 'fit') {
+    canvasEl.style.width = '100%';
+  } else {
+    canvasEl.style.width = (canvasEl.width * parseFloat(v)) + 'px';
+  }
+});
+ptwStatus('Đang chờ client.js (Emscripten)…');
+</script>
+<script async src="client.js"
+        onerror="ptwLog('[shell] Cảnh báo: chưa có client.js — file này do giai đoạn E (build wasm) tạo ra, đặt cùng thư mục với client.html'); ptwStatus('Chưa có client.js (chờ giai đoạn E)')"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+b-other-direct callsites= 6 files= 6
+b1-diag-log callsites= 91 files= 34
+c-tool-or-unused callsites= 5 files= 3
+b2-persistence-store callsites= 6 files= 3
+b3-test-harness callsites= 15 files= 8
+a-shim-layer callsites= 10 files= 4
+total callsites 133
+b-other list:
+  GameClient/Ui/UiShell.cpp:132:    HANDLE	hFile = CreateFile(pszFile, GENERIC_READ, 0, NULL,
+  Core/Src/P2BlueDropRuntime.h:32: State& s=Data();FILE* f=fopen(NativeDropRelease::BluePath(),"rb");std::string bytes;
+  Engine/Src/PtRelease.h:37:inline FILE* PtLocalFopen(const char* path,const char* mode){FILE* stream=NULL;if(PtReleaseOpenVirtual(path,mode,&stream))return stream;return fopen(PtReleaseQuietPath(path)?"NUL":path,mode);}
+  GameClient/CCR32C.h:26:        if ((fSource = fopen(sFileName, "rb")) == NULL) {
+  Engine/Src/KScanDir.cpp:45:	m_pFile = fopen(lpOutFile, "wb");
+  Core/Src/KObjSet.cpp:650:    SubWorld[world].m_Region[old.m_nRegionIdx].RemoveObj(n);ObjSet.Remove(n);FILE* audit=fopen("treasury-object-variants.tsv","ab");if(audit){fprintf(audit,"%d\t%d\t%d\t%d\t%d\n",world,1,2,placed.Pos.x,placed.Pos.y);fclose(audit);}

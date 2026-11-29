@@ -1,0 +1,5 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/Rainbow.cpp:10:14: error: expected ';' after top level declarator
+   10 | BOOL APIENTRY DllMain( HANDLE hModule, 
+      |              ^
+      |              ;
+1 error generated.

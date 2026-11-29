@@ -1,0 +1,36 @@
+navigated, waiting 150000ms of real time...
+=== PAGE STATE ===
+{
+ "frames": 0,
+ "lastPresent": null,
+ "accessCount": 294,
+ "accessTail": [
+  "settings/item/001/rangeweapon.txt",
+  "settings/item/001/ring.txt",
+  "settings/item/001/shu_shi_kui_jia_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/shu_shi_pi_feng_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/shu_shi_tou_kui_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/shu_shi_wu_qi_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/shu_shi_xie_zi_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/shu_shi_yao_dai_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/signet.txt",
+  "settings/item/001/skillbook.txt",
+  "settings/item/001/yi_ren_kui_jia_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yi_ren_pi_feng_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yi_ren_tou_kui_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yi_ren_wu_qi_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yi_ren_xie_zi_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yi_ren_yao_dai_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yin_zhuan_qiang_hua_cheng_chang_shu_zhi_biao.txt",
+  "settings/item/001/yu_shi_kui_jia_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yu_shi_pi_feng_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yu_shi_tou_kui_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yu_shi_wu_qi_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yu_shi_xie_zi_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/yu_shi_yao_dai_sheng_ji_shu_zhi_biao.txt",
+  "settings/item/001/zhuang_bei_dian_lan_fu_jia_kuo_zhan_shu_xing_biao.txt",
+  "settings/item/001/zhuang_bei_dian_lan_fu_jia_shu_xing_biao.txt"
+ ],
+ "logTail": "[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n"
+}
+=== console lines seen: 0 ===

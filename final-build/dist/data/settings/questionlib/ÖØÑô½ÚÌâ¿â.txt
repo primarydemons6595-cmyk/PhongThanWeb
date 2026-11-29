@@ -1,0 +1,37 @@
+ĞòºÅ	Ñ¡Ïî¸öÊı	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	´ğ°¸ĞòºÅ
+1	4	#Kim nhËt ®¨ng cao t«n töu lı	#ChØ thŞ ®­¬ng thêi dÜ vâng nhiªn	#BÊt tri n¨ng h÷u cóc hoa v«	#BÊt tËn tr­êng giang cæn cæn lai	#§µo hoa l­u thñy quyÕt ng­ ph×	2
+2	4	#Cöu nguyÖt cöu nhËt väng h­¬ng ®µi	#Trang sinh hiÓu méng mª hå ®iÖp	#Hång qu©n bÊt ph¹ viÔn chinh nan	#Tha tŞch tha h­¬ng tèng kh¸ch b«i	#Thiªn h¹ thïy nh©n bÊt thøc qu©n	3
+3	4	#Long sa truyÒn v·ng sù	#§¹i tuyÕt m·n cung ®ao	#HËn biÖt ®iÓu kinh t©m	#Cóc töu ®èi kim thu	#Cöu cöu thŞ thiªn tr­êng	3
+4	4	#TrÇn thÕ nan phïng khai khÈu tiÕu	#B¸ch v¹n hïng s­ qu¸ ®¹i giang	#NhËt mé h­¬ng quan hµ xø thŞ	#B¹ch v©n thiªn t¸i kh«ng du du	#Cóc hoa tu th¸p m·n ®Çu quy	4
+5	4	#Cöu nhËt s¬n t¨ng viÖn	#§«ng li cóc d· hoµng	#C¶m thêi hoa tiÔn lÖ	#H¶i th­îng sinh minh nguyÖt	#NguyÖt sung ®¹i giang l­u	1
+6	4	#§¨ng cao vÊn cæ sù	#Xø xø v¨n ®Ò ®iÓu	#Dôc trïng thiªn lı môc	#T¸i töu pháng ­u nh©n	#V©n th©m bÊt tri xø	3
+7	4	#§éc t¹i dŞ h­¬ng vi dŞ kh¸ch	#Thö t×nh kh¶ ®·i thµnh truy øc	#V« biªn l¹c méc tiªu tiªu h¹	#Hoa kİnh bÊt t»ng duyªn kh¸ch t¶o	#Mçi phïng giai tiÕt béi t­ th©n	4
+8	4	#Th¶ dôc cËn tÇm Bµnh Tr¹ch tÓ	#V­¬ng s­ b¾c ®Şnh trung nguyªn nhËt	#M¹c sÇu tiÒn lé v« tri kû	#§µo nhiªn céng tóy cóc hoa b«i	#ChØ thŞ ®­¬ng thêi dÜ vâng nhiªn	3
+9	4	#Tam t¸i trïng d­¬ng cóc	#§ª ®Çu t­ cè h­¬ng	#Khai thêi bÊt t¹i gia	#H¶i th­îng sinh minh nguyÖt	#B¶ töu vÊn thanh thiªn 	1
+10	4	#ThiÒm tiÒn cam cóc di thêi v·n	#NhËt chiÕu h­¬ng l« sinh tö yªn	#Thanh nhôy trïng d­¬ng bÊt kham trİch	#Bång m«n kim thñy vi qu©n khai	#Gia tÕ v« vong c¸o n·i «ng	2
+11	4	#ThŞ tiÕt ®«ng li cóc	#H¶i néi tån tri kû	#Dôc trïng thiªn lı môc	#Tinh thïy b×nh d· kho¸t	#Ph©n phÖ vi thïy tó	4
+12	4	#Cang väng t«n trung cóc hoa töu	#¢n cÇn n¨ng ®¾c kû håi c«	#B¹ch v©n thiªn t¸i kh«ng du du	#§µo hoa l­u thñy quyÕt ng­ ph×	#NhÊt chi hång h¹nh xuÊt t­êng lai	1
+13	4	#Kh¾c t¸c thï du tiÕt	#§éc c©u hµn giang tuyÕt	#Thiªn nhai nh­îc tØ l©n	#T×nh sinh t¹o hãa gian	#Thiªn nhai céng thö thêi	3
+14	4	#M·n c¸i hµ ®iªu thóy	#Viªn hoa cóc t¶n hoµng	#§éc c©u hµn giang tuyÕt	#Thiªn nhai nh­îc tØ l©n	#NguyÖt sung ®¹i giang l­u	1
+15	4	#M¹c ng«n hoµng cóc hoa khai v·n	#Thiªn h¹ thïy nh©n bÊt thøc qu©n	#§éc chiÕm t«n tiÒn nhÊt nhËt hoan	#Bång m«n kim thñy vi qu©n khai	#ChØ thŞ ®­¬ng thêi dÜ vâng nhiªn	2
+16	4	#ThŞ thêi trïng d­¬ng hËu	#Cö ®Çu väng minh nguyÖt	#Cao s¬n th­îng ngò thiªn	#Thiªn khİ kho¸ng thanh tiªu	#Xø xø v¨n ®Ò ®iÓu	3
+17	4	#M·n viªn hoa cóc uÊt kim hoµng	#Thiªn h¹ thïy nh©n bÊt thøc qu©n	#NhËt mé h­¬ng quan hµ xø thŞ	#Väng ®Õ xu©n t©m th¸c ®ç quyªn	#Trung h÷u c« tïng s¾c tù s­¬ng	4
+18	4	#§¨ng cao kim tŞch sù	#ThËp niªn ma nhÊt kiÕm	#Tinh thïy b×nh d· kho¸t	#Cöu cöu thŞ thiªn tr­êng	#Tïng h¹ vÊn ®ång tö	3
+19	4	#Tù tßng cöu nguyÖt tr× trai giíi	#Hoµnh kh¸n thµnh lÜnh tr¾c thµnh phong	#ChØ duyªn th©n t¹i thö s¬n trung	#BÊt tËn tr­êng giang cæn cæn lai	#BÊt tóy trïng d­¬ng thËp ngò niªn	4
+20	4	#V©n méc s¬ hoµng thu m·n xuyªn	#ChØ thŞ ®­¬ng thêi dÜ vâng nhiªn	#V¹n thñy thiªn s¬n chØ ®¼ng nhµn	#Thï du phong lı nhÊt t«n tiÒn	#Trang sinh hiÓu méng mª hå ®iÖp	3
+21	4	#V« diÔm v« yªu biÖt h÷u h­¬ng	#Mçi phïng giai tiÕt béi t­ th©n	#T¶i ®a bÊt vi ®·i trïng d­¬ng	#V­¬ng s­ b¾c ®Şnh trung nguyªn nhËt	#Thiªn h¹ thïy nh©n bÊt thøc qu©n	2
+22	4	#BÖnh töu kiªn tõ khëi tŞch xu©n	#Giang hå d¹ vò thËp niªn ®¨ng	#Trang sinh hiÓu méng mª hå ®iÖp	#Cóc hoa kh«ng b¹n thñy biªn th©n	#Tr©m ch©u tr¾c b¹n thiªn phµm qu¸	3
+23	4	#V·n lai cao h­ng tËn	#Dôc trïng thiªn lı môc	#Dao ®·ng cóc hoa kú	#V©n th©m bÊt tri xø	#Thiªn nhai nh­îc tØ l©n	2
+24	4	#Yªn vu liÔm minh s¾c	#H¶i néi tån tri kû	#Xø xø v¨n ®Ò ®iÓu	#Canh th­îng nhÊt tÇng l©u	#S­¬ng cóc ph¸t hµn chi	4
+25	4	#BÊt kiÕn b¹ch y lai tèng töu	#§·n lÖnh hoµng cóc tù khai hoa	#Phi l­u trùc h¸ tam thiªn xİch	#Nghi thŞ ng©n hµ l¹c cöu thiªn	#Thö t×nh kh¶ ®·i thµnh truy øc	1
+26	4	#§·i ®¸o trïng d­¬ng nhËt	#Hoµn lai tùu cóc hoa	#Thiªn nhai nh­îc tØ l©n	#Thiªn s¬n ®iÓu phi tËn	#Minh nguyÖt kû thêi h÷u	1
+27	4	#Cöu nguyÖt cöu nhËt ®iÓu s¬n xuyªn	#Quy t©m väng cao tİch phong yªn	#T©y t¸i s¬n tiÒn b¹ch lé phi	#Yªn ba giang th­îng sö nh©n sÇu	#Hoµng h¹c nhÊt khø bÊt phôc ph¶n	1
+28	4	#S¬ cöu vŞ thµnh tuÇn	#Trïng d­¬ng tøc thö c¶nh	#Kim nhËt kû chi khai	#Cö ®Çu väng minh nguyÖt	#Xu©n miªn bÊt gi¸c hiÓu	1
+29	4	#Cöu nhËt trïng d­¬ng sè	#B¶ töu vÊn thanh thiªn 	#Tam thu v¹n thùc thµnh	#§ª ®Çu t­ cè h­¬ng	#§¹i tuyÕt m·n cung ®ao	2
+30	4	#V·n tiÕt hoan trïng cöu	#Thiªn khİ kho¸ng thanh tiªu	#Cao s¬n th­îng ngò thiªn	#Khai thêi bÊt t¹i gia	#Thiªn nhai céng thö thêi	2
+31	4	#Dao tri huynh ®Ö ®¨ng cao xø	#M¹c sÇu tiÒn lé v« tri kû	#BiÕn th¸p thï du thiÓu nhÊt nh©n	#Hoµng h¹c nhÊt khø bÊt phôc ph¶n	#Yªn ba giang th­îng sö nh©n sÇu	2
+32	4	#Tr­êng lai phïng cöu nhËt	#Nan d÷ cóc hoa biÖt	#Ph©n phÖ vi thïy tó	#V©n th©m bÊt tri xø	#Cao s¬n th­îng ngò thiªn	1
+33	4	#Hoµng hoa tö cóc bµng li l¹c	#NhÊt hµng b¹ch lé th­îng thanh thiªn	#V¹n thñy thiªn s¬n chØ ®¼ng nhµn	#Trİch cóc phiÕm töu ¸i ph­¬ng t©n	#B¹ch v©n thiªn t¸i kh«ng du du	3
+34	4	#T­¬ng t­ chØ bµng hoa biªn lËp	#ChØ duyªn th©n t¹i thö s¬n trung	#Giang hå d¹ vò thËp niªn ®¨ng	#TËn nhËt ng©m qu©n vŞnh cóc thi	#NhËt chiÕu h­¬ng l« sinh tö yªn	3
+35	4	#Nghiªn s¬n li h¹ cóc	#C¶m thêi hoa tiÔn lÖ	#Kim nhËt kû chi khai	#Thiªn s¬n ®iÓu phi tËn	#Hoµng hµ nhËp h¶i l­u	2
+36	4	#NgÉu ngé nhuËn thu trïng d­¬ng nhËt	#Nghi thŞ ng©n hµ l¹c cöu thiªn	#§«ng li ®éc ch­íc nhÊt ®µo nhiªn	#Tr©m ch©u tr¾c b¹n thiªn phµm qu¸	#Trang sinh hiÓu méng mª hå ®iÖp	2

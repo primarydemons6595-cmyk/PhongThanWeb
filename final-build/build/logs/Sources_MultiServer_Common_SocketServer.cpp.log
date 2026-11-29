@@ -1,0 +1,39 @@
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketServer.cpp:6:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SystemInfo.h:33:28: error: expected class name
+   33 | class CSystemInfo : public SYSTEM_INFO 
+      |                            ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SystemInfo.h:39:3: error: no member named 'GetSystemInfo' in the global namespace; did you mean 'CSystemInfo'?
+   39 |                 ::GetSystemInfo(this); 
+      |                 ^ ~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SystemInfo.h:33:7: note: 'CSystemInfo' declared here
+   33 | class CSystemInfo : public SYSTEM_INFO 
+      |       ^
+   34 | {
+   35 | public:
+   36 |         
+   37 |         CSystemInfo()
+   38 |         { 
+   39 |                 ::GetSystemInfo(this); 
+      |                 ~~~~~~~~~~~~~~~
+      |                 CSystemInfo
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketServer.cpp:9:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/../heaven/serverstage.h:151:20: error: expected ';' at end of declaration list
+  151 |         }CLIENT_NODE, NEAR *PCLIENT_NODE, FAR *LPCLIENT_NODE;
+      |                           ^
+      |                           ;
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/../heaven/serverstage.h:153:28: error: unknown type name 'LPCLIENT_NODE'; did you mean 'CLIENT_NODE'?
+  153 |         typedef std::map< size_t, LPCLIENT_NODE > CLIENT_MANAGER;
+      |                                   ^~~~~~~~~~~~~
+      |                                   CLIENT_NODE
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/../heaven/serverstage.h:151:3: note: 'CLIENT_NODE' declared here
+  151 |         }CLIENT_NODE, NEAR *PCLIENT_NODE, FAR *LPCLIENT_NODE;
+      |          ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/../heaven/serverstage.h:206:20: error: unknown type name 'LPCLIENT_NODE'; did you mean 'CLIENT_NODE'?
+  206 |         bool _SendDataEx( LPCLIENT_NODE pNode,
+      |                           ^~~~~~~~~~~~~
+      |                           CLIENT_NODE
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/../heaven/serverstage.h:151:3: note: 'CLIENT_NODE' declared here
+  151 |         }CLIENT_NODE, NEAR *PCLIENT_NODE, FAR *LPCLIENT_NODE;
+      |          ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

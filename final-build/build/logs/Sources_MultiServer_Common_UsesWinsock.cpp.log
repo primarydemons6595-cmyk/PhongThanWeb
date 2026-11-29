@@ -1,0 +1,4 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/UsesWinsock.cpp:18:64: error: no member named 'WSAGetLastError' in the global namespace
+   18 |                 throw CWin32Exception( _T("CUsesWinsock::CUsesWinsock()"), ::WSAGetLastError() );
+      |                                                                              ^~~~~~~~~~~~~~~
+1 error generated.

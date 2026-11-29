@@ -1,0 +1,7 @@
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDrawDotFont.cpp:107:28: error: no member named 'm_pCanvas' in 'KCanvas'
+  107 |         void* lpBuffer = pCanvas->m_pCanvas;// canvas buffer
+      |                          ~~~~~~~  ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDrawDotFont.cpp:108:25: error: no member named 'm_nPitch' in 'KCanvas'
+  108 |         long nPitch = pCanvas->m_nPitch;// canvas pitch
+      |                       ~~~~~~~  ^
+2 errors generated.

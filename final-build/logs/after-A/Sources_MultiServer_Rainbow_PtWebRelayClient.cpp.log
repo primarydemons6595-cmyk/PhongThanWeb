@@ -1,0 +1,18 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.cpp:7:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.h:73:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/Interface/IClient.h:12:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/Interface/RainbowInterface.h:19:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KWin32.h:322:10: error: use of undeclared identifier 'memcmp'
+  322 | { return memcmp(&a, &b, sizeof(GUID)) == 0; }
+      |          ^~~~~~
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.cpp:7:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.h:73:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/Interface/IClient.h:12:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/Interface/RainbowInterface.h:32:9: error: unknown type name 'VOID'
+   32 | typedef VOID ( CALLBACK *CALLBACK_CLIENT_EVENT )( 
+      |         ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.cpp:9:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Common/KSG_EncodeDecode.h:14:10: fatal error: 'crtdbg.h' file not found
+   14 | #include <crtdbg.h>
+      |          ^~~~~~~~~~
+3 errors generated.

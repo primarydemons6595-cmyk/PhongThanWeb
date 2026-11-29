@@ -1,0 +1,81 @@
+ĞòºÅ	Ñ¡Ïî¸öÊı	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	´ğ°¸ĞòºÅ
+1	4	#NhÊn Ctrl+Chuét ph¶i vµo tªn ng­êi kh¸c trªn thanh chat, sÏ kh«ng hiÖn néi dung nµo d­íi ®©y?	0	0	0	0	0
+2	4	#VËt phÈm tiÒn ®ång khi chØ cßn vµi ngµy n÷a hÕt h¹n, sÏ kh«ng thÓ b¸n ®Êu gi¸?	0	0	0	0	0
+3	4	#Tæ hîp phİm t¾t nµo më giao diÖn Icon biÓu c¶m?	0	0	0	0	0
+4	4	#Lo¹i nµo d­íi ®©y kh«ng thuéc néi dung b¶o hiÓm khi nh©n vËt ®¨ng nhËp?	0	0	0	0	0
+5	4	#Di Hån §¹i ph¸p-sau khi xin phĞp xong, ph¶i ®îi mÊy ngµy míi cã thÓ Di chuyÓn nh©n vËt?	0	0	0	0	0
+6	4	#Sau khi lÊy ®­îc täa ®é, sÏ tiÕn hµnh thao t¸c nµo d­íi ®©y?	0	0	0	0	0
+7	4	#Tæ hîp nµo d­íi ®©y më chøc n¨ng tù ®éng ®¸nh qu¸i?	0	0	0	0	0
+8	4	#Tæ hîp nµo d­íi ®©y më chøc n¨ng tù ®éng ®¸nh qu¸i b»ng chuét ph¶i?	0	0	0	0	0
+9	4	#Trong tr¹ng th¸i Ng©n bµi ®Êu gi¸, sÏ miÔn phİ lo¹i nµo d­íi ®©y?	0	0	0	0	0
+10	4	#Cã bao nhiªu ®¼ng cÊp ®Êu gi¸?	0	0	0	0	0
+11	4	#KÕt thóc thêi gian ®îi Di chuyÓn nh©n vËt, cÇn bao nhiªu l©u ®Ó hoµn tÊt ®ît chuyÓn cuèi cïng?	0	0	0	0	0
+12	4	#Ph­¬ng ¸n nµo d­íi ®©y, kh«ng thuéc chøc n¨ng tù ®éng ®¸nh qu¸i?	0	0	0	0	0
+13	4	#Ph­¬ng ¸n nµo d­íi ®©y, kh«ng thÓ th«ng qua chøc n¨ng tù t×m ®­êng?	0	0	0	0	0
+14	4	#Tæ hîp nµo më giao diÖn icon biÓu c¶m?	0	0	0	0	0
+15	4	#Ctrl+Chuét ph¶i vµo nh©n vËt, néi dung nµo kh«ng thuéc Giao diÖn?	0	0	0	0	0
+16	4	#Lóc bµy b¸n, cã thêi ®ång thêi bµy bao nhiªu vËt phÈm?	0	0	0	0	0
+17	4	#Tæ hîp nµo më giao diÖn phßng t¸n gÉu?	0	0	0	0	0
+18	4	#Néi dung nµo d­íi ®©y kh«ng xuÊt hiÖn trong nhËt kı ho¹t ®éng mçi ngµy?	0	0	0	0	0
+19	4	#Cã mÊy c¸ch ph©n phèi tæ ®éi nhÆt ®å?	0	0	0	0	0
+20	4	#Chøc n¨ng nµo cña thó nu«i cã thÓ gióp b¹n nh×n thÊy thanh m¸u cña ®èi ph­¬ng lóc PK?	0	0	0	0	0
+21	4	#Chøc n¨ng ®æi trang bŞ cã thÓ thiÕt kÕ ®­îc mÊy bé trang bŞ?	0	0	0	0	0
+22	4	#Lo¹i nµo d­íi ®©y kh«ng gióp thó nu«i t¨ng ®é c­êng tr¸ng?	0	0	0	0	0
+23	4	#Lo¹i nµo d­íi ®©y kh«ng gióp thó nu«i t¨ng trŞ Linh lùc?	0	0	0	0	0
+24	4	#Linh lùc cña thó nu«i ®¹t bao nhiªu míi më ®­îc chøc n¨ng Linh Nh·n Qu¸n Ch©n#	0	0	0	0	0
+25	4	#Chøc n¨ng ghi nhí nhÆt VËt phÈm cña thó nu«i lµ tæ hîp nµo d­íi ®©y?	0	0	0	0	0
+26	4	#C¸c vËt phÈm thu ®­îc th«ng qua chøc n¨ng nhÆt VËt phÈm cña thó nu«i, mãn nµo kh«ng ®­îc ghi nhí?	0	0	0	0	0
+27	4	#Chøc n¨ng håi phô Linh lùc cã t¸c dông chİnh lµ g×?	0	0	0	0	0
+28	4	#Chøc n¨ng Linh Long, ngoµi viÖc gióp Gi¸p SÜ ®æi buff, cßn t¸c dông gi n÷a?	0	0	0	0	0
+29	4	#Thó nu«i kh«ng thÓ biÕn th©n thµnh lo¹i nµo?	0	0	0	0	0
+30	4	#TiÕn hµnh xin phĞp b¶o hiÓm nh©n vËt ë NPC nµo?	0	0	0	0	0
+31	4	#Chøc n¨ng Linh Lung Táa ®Õn NPC nµo ®Ó xin phĞp?	0	0	0	0	0
+32	4	#Lóc tù ®éng ®¸nh qu¸i cã thÓ më cïng lóc bao nhiªu chøc n¨ng?	0	0	0	0	0
+33	4	#Phİm nµo më Kú Tr©n c¸c?	0	0	0	0	0
+34	4	#Phİm t¾t nµo më hµng trang?	0	0	0	0	0
+35	4	#Phİm t¾t nµo më giao diÖn thó nu«i?	0	0	0	0	0
+36	4	#Phİm t¾t nµo më giao diÖn x­ng hiÖu?	0	0	0	0	0
+37	4	#Giao diÖn xem tin tøc ®éng th¸i h¶o h÷u n»m ë ®©u?	0	0	0	0	0
+38	4	#Gãc cuèi d­íi thanh c«ng c¸o lµ tin tøc g×?	0	0	0	0	0
+39	4	#Giao diÖn giao h÷u kh«ng cã nót nµo d­íi ®©y?	0	0	0	0	0
+40	4	#Nót më list biÓu c¶m n»m ë ®©u trªn mµn h×nh?	0	0	0	0	0
+41	4	#Nót më phßng t¸n gÉu n»m ë ®©u trªn mµn h×nh?	0	0	0	0	0
+42	4	#Phe PK cã mÊy mµu s¾c?	0	0	0	0	0
+43	4	#Phİm t¾t nµo më giao diÖn hÖ thèng?	0	0	0	0	0
+44	4	#Phİm t¾t nµo më giao diÖn h¶o h÷u?	0	0	0	0	0
+45	4	#Phİm t¾t nµo chuyÓn kªnh t¸n gÉu xuèng gãc ph¶i mµn h×nh?	0	0	0	0	0
+46	4	#Phİm t¾t nµo më giao diÖn B¶o ®iÓn nhiÖm vô?	0	0	0	0	0
+47	4	#Trong « t×m kiÕm cña Kú Tr©n C¸c, nÕu nhËp 521 th× sÏ vµo giao diÖn nµo?	0	0	0	0	0
+48	4	#Nót KÌn nhá c¹nh Kªnh gÇn cã chøc n¨ng chñ yÕu lµ g×?	0	0	0	0	0
+49	4	#Giao diÖn hÖ thèng kh«ng cã nót chøc n¨ng nµo d­íi ®©y?	0	0	0	0	0
+50	4	#T©m H÷u Linh Tªlµ c¶nh giíi thø mÊy cña ®é th©n mËt h¶o h÷u?	0	0	0	0	0
+51	4	#TÇng thø 2 ®é th©n mËt H¶o h÷u lµ g×?	0	0	0	0	0
+52	4	#TÇng thø nhÊt ®é th©n mËt H¶o h÷u lµ g×?	0	0	0	0	0
+53	4	#TÇng thø 3 ®é th©n mËt H¶o h÷u lµ g×?	0	0	0	0	0
+54	4	#TÇng thø 4 ®é th©n mËt H¶o h÷u lµ g×?	0	0	0	0	0
+55	4	#Chİ §ång §¹o Hîplµ c¶nh giíi thø mÊy cña ®é th©n mËt h¶o h÷u?	0	0	0	0	0
+56	4	#Tæ hîp phİm nµo d­íi ®©y tra xem tin tøc bµy b¸n cña ng­êi kh¸c?	0	0	0	0	0
+57	4	#Mçi phßng chat cho phĞp ®èng thêi bao nhiªu ng­êi tham gia?	0	0	0	0	0
+58	4	#Lµm sao t¹o link täa ®é vŞ trİ cña m×nh?	0	0	0	0	0
+59	4	#Tæ hîp phİm nµo më chøc n¨ng tù ®éng uèng thuèc?	0	0	0	0	0
+60	4	#Tra xem trang bŞ cña ng­êi kh¸c, sÏ kh«ng thÓ ®­îc tin tøc nµo d­íi ®©y?	0	0	0	0	0
+61	4	#NhÊp chuét ph¶i vµo link nh©n vËt, sÏ kh«ng thÊy néi dung nµo d­íi ®©y?	0	0	0	0	0
+62	4	#NhÊp phİm nµo ®Ó më b¶n ®å nhá?	0	0	0	0	0
+63	4	#NhÊp phİm nµo ®Ó xem nhiÖm vô?	0	0	0	0	0
+64	4	#DŞ Nh©n khi sö dông chøc n¨ng Linh Long cña thó nu«i, chøc n¨ng nµo d­íi ®©y kh«ng tù ®éng ho¹t ®éng?	0	0	0	0	0
+65	4	#Nót t×m kiÕm trong Kú Tr©n C¸c, nhËp thø tù nµo sÏ trùc tiÕp hiÓn thŞ Sinh MÖnh Thanh Lé?	0	0	0	0	0
+66	4	#Nót t×m kiÕm trong giao diÖn ®Êu gi¸, nhËp thø tù nµo sÏ trùc tiÕp hiÓn thŞ Háa Linh?	0	0	0	0	0
+67	4	#B¶ng th«ng b¸o hiÓn thŞ néi dung nµo d­íi ®©y?	0	0	0	0	0
+68	4	#C¸c kü n¨ng nµo d­íi ®©y tù ®éng sö dông khi ®Æt bªn chuét ph¶i?	0	0	0	0	0
+69	4	#Khi b¸n hµng ®Êu gi¸, tæ hîp phİm nµo thiÕt lËp thêi gian dµi?	0	0	0	0	0
+70	4	#gi¸ tham kh¶o trong b¶ng ®Êu gi¸ duy tr× ®­îc mÊy tuÇn?	0	0	0	0	0
+71	4	#B¸n thµnh c«ng vËt phÈm ®Êu gi¸, lµm sao giao cho ng­êi mua?	0	0	0	0	0
+72	4	#Tin tøc nµo cña h¶o h÷u sÏ hiÖn trong Tin tøc ®éng th¸i?	0	0	0	0	0
+73	4	#NhÊp ph¶i vµo Thanh c«ng cô, vŞ trİ thø 8 bªn tr¸i lµ nót chøc n¨ng g×?	0	0	0	0	0
+74	4	#Tæ hîp nµo ®Ó ®æi trang bŞ?	0	0	0	0	0
+75	4	#ThÊt B¶o Phñ ch­a th¨ng cÊp, s¸t th­¬ng c¬ b¶n bao nhiªu ®iÓm?	0	0	0	0	0
+76	4	#ThiÕt kÕ chøc n¨ng NhÆt vËt phÈm cho thó nu«i, lo¹i nµo d­íi ®©y kh«ng cã?	0	0	0	0	0
+77	4	#Khi ®¨ng nhËp Game tõ mét IP kh¸c ®· thiÕt lËp, sÏ xuÊt hiÖn t×nh tr¹ng g×?	0	0	0	0	0
+78	4	#Cã bao nhiªu c¸ch b¶o hiÓm nh©n vËt?	0	0	0	0	0
+79	4	#Mçi khi t¨ng 1 cÊp ®Êu gi¸, thuÕ b¸n sÏ gi¶m ®i bao nhiªu?	0	0	0	0	0
+80	4	#VËt phÈm ®Êu gi¸ kh«ng thµnh c«ng, sÏ chuyÓn l¹i cho ng­êi b¸n b»ng c¸ch nµo?	0	0	0	0	0

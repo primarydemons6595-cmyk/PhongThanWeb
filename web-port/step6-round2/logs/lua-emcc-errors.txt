@@ -1,0 +1,10 @@
+== /tmp/lua-emcc/__LuaExtend_c.err
+./LuaExtend.c:9:10: fatal error: 'Lua.h' file not found
+    9 | #include "Lua.h"
+      |          ^~~~~~~
+1 error generated.
+== /tmp/lua-emcc/__ldo_c.err
+./ldo.c:388:5: error: assignment to cast is illegal, lvalue casts are not supported
+  388 |         if((FILE *)pFile  = fopen( "c:\\luaerror.txt", "wa" ))
+      |            ^~~~~~~~~~~~~  ~
+1 error generated.

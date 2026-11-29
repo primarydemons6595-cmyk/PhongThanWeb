@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="vi"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phong Thần — Web (Emscripten)</title>
+<style>
+  body { font-family: sans-serif; margin: 12px; background: #1a1a1a; color: #ddd; }
+  #screen { background: #000; display: block; max-width: 100%; touch-action: none; }
+  #log { background: #111; color: #9c9; height: 180px; overflow: auto;
+         white-space: pre-wrap; font-size: 12px; padding: 6px; }
+  #status { margin: 6px 0; font-weight: bold; }
+  button, select { margin-right: 6px; }
+  #ime { position: absolute; left: -9999px; top: 0; opacity: 0; }
+</style>
+</head>
+<body>
+<h3>Phong Thần — bản Web</h3>
+<div id="status">Đã chạy (runtime sẵn sàng)</div>
+<canvas id="screen" width="800" height="600" tabindex="0"></canvas>
+<div style="margin:8px 0">
+  <button id="btn-fullscreen" type="button">Toàn màn hình</button>
+  <label>Khung hiển thị:
+    <select id="sel-scale">
+      <option value="1">100%</option>
+      <option value="1.25">125%</option>
+      <option value="1.5">150%</option>
+      <option value="fit">Vừa cửa sổ</option>
+    </select>
+  </label>
+  <button id="btn-sync" type="button">Đồng bộ dữ liệu người dùng ngay</button>
+</div>
+<input id="ime" type="text" autocomplete="off" aria-hidden="true">
+<pre id="log">[err] still waiting on run dependencies:
+[err] dependency: ptw-preload
+[err] (end of list)
+[shell] Tiền nạp MEMFS: 1309 file xong, 0 lỗi (bỏ qua)
+[shell] onRuntimeInitialized
+[err] [ptweb] MessageBox: Loi chua biet (1)
+[shell] Đã đồng bộ 1 file userdata xuống IndexedDB (định kỳ)
+[shell] Đã đồng bộ 1 file userdata xuống IndexedDB (định kỳ)
+</pre>
+
+<script>
+'use strict';
+// ---------------------------------------------------------------------------
+// Phong Than web shell (phase B). Data layout next to this file:
+//   client.js / client.wasm  -- Emscripten output (phase E)
+//   data/                    -- loose game tree + game-manifest.json
+//                               + game-hotlist.json (step 5 tools)
+// Verification hooks: window.__ptwLog, window.__ptwInputQueue,
+// window.__ptwFrames / __ptwLastPresent / __ptwAccessLog (ptweb-library.js).
+// ---------------------------------------------------------------------------
+window.__ptwLog = [];
+window.__ptwInputQueue = [];
+window.__ptwAccessLog = window.__ptwAccessLog || [];
+window.__ptwDataBase = 'data/';
+
+var logEl = document.getElementById('log');
+var statusEl = document.getElementById('status');
+function ptwLog(line) {
+  window.__ptwLog.push(line);
+  if (logEl) {
+    logEl.textContent += line + '\n';
+    logEl.scrollTop = logEl.scrollHeight;
+  }
+}
+function ptwStatus(text) {
+  if (statusEl) statusEl.textContent = text;
+  window.__ptwStatus = text;
+}
+window.__ptwLogLine = ptwLog;
+window.__ptwSetStatus = ptwStatus;
+
+// --- IndexedDB userdata ('phongthan-web-userdata', store 'files') ----------
+var PTW_DB = 'phongthan-web-userdata';
+function ptwOpenDb() {
+  return new Promise(function (resolve, reject) {
+    var req = indexedDB.open(PTW_DB, 1);
+    req.onupgradeneeded = function () {
+      req.result.createObjectStore('files', { keyPath: 'path' });
+    };
+    req.onsuccess = function () { resolve(req.result); };
+    req.onerror = function () { reject(req.error); };
+  });
+}
+function ptwIdbGetAll() {
+  return ptwOpenDb().then(function (db) {
+    return new Promise(function (resolve, reject) {
+      var out = [];
+      var tx = db.transaction('files', 'readonly');
+      var cur = tx.objectStore('files').openCursor();
+      cur.onsuccess = function () {
+        var c = cur.result;
+        if (c) { out.push(c.value); c.continue(); } else { resolve(out); }
+      };
+      cur.onerror = function () { reject(cur.error); };
+    });
+  });
+}
+function ptwIdbPut(path, bytes) {
+  return ptwOpenDb().then(function (db) {
+    return new Promise(function (resolve, reject) {
+      var tx = db.transaction('files', 'readwrite');
+      tx.objectStore('files').put({ path: path, data: bytes });
+      tx.oncomplete = resolve;
+      tx.onerror = function () { reject(tx.error); };
+    });
+  });
+}
+
+// Scan MEMFS for /config.ini (any case at root) and the UserData tree.
+function ptwCollectUserdata() {
+  var found = [];
+  if (typeof FS === 'undefined') return found;
+  function walk(dir) {
+    var names;
+    try { names = FS.readdir(dir); } catch (e) { return; }
+    names.forEach(function (name) {
+      if (name === '.' || name === '..') return;
+      var p = (dir === '/' ? '' : dir) + '/' + name;
+      var st;
+      try { st = FS.stat(p); } catch (e) { return; }
+      if (FS.isDir(st.mode)) { walk(p); }
+      else {
+        try { found.push({ path: p, data: FS.readFile(p) }); }
+        catch (e) { /* unreadable: skip */ }
+      }
+    });
+  }
+  var rootNames;
+  try { rootNames = FS.readdir('/'); } catch (e) { return found; }
+  rootNames.forEach(function (name) {
+    var lower = name.toLowerCase();
+    if (lower === 'config.ini') {
+      try { found.push({ path: '/' + name, data: FS.readFile('/' + name) }); }
+      catch (e) { /* skip */ }
+    } else if (lower === 'userdata') {
+      walk('/' + name);
+    }
+  });
+  return found;
+}
+var ptwSyncBusy = false;
+function ptwSyncUserdata(reason) {
+  if (ptwSyncBusy || typeof FS === 'undefined') return Promise.resolve(0);
+  ptwSyncBusy = true;
+  var files = ptwCollectUserdata();
+  var chain = Promise.resolve();
+  files.forEach(function (f) {
+    chain = chain.then(function () { return ptwIdbPut(f.path, f.data); });
+  });
+  return chain.then(function () {
+    ptwSyncBusy = false;
+    if (files.length) {
+      ptwLog('[shell] Đã đồng bộ ' + files.length +
+             ' file userdata xuống IndexedDB (' + reason + ')');
+    }
+    return files.length;
+  }).catch(function (err) {
+    ptwSyncBusy = false;
+    ptwLog('[shell] Lỗi đồng bộ userdata: ' + err);
+    return 0;
+  });
+}
+window.__ptwSyncUserdata = ptwSyncUserdata;
+
+// --- Preload: userdata (IndexedDB) + manifest/hotlist files into MEMFS -----
+function ptwFetchJson(url) {
+  return fetch(url).then(function (r) {
+    if (!r.ok) throw new Error(url + ' -> HTTP ' + r.status);
+    return r.json();
+  });
+}
+function ptwFetchToMemfs(path) {
+  return fetch(window.__ptwDataBase + path).then(function (r) {
+    if (!r.ok) throw new Error(path + ' -> HTTP ' + r.status);
+    return r.arrayBuffer();
+  }).then(function (buf) {
+    var slash = path.lastIndexOf('/');
+    if (slash > 0) {
+      var dir = '';
+      path.substring(0, slash).split('/').forEach(function (part) {
+        if (!part) return;
+        dir += '/' + part;
+        try { FS.mkdir(dir); } catch (e) { /* exists */ }
+      });
+    }
+    FS.writeFile('/' + path, new Uint8Array(buf));
+    window.__ptwAccessLog.push(path);
+    return true;
+  });
+}
+function ptwPreload() {
+  var jobs = [];
+  // 1) Restore userdata first so the game sees saved config/characters.
+  jobs.push(ptwIdbGetAll().then(function (rows) {
+    rows.forEach(function (row) {
+      try {
+        var slash = row.path.lastIndexOf('/');
+        if (slash > 0) {
+          var dir = '';
+          row.path.substring(1, slash).split('/').forEach(function (part) {
+            if (!part) return;
+            dir += '/' + part;
+            try { FS.mkdir(dir); } catch (e) { /* exists */ }
+          });
+        }
+        FS.writeFile(row.path, row.data);
+      } catch (e) { ptwLog('[shell] Không nạp lại được ' + row.path + ': ' + e); }
+    });
+    if (rows.length) ptwLog('[shell] Đã nạp lại ' + rows.length + ' file userdata từ IndexedDB');
+  }).catch(function (err) {
+    ptwLog('[shell] Cảnh báo: không đọc được IndexedDB userdata: ' + err);
+  }));
+  // 2) Manifest + hotlist: preload boot files (whole-file hotlist entries,
+  //    capped) plus config.ini / package.ini when present in the manifest.
+  jobs.push(ptwFetchJson(window.__ptwDataBase + 'game-manifest.json')
+    .then(function (manifest) {
+      window.__ptwManifest = manifest;
+      var inManifest = {};
+      manifest.forEach(function (e) { inManifest[String(e[0]).toLowerCase()] = e[0]; });
+      var wanted = [];
+      ['config.ini', 'package.ini'].forEach(function (name) {
+        if (inManifest[name]) wanted.push(inManifest[name]);
+      });
+      return ptwFetchJson(window.__ptwDataBase + 'game-hotlist.json')
+        .then(function (hotlist) {
+          window.__ptwHotlist = hotlist;
+          var cap = 5000; // bản test E: nạp toàn bộ hotlist seed (1.309 file)
+          hotlist.forEach(function (entry) {
+            if (entry[1] === 1 && wanted.length < cap &&
+                wanted.indexOf(entry[0]) < 0) {
+              wanted.push(entry[0]);
+            }
+          });
+        })
+        .catch(function (err) {
+          ptwLog('[shell] Cảnh báo: không có game-hotlist.json (' + err.message +
+                 ') — chỉ nạp file khởi động tối thiểu');
+        })
+        .then(function () {
+          var chain = Promise.resolve();
+          var ok = 0, failed = 0;
+          wanted.forEach(function (path) {
+            chain = chain.then(function () {
+              return ptwFetchToMemfs(path).then(function () { ok++; })
+                .catch(function (err) {
+                  failed++;
+                  ptwLog('[shell] Cảnh báo: không nạp được ' + err.message);
+                });
+            });
+          });
+          return chain.then(function () {
+            ptwLog('[shell] Tiền nạp MEMFS: ' + ok + ' file xong, ' +
+                   failed + ' lỗi (bỏ qua)');
+          });
+        });
+    })
+    .catch(function (err) {
+      ptwLog('[shell] Cảnh báo: không đọc được game-manifest.json (' +
+             err.message + ') — game sẽ nạp file theo yêu cầu qua ptw_js_fetch_file');
+    }));
+  return Promise.all(jobs);
+}
+
+// --- Emscripten Module ------------------------------------------------------
+var canvasEl = document.getElementById('screen');
+var Module = {
+  canvas: canvasEl,
+  print: function (text) { ptwLog(text); },
+  printErr: function (text) { ptwLog('[err] ' + text); },
+  onRuntimeInitialized: function () {
+    ptwStatus('Đã chạy (runtime sẵn sàng)');
+    ptwLog('[shell] onRuntimeInitialized');
+    setInterval(function () { ptwSyncUserdata('định kỳ'); }, 15000);
+  },
+  onExit: function () { ptwStatus('Đã thoát'); },
+  preRun: [function () {
+    Module.addRunDependency('ptw-preload');
+    ptwPreload().then(function () {
+      Module.removeRunDependency('ptw-preload');
+    }).catch(function (err) {
+      ptwLog('[shell] Cảnh báo tiền nạp: ' + err);
+      Module.removeRunDependency('ptw-preload');
+    });
+  }]
+};
+window.Module = Module;
+window.addEventListener('beforeunload', function () { ptwSyncUserdata('unload'); });
+document.addEventListener('visibilitychange', function () {
+  if (document.visibilityState === 'hidden') ptwSyncUserdata('tab ẩn');
+});
+
+// --- Input queue (temporary channel until the C++ input shim consumes it) ---
+function ptwPushInput(ev) {
+  window.__ptwInputQueue.push(ev);
+  if (window.__ptwInputQueue.length > 1024) window.__ptwInputQueue.shift();
+}
+function ptwCanvasPos(evt) {
+  var rect = canvasEl.getBoundingClientRect();
+  var sx = rect.width ? canvasEl.width / rect.width : 1;
+  var sy = rect.height ? canvasEl.height / rect.height : 1;
+  return { x: Math.round((evt.clientX - rect.left) * sx),
+           y: Math.round((evt.clientY - rect.top) * sy) };
+}
+canvasEl.addEventListener('mousedown', function (evt) {
+  var p = ptwCanvasPos(evt);
+  ptwPushInput({ type: 'mousedown', x: p.x, y: p.y, button: evt.button });
+  var ime = document.getElementById('ime');
+  if (ime) ime.focus({ preventScroll: true });
+});
+canvasEl.addEventListener('mouseup', function (evt) {
+  var p = ptwCanvasPos(evt);
+  ptwPushInput({ type: 'mouseup', x: p.x, y: p.y, button: evt.button });
+});
+canvasEl.addEventListener('mousemove', function (evt) {
+  var p = ptwCanvasPos(evt);
+  ptwPushInput({ type: 'mousemove', x: p.x, y: p.y, button: evt.buttons });
+});
+window.addEventListener('keydown', function (evt) {
+  ptwPushInput({ type: 'keydown', key: evt.key, code: evt.code });
+});
+window.addEventListener('keyup', function (evt) {
+  ptwPushInput({ type: 'keyup', key: evt.key, code: evt.code });
+});
+var imeEl = document.getElementById('ime');
+if (imeEl) {
+  imeEl.addEventListener('input', function () {
+    if (imeEl.value) {
+      ptwPushInput({ type: 'text', text: imeEl.value });
+      imeEl.value = '';
+    }
+  });
+  imeEl.addEventListener('compositionend', function (evt) {
+    if (evt.data) ptwPushInput({ type: 'text', text: evt.data });
+  });
+}
+
+// --- Controls ---------------------------------------------------------------
+document.getElementById('btn-fullscreen').addEventListener('click', function () {
+  if (canvasEl.requestFullscreen) canvasEl.requestFullscreen();
+});
+document.getElementById('btn-sync').addEventListener('click', function () {
+  ptwSyncUserdata('thủ công');
+});
+document.getElementById('sel-scale').addEventListener('change', function (evt) {
+  var v = evt.target.value;
+  if (v === 'fit') {
+    canvasEl.style.width = '100%';
+  } else {
+    canvasEl.style.width = (canvasEl.width * parseFloat(v)) + 'px';
+  }
+});
+ptwStatus('Đang chờ client.js (Emscripten)…');
+</script>
+<script async="" src="client.js" onerror="ptwLog('[shell] Cảnh báo: chưa có client.js — file này do giai đoạn E (build wasm) tạo ra, đặt cùng thư mục với client.html'); ptwStatus('Chưa có client.js (chờ giai đoạn E)')"></script>
+
+
+</body></html>

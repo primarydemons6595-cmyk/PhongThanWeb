@@ -1,0 +1,2 @@
+wasm-ld: error: entry symbol not defined (pass --no-entry to suppress): rror-limit=0
+emcc: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_z1k_4uva.rsp.utf-8' failed (returned 1)

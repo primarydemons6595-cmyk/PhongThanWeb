@@ -1,0 +1,16 @@
+[ptweb] serving /home/hatch/workspace/phong-than-offline/web-port/final-build/dist on http://0.0.0.0:8931/client.html
+[relay] connect 160.30.200.169 5622
+[relay] connect 160.30.200.169 5622
+[supervisor] server exited rc=143 at 2026-11-29T14:12:37+00:00, restarting in 3s
+[ptweb] serving /home/hatch/workspace/phong-than-offline/web-port/final-build/dist on http://0.0.0.0:8931/client.html
+[relay] REJECT 160.30.200.169 5622
+[relay] REJECT 125.253.114.252 5622
+[relay] connect 127.0.0.1 5622
+[relay] tcp error connect ECONNREFUSED 127.0.0.1:5622
+[relay] connect 127.0.0.1 5622
+[relay] tcp error connect ECONNREFUSED 127.0.0.1:5622
+[relay] REJECT 160.30.200.169 5622
+[relay] connect 127.0.0.1 5622
+[relay] tcp error connect ECONNREFUSED 127.0.0.1:5622
+[relay] REJECT 160.30.200.169 5622
+[ptweb] serving /home/hatch/workspace/phong-than-offline/web-port/final-build/dist on http://0.0.0.0:8931/client.html

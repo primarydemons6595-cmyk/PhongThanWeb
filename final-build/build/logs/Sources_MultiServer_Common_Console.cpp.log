@@ -1,0 +1,17 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Console.cpp:14:4: error: unknown type name 'COORD'
+   14 |                         COORD coordScreen = { 0, 0 }; 
+      |                         ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Console.cpp:16:4: error: unknown type name 'CONSOLE_SCREEN_BUFFER_INFO'
+   16 |                         CONSOLE_SCREEN_BUFFER_INFO csbi;
+      |                         ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Console.cpp:19:24: error: no member named 'GetStdHandle' in the global namespace
+   19 |                         HANDLE hConsole = ::GetStdHandle( STD_OUTPUT_HANDLE ); 
+      |                                             ^~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Console.cpp:19:38: error: use of undeclared identifier 'STD_OUTPUT_HANDLE'
+   19 |                         HANDLE hConsole = ::GetStdHandle( STD_OUTPUT_HANDLE ); 
+      |                                                           ^~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Console.cpp:21:6: error: no member named 'GetConsoleScreenBufferInfo' in the global namespace
+   21 |                         ::GetConsoleScreenBufferInfo( hConsole, &csbi );
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~~
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

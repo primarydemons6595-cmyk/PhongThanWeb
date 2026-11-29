@@ -1,0 +1,21 @@
+[1129/141008.557512:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/141008.561174:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/141008.565336:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/141008.701586:WARNING:sandbox_linux.cc(430)] InitializeSandbox() called with multiple threads in process gpu-process.
+[1129/141008.708465:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1129/141011.544410:WARNING:proxy_config_service_linux.cc(96)] Proxy authentication parameters ignored, see bug 16709
+[1129/141011.556759:WARNING:proxy_config_service_linux.cc(96)] Proxy authentication parameters ignored, see bug 16709
+
+DevTools listening on ws://127.0.0.1:9222/devtools/browser/56507614-39b3-491a-8889-9cd6606496cf
+[1129/141011.600664:WARNING:bluez_dbus_manager.cc(234)] Floss manager service not available, cannot set Floss enable/disable.
+[1129/141112.245683:INFO:CONSOLE(5483)] "[ptw-present] first frame 1024x768 pitch=2048 fmt=555 buf=47501288 nonzeroSamples=0", source: http://127.0.0.1:8931/client.js (5483)
+[1129/141112.308908:ERROR:gles2_cmd_decoder_passthrough.cc(1053)] [GroupMarkerNotSet(crbug.com/242999)!:A0301C007C360000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+[1129/141112.314717:ERROR:cmd_buffer_helper.cc(141)] ContextResult::kFatalFailure: CommandBufferHelper::AllocateRingBuffer() failed
+[1129/141112.342134:INFO:CONSOLE(5340)] "[ptw-present] 2D path", source: http://127.0.0.1:8931/client.js (5340)
+[1129/141112.366344:ERROR:cmd_buffer_helper.cc(141)] ContextResult::kFatalFailure: CommandBufferHelper::AllocateRingBuffer() failed
+[1129/141231.091357:ERROR:zygote_communication_linux.cc(296)] Failed to send GetTerminationStatus message to zygote
+[1129/141231.091449:WARNING:zygote_communication_linux.cc(308)] Socket closed prematurely.
+[1129/141231.103787:ERROR:zygote_communication_linux.cc(296)] Failed to send GetTerminationStatus message to zygote
+[1129/141231.103861:WARNING:zygote_communication_linux.cc(308)] Socket closed prematurely.
+[1129/141231.137329:ERROR:zygote_communication_linux.cc(296)] Failed to send GetTerminationStatus message to zygote
+[1129/141231.137413:WARNING:zygote_communication_linux.cc(308)] Socket closed prematurely.

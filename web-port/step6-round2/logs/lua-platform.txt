@@ -1,0 +1,75 @@
+--- asm ---
+--- setjmp/longjmp ---
+./ldo.c:6:#include <setjmp.h>
+./ldo.c:350:struct lua_longjmp {
+./ldo.c:352:  struct lua_longjmp *previous;
+./ldo.c:381:    longjmp(L->errorJmp->b, 1);
+./ldo.c:404:  struct lua_longjmp lj;
+./ldo.c:409:  if (setjmp(lj.b) == 0)
+./lstate.h:34:struct lua_longjmp;  /* defined in ldo.c */
+./lstate.h:53:  struct lua_longjmp *errorJmp;  /* current error recover point */
+--- platform: system/tmpnam/popen/getenv/exit ---
+baselib/liolib.c:46:/* FILE *popen();
+baselib/liolib.c:50:/* no support for popen */
+baselib/liolib.c:51:#define popen(x,y) NULL  /* that is, popen always fails */
+baselib/liolib.c:200:    current = (*s == '|') ? popen(s+1, mode) : fopen(s, mode);
+baselib/liolib.c:506:  lua_pushnumber(L, system(luaL_check_string(L, 1)));
+baselib/liolib.c:522:static int io_tmpname (lua_State *L) {
+baselib/liolib.c:523:  lua_pushstring(L, tmpnam(NULL));
+baselib/liolib.c:529:static int io_getenv (lua_State *L) {
+baselib/liolib.c:530:  lua_pushstring(L, getenv(luaL_check_string(L, 1)));  /* if NULL push nil */
+baselib/liolib.c:571://  exit(luaL_opt_int(L, 1, EXIT_SUCCESS));
+baselib/liolib.c:672:  {"getenv",   io_getenv},
+baselib/liolib.c:676:  {"tmpname",   io_tmpname}
+lua.c:331:      //exit(EXIT_FAILURE);
+--- fopen in lua src ---
+./baselib/lbaselib.c:61:** If your system does not support `stdout', you can just remove this function.
+./baselib/lbaselib.c:78:    if (i>1) fputs("\t", stdout);
+./baselib/lbaselib.c:79:    fputs(s, stdout);
+./baselib/lbaselib.c:82:  fputs("\n", stdout);
+./baselib/liolib.c:48:#define CLOSEFILE(L, f)    ((pclose(f) == -1) ? fclose(f) : 0)
+./baselib/liolib.c:52:#define CLOSEFILE(L, f)    (fclose(f))
+./baselib/liolib.c:147:  if (f == stdin || f == stdout || f == stderr)
+./baselib/liolib.c:167:  if (f != stdin && f != stdout && f != stderr)
+./baselib/liolib.c:177:  f = fopen(luaL_check_string(L, 1), luaL_check_string(L, 2));
+./baselib/liolib.c:194:    current = (inout == 0) ? stdin : stdout;    
+./baselib/liolib.c:200:    current = (*s == '|') ? popen(s+1, mode) : fopen(s, mode);
+./baselib/liolib.c:220:  current = fopen(luaL_check_string(L, 1), "a");
+./baselib/liolib.c:237:** We cannot lookahead without need, because this can lock stdin.
+./baselib/liolib.c:358:    len += fread(buffer+len, sizeof(char), size-len, f);
+./baselib/liolib.c:378:  n1 = fread(buffer, sizeof(char), n, f);
+./baselib/liolib.c:583:    if (fgets(buffer, sizeof(buffer), stdin) == 0 ||
+./baselib/liolib.c:710:  setfile(L, ctrl, stdin, INFILE);
+./baselib/liolib.c:711:  setfile(L, ctrl, stdout, OUTFILE);
+./baselib/liolib.c:712:  setfilebyname(L, ctrl, stdin, "_STDIN");
+./baselib/liolib.c:713:  setfilebyname(L, ctrl, stdout, "_STDOUT");
+./ldo.c:262:  FILE *f = (filename == NULL) ? stdin : fopen(filename, "r");
+./ldo.c:267:  if (bin && f != stdin) {
+./ldo.c:272:  lua_pushstring(L, (filename == NULL) ? "(stdin)" : filename);
+./ldo.c:278:  if (f != stdin)
+./ldo.c:279:    fclose(f);
+./ldo.c:388:	if((FILE *)pFile  = fopen( "c:\\luaerror.txt", "wa" ))
+./ldo.c:393:		fclose(pFile);
+./lua.c:29:static int isatty (int x) { return x==0; }  /* assume stdin is a tty */
+./lua.c:105:		sout = freopen( szoutfile, "a", stdout);
+./lua.c:123:	fprintf(stdout, szoutmsg);
+./lua.c:130:  "  -        execute stdin as a file\n"
+./lua.c:210:      fputs(s, stdout);
+./lua.c:245:      ldo(lua_dofile, NULL);  /* executes stdin as a file */
+./lua.c:259:            ldo(lua_dofile, NULL);  /* executes stdin as a file */
+./lua.c:325:		  if(pFile  = fopen( "c:\\luaerror1.txt", "wa" ))
+./lua.c:329:			  fclose(pFile);
+./lzio.c:48:  n = fread(z->buffer, 1, ZBSIZE, (FILE *)z->u);
+--- windows includes ---
+--- error mechanism ldo ---
+ldo.c:6:#include <setjmp.h>
+ldo.c:409:  if (setjmp(lj.b) == 0)
+--- number type ---
+lua.h:142:LUA_API double         lua_tonumber (lua_State *L, int index);
+lua.h:154:LUA_API void  lua_pushnumber (lua_State *L, double n);
+lua.h:363:LUA_API int Lua_SetTable_DoubleFromId(Lua_State * L, int nIndex, int Id, double nNumber);
+lua.h:369:LUA_API int Lua_SetTable_DoubleFromName(Lua_State * L, int nIndex, const char * szMemberName, double Number);
+llimits.h:36:** GREP LUA_NUMBER to change that
+llimits.h:39:#define LUA_NUM_TYPE double
+llimits.h:45:#define NUMBER_FMT	"%.16g"		/* LUA_NUMBER */
+llimits.h:80:union L_Umaxalign { double d; char *s; long l; };

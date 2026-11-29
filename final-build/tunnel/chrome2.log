@@ -1,0 +1,18 @@
+[1129/141255.487442:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/141255.487927:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/141255.488520:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/141255.543854:WARNING:proxy_config_service_linux.cc(96)] Proxy authentication parameters ignored, see bug 16709
+[1129/141255.560372:WARNING:proxy_config_service_linux.cc(96)] Proxy authentication parameters ignored, see bug 16709
+
+DevTools listening on ws://127.0.0.1:9222/devtools/browser/4fb95d73-6ce3-4821-ab66-803da145c381
+[1129/141255.657838:WARNING:bluez_dbus_manager.cc(234)] Floss manager service not available, cannot set Floss enable/disable.
+[1129/141255.670707:WARNING:sandbox_linux.cc(430)] InitializeSandbox() called with multiple threads in process gpu-process.
+[1129/141255.676502:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1129/141255.775135:ERROR:command_buffer_proxy_impl.cc(131)] ContextResult::kTransientFailure: Failed to send GpuControl.CreateCommandBuffer.
+[1129/141353.700189:INFO:CONSOLE(5483)] "[ptw-present] first frame 1024x768 pitch=2048 fmt=555 buf=47501288 nonzeroSamples=0", source: http://127.0.0.1:8931/client.js (5483)
+[1129/141353.748385:ERROR:gles2_cmd_decoder_passthrough.cc(1053)] [GroupMarkerNotSet(crbug.com/242999)!:A0301C002C0B0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+[1129/141353.759438:ERROR:cmd_buffer_helper.cc(141)] ContextResult::kFatalFailure: CommandBufferHelper::AllocateRingBuffer() failed
+[1129/141353.784300:ERROR:gles2_cmd_decoder_passthrough.cc(1053)] [GroupMarkerNotSet(crbug.com/242999)!:A0301C002C0B0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader flag to opt in to lower security guarantees for trusted content.
+[1129/141353.786814:ERROR:cmd_buffer_helper.cc(141)] ContextResult::kFatalFailure: CommandBufferHelper::AllocateRingBuffer() failed
+[1129/141353.789339:INFO:CONSOLE(5340)] "[ptw-present] 2D path", source: http://127.0.0.1:8931/client.js (5340)
+[1129/141353.842962:ERROR:cmd_buffer_helper.cc(141)] ContextResult::kFatalFailure: CommandBufferHelper::AllocateRingBuffer() failed

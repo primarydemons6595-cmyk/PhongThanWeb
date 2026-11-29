@@ -1,0 +1,16 @@
+# Nhật ký truy cập MẪU (tự chế để chạy thử make_hotlist, không phải phiên chơi thật)
+# Dạng 1: path — Dạng 2: path<TAB>offset<TAB>length
+config.ini
+package.ini
+data/font.pak
+settings/chatsent.flt
+data/maps.pak	0	16384
+data/maps.pak	16384	65536
+Ui/Ui3/UiPubLicSetting.ini
+data/maps.pak	5242880	131072
+config.ini
+data/sound.pak	0	16384
+data/sound.pak	16384	16384
+data/maps.pak	16384	65536
+font/16.fnt
+data/resource.pak

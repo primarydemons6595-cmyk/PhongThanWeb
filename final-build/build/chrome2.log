@@ -1,0 +1,9 @@
+[1129/035559.594874:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/035559.600316:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/035559.605904:ERROR:bus.cc(407)] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory
+[1129/035559.662711:WARNING:proxy_config_service_linux.cc(96)] Proxy authentication parameters ignored, see bug 16709
+[1129/035559.671691:WARNING:proxy_config_service_linux.cc(96)] Proxy authentication parameters ignored, see bug 16709
+[1129/035559.701832:WARNING:sandbox_linux.cc(430)] InitializeSandbox() called with multiple threads in process gpu-process.
+[1129/035559.706334:WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+[1129/035559.736438:WARNING:bluez_dbus_manager.cc(234)] Floss manager service not available, cannot set Floss enable/disable.
+32569 bytes written to file build/shot2.png

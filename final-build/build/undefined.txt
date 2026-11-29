@@ -1,0 +1,6 @@
+GetTickCount
+__cxa_guard_acquire
+__cxa_guard_release
+lstrcpyn
+operator delete(void*)
+operator new(unsigned long)

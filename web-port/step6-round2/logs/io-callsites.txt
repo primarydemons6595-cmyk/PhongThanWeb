@@ -1,0 +1,133 @@
+GameClient/Ui/UiShell.cpp:132:    HANDLE	hFile = CreateFile(pszFile, GENERIC_READ, 0, NULL,
+GameClient/Ui/UiShell.cpp:419:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiShell.cpp:461:    f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiShell.cpp:630:    FILE* startupPanels=fopen("ui_startup_panels.log","a");
+Core/Src/ScriptFuns.cpp:1129:		FILE* trace = fopen("task20_post_dispatch_trace.log", "a");
+Core/Src/ScriptFuns.cpp:1582:			FILE* trace = fopen("task20_post_dispatch_trace.log", "a");
+Core/Src/ScriptFuns.cpp:1748:		FILE* trace = fopen("task20_post_dispatch_trace.log", "a");
+Core/Src/ScriptFuns.cpp:2504:				FILE* trace = fopen("task20_post_dispatch_trace.log", "a");
+Core/Src/ScriptFuns.cpp:3547:		FILE *pGuideLog = fopen("camnang_f4_diag.log", "a+b");
+Core/Src/ScriptFuns.cpp:7901:        if (vtt) { FILE* f=fopen("vtt_mission_lifecycle.log","a"); if(f){fprintf(f,"INIT_FAILED utc=%ld map=%d mission=%d reason=SCRIPT_MISSING path=%s\n",(long)time(NULL),SubWorld[world].m_SubWorldID,id,path);fclose(f);} }
+Core/Src/ScriptFuns.cpp:7917:    if(vtt){FILE* f=fopen("vtt_mission_lifecycle.log","a");if(f){fprintf(f,"INIT utc=%ld map=%d mission=%d call=%s state=%d registered=%d\n",(long)time(NULL),SubWorld[world].m_SubWorldID,id,ok?"PASS":"FAIL",g_TaskGlobalValue[id],SubWorld[world].m_MissionArray.FindByMissionId(id)?1:0);fclose(f);}}
+Core/Src/ScriptFuns.cpp:10669:    FILE *pLog = fopen("script_runtime.log", "a+b");
+Core/Src/Scene/KScenePlaceC.cpp:279:                    FILE* log=fopen("summon_visual_diag.log","a");
+Represent/Represent2/KRepresentShell2.cpp:129:			FILE* pLog = fopen("invalid_spr_frames.log", "a+t");
+GameClient/Ui/UiCase/UiTrade.cpp:534:    FILE* trace=fopen("rps_session_diag.log","a");
+Core/Src/PhongThanReviveIdentityTrace.h:12:    FILE* log = fopen("revive_identity_diag.log", "a");
+Represent/D3DFrame/d3dtextr.cpp:260:    if( NULL == ( file = fopen( strPathname, "rb" ) ) )
+Represent/D3DFrame/d3dtextr.cpp:265:        if( NULL == ( file = fopen( strPathname, "rb" ) ) )
+Represent/D3DFrame/d3dtextr.cpp:314:    FILE* file = fopen( strPathname, "rb" );
+Core/Src/PhongThanNationStore.h:68:        HANDLE f=CreateFile(file,GENERIC_READ,FILE_SHARE_READ,NULL,OPEN_EXISTING,0,NULL);
+Core/Src/PhongThanNationStore.h:84:        HANDLE f=CreateFile(temp,GENERIC_WRITE,0,NULL,CREATE_ALWAYS,FILE_ATTRIBUTE_NORMAL,NULL);
+Core/Src/PhongThanLuaWave7.h:471:		FILE* pMorphLog = fopen("morph_sync_diag.log", "a");
+GameClient/Ui/UiBase.cpp:334:            FILE* pFontLoadLog = fopen("ui_font_load.log", "a");
+GameClient/Ui/UiBase.cpp:371:						FILE* pFontLoadLog = fopen("ui_font_load.log", "a");
+Core/Src/PhongThanAuctionStore.h:36:  if(Ready||Failed)return Ready;HANDLE f=CreateFileA(path,GENERIC_READ,FILE_SHARE_READ,0,OPEN_EXISTING,0,0);
+Core/Src/PhongThanAuctionStore.h:43:  HANDLE f=CreateFileA(temp,GENERIC_WRITE,0,0,CREATE_ALWAYS,FILE_ATTRIBUTE_NORMAL,0);if(f==INVALID_HANDLE_VALUE)return false;
+Core/Src/P2TestCharacterSetup.h:6: FILE* f=fopen("p2_combat_setup.request","r");if(!f)return;char nonce[65];int got=fscanf(f,"%64s",nonce);fclose(f);if(got!=1)return;
+Core/Src/P2TestCharacterSetup.h:25: f=fopen(ok?"p2_combat_setup.done":"p2_combat_setup.failed","w");if(f){fprintf(f,"nonce=%s level=%d skill_points=%d serial=%lu result=%s\n",nonce,npc.m_Level,player.m_nSkillPoint,item>0?Item[item].GetID():0,ok?"READY":"FAILED");fclose(f);}DeleteFileA("p2_combat_setup.running");
+Core/Src/P2BlueDropRuntime.h:32: State& s=Data();FILE* f=fopen(NativeDropRelease::BluePath(),"rb");std::string bytes;
+Core/Src/P1BlueWorldTest.h:18:    FILE* f=fopen("p1_world.request","r");if(!f)return;char command[32],nonce[64];int got=fscanf(f,"%31s %63s",command,nonce);fclose(f);if(got!=2)return;
+Core/Src/P1BlueWorldTest.h:44:    f=fopen("p1_world.result","w");if(f){fprintf(f,"%s %s %s pid=%lu\n",nonce,command,ok?"OK":"FAIL",GetCurrentProcessId());fclose(f);}DeleteFileA("p1_world.running");
+Core/Src/P1BlueMainClientTraceScope.h:12: sprintf(file,"%s\\rollout-v1.approved",root);FILE*f=fopen(file,"rb");char bytes[256];size_t n=0;if(f){n=fread(bytes,1,sizeof(bytes),f);fclose(f);}
+Core/Src/P1BlueMainClientTraceScope.h:15: sprintf(file,"%s\\serial-reservation.v1",root);f=fopen(file,"rb");if(!f)return false;DWORD v[4];bool ok=fread(v,1,sizeof(v),f)==sizeof(v)&&fgetc(f)==EOF;fclose(f);
+Core/Src/P1BlueMagicTrace.h:28:    FILE* f=fopen("p1_blue_magic.jsonl","a");if(!f)return;
+Core/Src/P0ItemMagicPersistence.h:39:    bytes="";HANDLE f=CreateFileA(path.c_str(),GENERIC_READ,FILE_SHARE_READ,0,OPEN_EXISTING,FILE_ATTRIBUTE_NORMAL,0);if(f==INVALID_HANDLE_VALUE)return false;
+Core/Src/P0ItemMagicPersistence.h:45:    HANDLE f=CreateFileA(temp.c_str(),GENERIC_WRITE,0,0,CREATE_ALWAYS,FILE_ATTRIBUTE_NORMAL,0);if(f==INVALID_HANDLE_VALUE){error="P0_TEMP_CREATE_FAILED";return false;}
+Core/Src/NativeDropSerialReservation.h:19:   HANDLE f=CreateFileA(temp.c_str(),GENERIC_WRITE,0,0,CREATE_ALWAYS,FILE_ATTRIBUTE_NORMAL,0);DWORD written=0;
+Core/Src/NativeDropRolloutScope.h:10: DWORD fields[4];FILE*f=fopen((root+"\\serial-reservation.v1").c_str(),"rb");if(!f)return false;
+Core/Src/NativeDropRolloutScope.h:37: FILE* f=fopen((root+"\\rollout-v1.approved").c_str(),"rb");char data[256];size_t n=0;
+GameClient/Ui/Elem/WndMessageListBox.cpp:29:    FILE* f = fopen("ui_system_render_trace.log", "a");
+GameClient/Ui/Elem/WndMessageListBox.cpp:554:        FILE* f = fopen("ui_system_render_trace.log", "a");
+GameClient/Ui/Elem/WndMessageListBox.cpp:595:            FILE* f = fopen("ui_system_render_trace.log", "a");
+GameClient/Ui/Elem/WndMessageListBox.cpp:645:                FILE* f = fopen("ui_system_render_trace.log", "a");
+Core/Src/LegacyDropRuntime.cpp:61:    FILE* f=fopen(NativeDropRelease::ConfigPath(),"rb");if(!f)return false;char b[32769];size_t size=fread(b,1,sizeof(b),f);bool bad=ferror(f)!=0;fclose(f);if(bad||size<8||size>=sizeof(b))return false;
+Core/Src/LegacyDropRuntime.cpp:175:    Quarantine q;FILE* manifest=fopen(QuarantinePath(),"rb");std::string error;bool good=q.Load(manifest,error);if(manifest)fclose(manifest);if(!good)return Error(death,error.c_str());if(!PlanQuarantineAllows(snap,q,c,error)){
+Core/Src/LegacyDropRuntime.cpp:344:    const char* request="legacy_drop_selftest.request";FILE* f=fopen(request,"rb");if(!f)return;char nonce[65];int got=fscanf(f,"%64s",nonce);fclose(f);if(got!=1||!MoveFileA(request,"legacy_drop_selftest.running"))return;
+Core/Src/LegacyDropRuntime.cpp:365:    f=fopen("legacy_drop_selftest.result","wb");if(f){fprintf(f,"nonce=%s spawned=%d heap=%d pickup=NOT_TESTED\n",nonce,spawned,_heapchk());fclose(f);}DeleteFileA("legacy_drop_selftest.running");
+Core/Src/LegacyDropDebugLogger.h:49:        FILE* f=fopen(path.c_str(),"ab");if(!f)return false;
+Core/Src/KSubWorldSet.cpp:53:				FILE *pMapDiag = fopen("core_map_load_diag.log", "a");
+Core/Src/KSubWorldSet.cpp:73:		FILE *pMapDiag = fopen("core_map_load_diag.log", "a");
+Core/Src/KSubWorldSet.cpp:124:		FILE *pMapDiag = fopen("core_map_load_diag.log", "a");
+Core/Src/KSubWorld.cpp:618:	FILE *pMapDiag = fopen("core_map_load_diag.log", "a");
+GameClient/Ui/Elem/MouseHover.cpp:62:    FILE *pFile = fopen("item_hover_diag.log", "a+b");
+Engine/Src/md5.cpp:83:        FILE *fp = fopen(argv[1], "rb");
+Core/Src/KSortScript.cpp:76:	FILE *pDiag = fopen("script_registry_diag.log", "w");
+Engine/Src/ZSPRPackFile.h:42:		m_hFile = CreateFile(name, GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_WRITE, NULL, OPEN_EXISTING, 0, NULL);
+Engine/Src/ZPackFile.cpp:9:	m_hFile = CreateFile(file_name, GENERIC_READ, FILE_SHARE_READ | FILE_SHARE_WRITE, NULL, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, NULL);
+Engine/Src/XPackFile.cpp:95:	m_hFile = ::CreateFile(pszPackFileName, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+Engine/Src/PtRelease.h:37:inline FILE* PtLocalFopen(const char* path,const char* mode){FILE* stream=NULL;if(PtReleaseOpenVirtual(path,mode,&stream))return stream;return fopen(PtReleaseQuietPath(path)?"NUL":path,mode);}
+GameClient/NetConnect/NetConnectAgent.cpp:146:    FILE* fl = fopen("client_login_trace.log", "a");
+GameClient/Login/Login.cpp:126:    FILE *pAutoLog = fopen("client_autologin_diag.log", "a+t");
+GameClient/Login/Login.cpp:159:    FILE *pAutoLog = fopen("client_autologin_diag.log", "a+t");
+GameClient/Login/Login.cpp:299:    FILE *fGameStartDiag = fopen("client_game_start_diag.log", "a+");
+GameClient/Login/Login.cpp:320:        fGameStartDiag = fopen("client_game_start_diag.log", "a+");
+GameClient/Login/Login.cpp:397:        FILE *pAutoLog = fopen("client_autologin_diag.log", "a+t");
+GameClient/Login/Login.cpp:562:        FILE* trace=fopen("client_reconnect_role_diag.log","a");
+GameClient/Login/Login.cpp:663:            FILE *fLoginDiag = fopen("login_connect_diag.log", "a+b");
+GameClient/Login/Login.cpp:839:    FILE *pAutoLog = fopen("client_autologin_diag.log", "a+t");
+GameClient/Login/Login.cpp:1089:    FILE* fl = fopen("client_login_trace.log", "a");
+GameClient/Login/Login.cpp:1099:        fl = fopen("client_login_trace.log", "a");
+GameClient/CCR32C.h:26:        if ((fSource = fopen(sFileName, "rb")) == NULL) {
+Core/Src/KSkillManager.cpp:62:			FILE *pDiag = fopen("skill_loader_diag.log", "a+t");
+Core/Src/KSkillManager.cpp:75:		FILE *pDiag = fopen("skill_loader_diag.log", "a+t");
+Core/Src/KSkillManager.cpp:222:				FILE *pDiag = fopen("skill_loader_diag.log", "a+t");
+Core/Src/KRegion.cpp:1285:		FILE *pNpcLog = fopen("server_npc_sync_diag.log", "a");
+Core/Src/KProtocolProcess.cpp:1296:		FILE* log = fopen("equipment_delivery.log", "a");
+Core/Src/KProtocolProcess.cpp:1626:		FILE *pNpcLog = fopen("client_npc_sync_diag.log", "a");
+Core/Src/KProtocolProcess.cpp:1684:				FILE* pMorphLog = fopen("morph_sync_diag.log", "a");
+Core/Src/KProtocolProcess.cpp:1787:					FILE *pNpcLog = fopen("client_npc_sync_diag.log", "a");
+Core/Src/KProtocolProcess.cpp:3720:		FILE* pSystemTrace = fopen("system_message_trace.log", "a");
+GameClient/Ui/UiCase/UiNewPlayer.cpp:238:        FILE* log = fopen("role_creation_diag.log", "a");
+GameClient/Ui/UiCase/UiNewPlayer.cpp:246:    FILE* log = fopen("role_creation_diag.log", "a");
+Engine/Src/KScanDir.cpp:45:	m_pFile = fopen(lpOutFile, "wb");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:149:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:155:        f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:169:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:229:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:445:            FILE* trace = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:452:            FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:654:            FILE* trace = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:1147:    if(changed){FILE* trace=fopen("ui_system_lifecycle_trace.log","a");if(trace){fprintf(trace,"CHAT_VISIBILITY players=%d content_hidden=%d right_system_messages=%d right_visible=%d\n",show,!show,m_pSelf->m_Sys.m_SysRoom.GetMsgCount(),m_pSelf->m_Sys.IsVisible());fclose(trace);}}
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:1441:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiMsgCentrePad.cpp:1655:        FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiSysMsgCentre.cpp:86:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiSysMsgCentre.cpp:92:        f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiSysMsgCentre.cpp:113:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiSysMsgCentre.cpp:135:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiSysMsgCentre.cpp:152:        FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+GameClient/Ui/UiCase/UiSysMsgCentre.cpp:389:    FILE* f = fopen("ui_system_lifecycle_trace.log", "a");
+Core/Src/KPlayerDBFuns.cpp:51:	FILE *pFile = fopen("core_login_diag.log", "a+b");
+Core/Src/KPlayerDBFuns.cpp:481:			FILE* log = fopen("equipment_delivery.log", "a");
+Core/Src/KPlayerChat.cpp:91:		pSystemTrace = fopen("system_message_trace.log", "a");
+Core/Src/KPlayer.cpp:532:        static int captured=0;if(captured++<64){FILE* log=fopen("escort_click_diag.log","a");if(log){
+Core/Src/KPlayer.cpp:984:	FILE *pLoginDiag = fopen("core_login_diag.log", "a+b");
+Core/Src/KPlayer.cpp:996:			pLoginDiag = fopen("core_login_diag.log", "a+b");
+Core/Src/KPlayer.cpp:1009:			pLoginDiag = fopen("core_login_diag.log", "a+b");
+Core/Src/KPlayer.cpp:8147:        FILE *pDialogLog = fopen("client_npc_dialog_diag.log", "a");
+Core/Src/KObjSet.cpp:650:    SubWorld[world].m_Region[old.m_nRegionIdx].RemoveObj(n);ObjSet.Remove(n);FILE* audit=fopen("treasury-object-variants.tsv","ab");if(audit){fprintf(audit,"%d\t%d\t%d\t%d\t%d\n",world,1,2,placed.Pos.x,placed.Pos.y);fclose(audit);}
+Core/Src/KCore.cpp:152:	FILE *pPakDiag = fopen("core_server_pak_diag.log", "w");
+Core/Src/KBuySell.cpp:323:	FILE* normalShopLog = fopen("normal_shop_loader_diag.csv", "wt");
+Core/Src/KBuySell.cpp:369:	FILE* pIBShopDiag = fopen("ibshop_loader_diag.log", "wt");
+Core/Src/ItemActionDiag.h:20:    FILE *pFile = fopen(pszPath, "a+b");
+Core/Src/ItemActionDiag.h:34:    FILE *pFile = fopen(pszPath, "a+b");
+Core/Src/KNpc.cpp:1059:					FILE* pBodyLog = fopen(szBodyLogPath, "a");
+Core/Src/KNpc.cpp:4029:            FILE* log=fopen("pvp_damage_diag.log","a");if(log){
+Core/Src/KNpc.cpp:4258:                    if(getenv("PHONGTHAN_P2_BLUE_ROOT")){static int traceCount=0;if(traceCount++<500){FILE* trace=fopen("skill_training_trace.log","a");if(trace){fprintf(trace,"actor=%u target=%u skill=%d rate=%d multiplier=%d exp=%d->%d learned=%d next=%d\n",Npc[trainingActor].m_dwID,m_dwID,nTrainingSkill,g_SkillExpRate,Npc[trainingActor].m_CurrentExpSkillsEnchance,trainingBefore,NewSkill.Experience,NewSkill.Level,Npc[trainingActor].m_SkillList.GetNextExp(nTrainingSkill));fclose(trace);}}}
+Core/Src/KNpc.cpp:8729:        FILE* trace=fopen("ancient_transition_trace.log","a");if(trace){fprintf(trace,"utc=%lu player=%d role=%lu entity=%lu from=%d requested=%lu x=%d y=%d action_script=%lu select_script=%lu talk_script=%lu last_npc=%d doing=%d life=%d\n",(unsigned long)time(NULL),m_nPlayerIdx,Player[m_nPlayerIdx].m_dwID,m_dwID,m_SubWorldIndex>=0?SubWorld[m_SubWorldIndex].m_SubWorldID:0,dwSubWorldID,nX,nY,m_ActionScriptID,Player[m_nPlayerIdx].m_SelUiScriptId,Player[m_nPlayerIdx].m_TalkUiScriptId,Player[m_nPlayerIdx].m_nLastNpcIndex,m_Doing,m_CurrentLife);fclose(trace);}
+Core/Src/KItemList.cpp:4727:		FILE* log = fopen("equipment_delivery.log", "a");
+Engine/Src/KPakMake.cpp:468:	FILE *output = fopen(lpPackFileName, "wb");
+Core/Src/KItemSet.cpp:294:    if(!NativeDropRollout::MainSerial(m_dwIDCreator,serial,error)){FILE*f=fopen("native_drop_serial_errors.log","a");if(f){fprintf(f,"serial_allocation_rejected reason=%s\n",error.c_str());fclose(f);}Item[nIdx].SetID(0);return;}
+Engine/Src/KPakFile.cpp:357:				FILE* pLog = fopen("spr_loader_errors.log", "a+t");
+Core/Src/KMissle.cpp:1208:                FILE* log=fopen("summon_combat_hits.log","a");
+Core/Src/KMissle.cpp:1220:            FILE* log=fopen("skill_combat_trace.log","a");
+Core/Src/KMission.cpp:324:            FILE* f=fopen("vtt_mission_lifecycle.log","a");if(f){fprintf(f,"VTT_TIMER utc=%ld map=%d mission=%lu timer=%lu tick=%d\n",(long)time(NULL),world->m_SubWorldID,pMission->GetMissionId(),dwTimerTaskId,g_SubWorldSet.GetGameTime());fclose(f);}
+Engine/Src/KDebug.cpp:115:    m_fpFile = fopen(cszFileName, "ab+");
+Engine/Src/KDebug.cpp:149:    m_fpFile = fopen(cszFileName, "ab+");
+Engine/Src/KFile.cpp:73:	m_hFile = CreateFile(
+Engine/Src/KFile.cpp:97:		if (NULL == (m_hFile = fopen(lcasePathName, "rb")))
+Engine/Src/KFile.cpp:99:	m_hFile = fopen(PathName, "rb");
+Engine/Src/KFile.cpp:136:/*	m_hFile = CreateFile(
+Engine/Src/KFile.cpp:145:	m_hFile = fopen(PathName, "wb+");
+Engine/Src/KFile.cpp:179:/*	m_hFile = CreateFile(
+Engine/Src/KFile.cpp:191:	m_hFile = fopen(PathName, "ab");

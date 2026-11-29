@@ -1,0 +1,93 @@
+ÐòºÅ	Ñ¡Ïî¸öÊý	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	Ñ¡Ïî5	Ñ¡Ïî6	´ð°¸ÐòºÅ
+1	4	#§Ó thµnh lËp mét c«ng ty b¶o hiÓm cÇn ph¶i kÝ quü víi chÝnh phñ:	0	0	0	0	0	0	0
+2	4	#ë Trung Quèc vÐ tµu ®­îc ph©n lµm mÊy lo¹i?	0	0	0	0	0	0	0
+3	4	#§ång hå ë §¹i Trung Tù (B¾c Kinh), Hµn S¬n Tù (T« Ch©u) ®ãn thêi kh¾c giao thõa th­êng reo mÊy tiÕng?	0	0	0	0	0	0	0
+4	4	#HuyÒn §øc L« lµ mét lo¹i:	0	0	0	0	0	0	0
+5	4	#Sè ®o chuÈn cña quèc huy _Trung Quèc gåm mÊy lo¹i?	0	0	0	0	0	0	0
+6	4	#Ng«n ng÷ nµo d­íi ®©y xuÊt hiÖn trªn tiÒn cña Trung Quèc?	0	0	0	0	0	0	0
+7	4	#Ng©n hµng Trung Quèc ®· quy ®Þnh:	0	0	0	0	0	0	0
+8	4	#HÖ thèng ®­êng s¾t do ai b¶o vÖ?	0	0	0	0	0	0	0
+9	4	#Vèn ®iÒu lÖ ®Ó thµnh lËp mét c«ng ty cæ phÇn lµ:	0	0	0	0	0	0	0
+10	4	#C¸c biÖn ph¸p ®Ó b¶o vÖ m«i tr­êng lµ g×?	0	0	0	0	0	0	0
+11	4	#3 hä lín nhÊt Tring Quèc lµ g×?	0	0	0	0	0	0	0
+12	4	#Ngµy lÔ trång c©y cña Trung Quèc lµ th¸ng mÊy?	0	0	0	0	0	0	0
+13	4	#Tû lÖ gi÷a cao vµ dµi cña ng«i sao trªn l¸ cê ®á lµ:	0	0	0	0	0	0	0
+14	4	#Ai lµ ng­êi ®·  thiÕt kÕ ra trang phôc T«n Trung S¬n?	0	0	0	0	0	0	0
+15	4	#§µi ph¸t thanh quèc tª Trung Quèc ph¸t tÊt c¶ mÊy lo¹i ng«n ng÷?	0	0	0	0	0	0	0
+16	4	#Ngµy lÔ trång c©y cña Trung Quèc (22/03) lµ ®Ó kû niÖm:	0	0	0	0	0	0	0
+17	4	#Bia kû niÖm anh hïng nh©n d©n cao bao nhiªu?	0	0	0	0	0	0	0
+18	4	#Sè ®iÖn tho¹i cña Trung t©m bµo hµnh vµ söa ch÷a ®iÖn tho¹i:	0	0	0	0	0	0	0
+19	4	#TÝn ng­ìng cña ng­êi H¸n:	0	0	0	0	0	0	0
+20	4	#Tiªu chuÈn cña tèi thiÓu cña kh¸ch s¹n ë Trung Quèc lµ mÊy sao?	0	0	0	0	0	0	0
+21	4	#Nghi thøc chµo cña qu©n ®«i h¶i qu©n ®­îc ph©n thµnh mÊy lo¹i?	0	0	0	0	0	0	0
+22	4	#C«ng d©n nµo d­íi ®©y kh«ng ®­îc kinh doanh internet?	0	0	0	0	0	0	0
+23	4	#Väng nguyÖt cña Trung Quèc th­êng chØ:	0	0	0	0	0	0	0
+24	4	#MÖnh gi¸ 5 hµo cña Trung Quèc cã mÊy lo¹i?	0	0	0	0	0	0	0
+25	4	#§Ó b¶o hµnh s÷a ch÷a ®iÖn tho¹i b¹n th­êng hay gäi ®Õn:	0	0	0	0	0	0	0
+26	4	#KÝch th­íc chuÈn cña mét quèc kú gåm mÊy lo¹i?	0	0	0	0	0	0	0
+27	4	#H×nh Mai Lan T« in trªn con tem lµ ®Ó kû niÖm bao nhiªu l©u ngµy mÊt cña vÞ tiªn sinh nµy?	0	0	0	0	0	0	0
+28	4	#Sè ®iÖn tho¹i trung t©m ch¨m sãc kh¸ch hµng cña tæng c«ng ty viÔn th«ng ®iÖn tho¹i Tring Quèc lµ:	0	0	0	0	0	0	0
+29	4	#Ng­êi Trung Quèc hay gäi  §«ng cöu cöu lµ ®Ó chØ:	0	0	0	0	0	0	0
+30	4	#Tªn viÕt t¾t cña tæ chøc vÒ tiªu chuÈn hãa lµ g×?	0	0	0	0	0	0	0
+31	4	#05/06/200 TQ ®· in bao nhiªu bé tem Phi §iÓn	0	0	0	0	0	0	0
+32	4	#§Ó göi mét bøc th­ b¹n vÇn ph¶i mÊt:	0	0	0	0	0	0	0
+33	4	#B×a Hé chiÕu míi nhÊt ®­îc cÊp cho c«ng d©n Trung Quèc cã mµu g×?	0	0	0	0	0	0	0
+34	4	#2003 n¨m th¸ng 5 TQ ph¸t hµnh bé tem 'Phi §iÓn' lµ bé kû niÖm thø mÊy?	0	0	0	0	0	0	0
+35	4	#Sau khi TQ c¶i c¸ch, kú thi ®¹i häc ®Çu tiªn lµ n¨m nµo?	0	0	0	0	0	0	0
+36	4	#Trung Quèc cã bao nhiªu tiÕng ®Þa ph­¬ng?	0	0	0	0	0	0	0
+37	4	#Gi¶i th­ëng cao nhÊt dµnh cho diÔn viªn kÞch ë Trung Quèc lµ:	0	0	0	0	0	0	0
+38	4	#NÕu mét ng­êi bÞ th«i viÖc th× b¶o hiÓm y tÕ cña hä do ai ®ãng?	0	0	0	0	0	0	0
+39	4	#Ho¹t ®éng Ngò gi¶ng tø mü vµo n¨m nµo?	0	0	0	0	0	0	0
+40	4	#Ai lµ ng­êi thiÕt kÕ quèc kú Trung Quèc?	0	0	0	0	0	0	0
+41	4	#ThÎ tÝn dông nµo d­íi ®©y do ng©n hµng X©y Dùng Trung Quèc ph¸t hµnh?	0	0	0	0	0	0	0
+42	4	#BiÖn ph¸p phßng chèng Sars lµ:	0	0	0	0	0	0	0
+43	4	# Cæ phiÕu A ®­îc giao dÞch bëi ®ång tiÒn nµo d­íi ®©y?	0	0	0	0	0	0	0
+44	4	#Nguyªn thñ quèc gia cña Trung Quèc lµ:	0	0	0	0	0	0	0
+45	4	#HÖ thèng ®­êng s¾t cña Trung Quèc do ai qu¶n lý?	0	0	0	0	0	0	0
+46	4	#Lo¹i h×nh gi¶i trÝ nµo d­íi ®©y xuÊt hiÖn sím nhÊt ë Trung Quèc?	0	0	0	0	0	0	0
+47	4	#Theo ©m lÞch mïa ®«ng b¾t ®Çu tõ khi nµo?	0	0	0	0	0	0	0
+48	4	#ë Trung Quèc, mçi lÇn chuyÓn tiÒn qua b­u ®iÖn nhiÒu nhÊt lµ bao nhiªu?	0	0	0	0	0	0	0
+49	4	#TuÇn lÔ thø 2 cña th¸ng 5 lµ ngµy lÔ g×?	0	0	0	0	0	0	0
+50	4	#ë Th­îng H¶i, ®Ó göi b­u kiÖn 100 gram ®Õn Ph¸p th× c­íc phÝ bao nhiªu?	0	0	0	0	0	0	0
+51	4	#ë Th­îng H¶i, ®Ó göi b­u kiÖn 100 gram ®Õn Macau  th× c­íc phÝ bao nhiªu?	0	0	0	0	0	0	0
+52	4	#Ngµy «ng T¸o vÒ trêi, ng­êi Trung Quèc th­êng cóng kÑo m¹ch nha lµ ®Ó:	0	0	0	0	0	0	0
+53	4	#Ch÷ '®é' cña gas biÓu thÞ g×?	0	0	0	0	0	0	0
+54	4	#Gi¸o dôc ®­îc ph©n thµnh mÊy giai ®o¹n?	0	0	0	0	0	0	0
+55	4	#Nh÷ng sè ®iÖn tho¹i nµo sau ®©y ®­îc miÔn phÝ?	0	0	0	0	0	0	0
+56	4	#Trang phôc cña c¶nh s¸t Trung quèc cã mµu g×?	0	0	0	0	0	0	0
+57	4	#§Ó vÏ mét bøc tranh thËt ®Ñp, theo b¹n cÇn bao nhiªu mµu?	0	0	0	0	0	0	0
+58	4	#TrÎ con th­êng hay ®­îc l× x× vµo ngµy tÕt, theo b¹n nh÷ng ai d­íi ®©y kh«ng ®­îc l× x×?	0	0	0	0	0	0	0
+59	4	#T©y Phong Töu cã h­¬ng th¬m g×?	0	0	0	0	0	0	0
+60	4	#§Ó nhí tuæi, d©n téc MÌo th­êng dïng c¸ch:	0	0	0	0	0	0	0
+61	4	#Tam s¾c trong n«ng nghiÖp kh«ng bao gåm nh÷ng mµu nµo d­íi ®©y?	0	0	0	0	0	0	0
+62	4	#Nh÷ng mãn nµo d­íi ®©y ®­îc ng­êi Trung Quèc gäi lµ Kim nguyªn b¶o?	0	0	0	0	0	0	0
+63	4	#Hä MiÕt cßn ®­îc ®äc lµ:	0	0	0	0	0	0	0
+64	4	#Hång S¬n trµ do nhµ m¸y thuèc l¸ nµo d­íi ®©y s¶n xuÊt?	0	0	0	0	0	0	0
+65	4	#Cæ nh©n gäi canh bón lµ g×?	0	0	0	0	0	0	0
+66	4	#Nh÷ng mãn ¨n nµo d­íi ®©y ®· ®­îc ®­a vµo tõ ®iÓn?	0	0	0	0	0	0	0
+67	4	#Ngµy lÔ trång c©y ë Trung Quèc lµ ®Ó kû niÖm:	0	0	0	0	0	0	0
+68	4	#Khu vù nµo d­íi ®©y ®­îc cho lµ « nhiÔm nhÊt?	0	0	0	0	0	0	0
+69	4	#ë Trung Quèc m· sè b­u ®iÖn dïng ®Ó chØ:	0	0	0	0	0	0	0
+70	4	#Lµm c¸ch nµo ®Ó kiÓm tra c­íc phÝ ®iÖn tho¹i cè ®Þnh?	0	0	0	0	0	0	0
+71	4	#114 lµ sè ®iÖn tho¹i ®Ó:	0	0	0	0	0	0	0
+72	4	#Ngµy gióp ®ì ng­êi tµn tËt hµng n¨m lµ:	0	0	0	0	0	0	0
+73	4	#Sè ®iÖn tho¹i cÊp cøu lµ:	0	0	0	0	0	0	0
+74	4	#Ng©n hµng ®Çu tiªn triÓn khai thanh to¸n qua m¹ng ë Trung Quèc lµ:	0	0	0	0	0	0	0
+75	4	#Cæ nh©n gäi ®¹o tÆc ngµy nay tõ nµy ®· ®­îc ®æi thµnh:	0	0	0	0	0	0	0
+76	4	#N¨m 2001 lµ n¨m:	0	0	0	0	0	0	0
+77	4	#Theo n«ng lÞch, Hoa ®µo t­îng tr­ng cho:	0	0	0	0	0	0	0
+78	4	#§iÒu kiÖn ®Ó l¸i xe thÞ lùc kh«ng ®­îc v­ît qu¸:	0	0	0	0	0	0	0
+79	4	#TiÕng TriÒu Ch©u thuéc ph­¬ng ng÷ nµo d­íi ®©y?	0	0	0	0	0	0	0
+80	4	#Quy ®Þnh thÞ lùc tèi thiÓu ®Ó ®­îc l¸i xe lµ bao nhiªu?	0	0	0	0	0	0	0
+81	4	#Kh¸i niÖm Thùc nh©n ng­ ®­îc hiÓu:	0	0	0	0	0	0	0
+82	4	#Giê DÇn ®­îc hiÓu:	0	0	0	0	0	0	0
+83	4	#Lo¹i bß s¸t nµo d­íi ®©y ®­îc liÖt vµo ®éng vËt quý hiÕm?	0	0	0	0	0	0	0
+84	4	#ë Trung Quèc cã tÊt c¶ bao nhiªu loµi mèi?	0	0	0	0	0	0	0
+85	4	#Lo¹i thùc vËt nµo d­íi ®©y chØ cã ë Trung Quèc?	0	0	0	0	0	0	0
+86	4	#Lo¹i thùc vÊt nµo d­íi ®©y cã nguån gèc tõ Trung Quèc?	0	0	0	0	0	0	0
+87	4	#Trong Thiªn Long B¸t Bé cã nh¾c ®Õn mét loµi hoa rÊt ®Æc biÖt, b¹n cã biÕt ®ã lµ hoa g× kh«ng?	0	0	0	0	0	0	0
+88	4	#ë Trung Quèc, bÝ ng« cã tÊt c¶ 3 lo¹i, ®ã lµ:	0	0	0	0	0	0	0
+89	4	#Thêi xua ®Ó ®óc ra c¸c dông cô cóng kiÕng ng­êi ta hay dïng:	0	0	0	0	0	0	0
+90	4	#So víi thÕ giíi Trung Quèc cã nhiÒu nhÊt lµ:	0	0	0	0	0	0	0
+91	4	#Trung Quèc cã tÊt c¶ bao nhiªu lo¹i thiªn nga?	0	0	0	0	0	0	0
+92	4	#§éng vËt ®­îc chÝnh phñ Trung Quèc ­u tiªn b¶o vÖ lµ:	0	0	0	0	0	0	0

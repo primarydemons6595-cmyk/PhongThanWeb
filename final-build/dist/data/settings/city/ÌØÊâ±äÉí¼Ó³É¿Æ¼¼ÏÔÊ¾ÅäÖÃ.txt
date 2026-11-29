@@ -1,0 +1,5 @@
+¿Æ¼¼µÈ¼¶	Í¼±ê	ÌáÊ¾ÐÅÏ¢
+1	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\36.spr	#Häc ®­îc BiÕn th©n thuËt s¬ cÊp
+2	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\37.spr	#Häc ®­îc BiÕn th©n thuËt trung cÊp
+3	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\38.spr	#Häc ®­îc BiÕn th©n thuËt cao cÊp
+4	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\39.spr	#Häc ®­îc BiÕn th©n thuËt tèi cao

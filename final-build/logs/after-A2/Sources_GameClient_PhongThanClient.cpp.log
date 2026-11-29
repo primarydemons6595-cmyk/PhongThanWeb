@@ -1,0 +1,105 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/PhongThanClient.cpp:6:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/Ui/UiCase/UiESCDlg.h:22:17: error: virtual function 'CloseWindow' has a different return type ('void') than the function it overrides (which has return type 'int')
+   22 |     static void CloseWindow(bool bDestroy);        //�رմ���
+      |            ~~~~ ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/Ui/UiCase/../Elem/WndWindow.h:63:17: note: overridden virtual function is here
+   63 |     virtual int CloseWindow(bool bDestory) { return 0; };
+      |             ~~~ ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/PhongThanClient.cpp:6:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/Ui/UiCase/UiESCDlg.h:22:17: error: 'static' member function 'CloseWindow' overrides a virtual function in a base class
+   22 |     static void CloseWindow(bool bDestroy);        //�رմ���
+      |                 ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/Ui/UiCase/../Elem/WndWindow.h:63:17: note: overridden virtual function is here
+   63 |     virtual int CloseWindow(bool bDestory) { return 0; };
+      |                 ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/PhongThanClient.cpp:7:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/Login/Login.h:12:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/Login/LoginDef.h:48:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/KProtocol.h:17:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanStatusPages.h:5:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanPet.h:36:6: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |      ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanPet.h:36:10: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |          ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanPet.h:36:27: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |                           ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanPet.h:36:32: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |                                ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanPet.h:36:77: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |                                                                             ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/PhongThanClient.cpp:8:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KCore.h:45:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KSkillManager.h:8:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KSkills.h:7:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KMissle.h:22:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KNpcSet.h:6:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KNpc.h:6:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KSkillList.h:5:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:159:18: error: expected ';' at end of declaration
+  159 |         unsigned __int64 nSize = sizeof(PHONGTHAN_CHARACTER_STATE_HEADER);
+      |                         ^
+      |                         ;
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:160:2: error: use of undeclared identifier 'nSize'
+  160 |         nSize += (unsigned __int64)pState->FightSkillCount *
+      |         ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:160:21: error: expected ')'
+  160 |         nSize += (unsigned __int64)pState->FightSkillCount *
+      |                            ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:160:11: note: to match this '('
+  160 |         nSize += (unsigned __int64)pState->FightSkillCount *
+      |                  ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:162:2: error: use of undeclared identifier 'nSize'
+  162 |         nSize += (unsigned __int64)pState->StateSkillCount *
+      |         ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:162:21: error: expected ')'
+  162 |         nSize += (unsigned __int64)pState->StateSkillCount *
+      |                            ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:162:11: note: to match this '('
+  162 |         nSize += (unsigned __int64)pState->StateSkillCount *
+      |                  ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:164:2: error: use of undeclared identifier 'nSize'
+  164 |         nSize += (unsigned __int64)pState->TaskCount *
+      |         ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:164:21: error: expected ')'
+  164 |         nSize += (unsigned __int64)pState->TaskCount *
+      |                            ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:164:11: note: to match this '('
+  164 |         nSize += (unsigned __int64)pState->TaskCount *
+      |                  ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:166:2: error: use of undeclared identifier 'nSize'
+  166 |         nSize += (unsigned __int64)pState->ItemCount *
+      |         ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:166:21: error: expected ')'
+  166 |         nSize += (unsigned __int64)pState->ItemCount *
+      |                            ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:166:11: note: to match this '('
+  166 |         nSize += (unsigned __int64)pState->ItemCount *
+      |                  ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:168:9: error: use of undeclared identifier 'nSize'; did you mean 'XPackElemFileRef::nSize'?
+  168 |         return nSize <= 0xffffffffui64 ? (PHONGTHAN_U32)nSize : 0;
+      |                ^~~~~
+      |                XPackElemFileRef::nSize
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/XPackFile.h:28:9: note: 'XPackElemFileRef::nSize' declared here
+   28 |         int                             nSize;                  //<D7><D3><CE>ļ<FE><B5>Ĵ<F3>С
+      |                                         ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/PhongThanClient.cpp:8:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KCore.h:45:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KSkillManager.h:8:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KSkills.h:7:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KMissle.h:22:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KNpcSet.h:6:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KNpc.h:6:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Core/Src/KSkillList.h:5:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:168:9: error: invalid use of non-static data member 'nSize'
+  168 |         return nSize <= 0xffffffffui64 ? (PHONGTHAN_U32)nSize : 0;
+      |                ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Headers/PhongThanCharacter.h:168:28: error: invalid suffix 'ui64' on integer constant
+  168 |         return nSize <= 0xffffffffui64 ? (PHONGTHAN_U32)nSize : 0;
+      |                                   ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.

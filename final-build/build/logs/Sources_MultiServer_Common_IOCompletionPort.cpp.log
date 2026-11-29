@@ -1,0 +1,23 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.cpp:14:13: error: no member named 'CreateIoCompletionPort' in the global namespace; did you mean 'CIOCompletionPort'?
+   14 |                 : m_iocp( ::CreateIoCompletionPort( INVALID_HANDLE_VALUE, NULL, 0, maxConcurrency ) )
+      |                           ^ ~~~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.h:33:7: note: 'CIOCompletionPort' declared here
+   33 | class CIOCompletionPort
+      |       ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.cpp:29:17: error: no member named 'CreateIoCompletionPort' in the global namespace; did you mean 'CIOCompletionPort'?
+   29 |         if ( m_iocp != ::CreateIoCompletionPort( hDevice,
+      |                        ^ ~~~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.h:33:7: note: 'CIOCompletionPort' declared here
+   33 | class CIOCompletionPort
+      |       ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.cpp:42:14: error: no member named 'PostQueuedCompletionStatus' in the global namespace
+   42 |         if ( 0 == ::PostQueuedCompletionStatus( m_iocp, 
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.cpp:55:14: error: no member named 'GetQueuedCompletionStatus' in the global namespace
+   55 |         if ( 0 == ::GetQueuedCompletionStatus( m_iocp, 
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IOCompletionPort.cpp:72:14: error: no member named 'GetQueuedCompletionStatus' in the global namespace
+   72 |         if ( 0 == ::GetQueuedCompletionStatus( m_iocp, 
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

@@ -1,0 +1,19 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketAddress.cpp:20:2: error: use of undeclared identifier 'USES_CONVERSION'
+   20 |         USES_CONVERSION;
+      |         ^~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketAddress.cpp:22:31: error: use of undeclared identifier 'AF_INET'
+   22 |         if ( pSockAddr->sa_family != AF_INET )
+      |                                      ^~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketAddress.cpp:29:38: error: no viable conversion from 'const struct (unnamed at /home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:238:73)' to 'struct in_addr'
+   29 |         _tstring address( A2T( ::inet_ntoa( pSockAddrIn->sin_addr ) ) );
+      |                                             ^~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:327:8: note: candidate constructor (the implicit copy constructor) not viable: no known conversion from 'const struct (unnamed at /home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:238:73)' to 'const in_addr &' for 1st argument
+  327 | struct in_addr { unsigned long s_addr; };
+      |        ^~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:380:32: note: passing argument to parameter 'in' here
+  380 | char *inet_ntoa(struct in_addr in);
+      |                                ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketAddress.cpp:31:45: error: no member named 'htons' in the global namespace
+   31 |         return address + _T( " : " ) + ToString( ::htons( pSockAddrIn->sin_port ) );
+      |                                                    ^~~~~
+4 errors generated.

@@ -1,0 +1,16 @@
+ÐòºÅ	Ñ¡Ïî¸öÊý	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	´ð°¸ÐòºÅ
+1	4	#YÓn Phong dïng nguyªn liÖu g× ®iÒu chÕ ra thuèc gi¶i ®éc?	0	0	0	0	0
+2	4	#Thó c­ìi ®Çu tiªn cã thÓ mua ë ®©u?	0	0	0	0	0
+3	4	#D­íi ®©y tªn nµo lµ cña Thiªn Nh¹c Tr­ëng l·o trong Ph¸p trËn ë BÊt Chu Thiªn Quan?	0	0	0	0	0
+4	4	#BÊt Chu Thiªn Quan cã tÊt c¶ mÊy ngän Liªn ®¨ng?	0	0	0	0	0
+5	4	#K×nh Thiªn Th¸p nµo d­íi ®©y kh«ng ë BÊt Chu S¬n?	0	0	0	0	0
+6	4	#VÞ thÇn nµo ®· lµm cho BÊt Chu S¬n bÞ t¸ch lì ra?	0	0	0	0	0
+7	4	#DiÖp Tö tiªu cã thÓ h« ho¸n qu¸i nµo?	0	0	0	0	0
+8	4	#Ph¸p trËn trong BÊt Chu S¬n tªn lµ g×?	0	0	0	0	0
+9	4	#Qu¸i nhËn nãi thæi ng÷ kú qu¸i trªn BÊt Chu S¬n lµ ai?	0	0	0	0	0
+10	4	#TÇng thiªn giíi cao cÊp nhÊt ë BÊt Chu S¬n tªn lµ g×?	0	0	0	0	0
+11	4	#Qu¸i vËt nµo d­íi ®©y kh«ng cã ë BÊt Chu S¬n?	0	0	0	0	0
+12	4	#VÞ nµo d­íi ®©y kh«ng cã ë BÊt Chu Thiªn Quan?	0	0	0	0	0
+13	4	#ë BÊt Chu S¬n cã mÊy tßa cao ®µi?	0	0	0	0	0
+14	4	#NhÊt song ph­îng nh·n quan tiÒn hËu, v¹n ph¸p thu lai t¹i néi tµng lµ th¬ cña ai?	0	0	0	0	0
+15	4	#Hoµng ®¹i v­¬ng hay mang lo¹i d­îc th¶o nµo trong ng­êi?	0	0	0	0	0

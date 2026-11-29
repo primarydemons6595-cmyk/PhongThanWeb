@@ -1,0 +1,17 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/GameServer/PhongThanRelayClient.cpp:33:3: error: use of undeclared identifier 'shutdown'
+   33 |                 shutdown(m_Socket, SD_BOTH);
+      |                 ^~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/GameServer/PhongThanRelayClient.cpp:34:3: error: use of undeclared identifier 'closesocket'
+   34 |                 closesocket(m_Socket);
+      |                 ^~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/GameServer/PhongThanRelayClient.cpp:62:20: error: use of undeclared identifier 'AF_INET'
+   62 |         m_Socket = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
+      |                           ^~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/GameServer/PhongThanRelayClient.cpp:62:29: error: use of undeclared identifier 'SOCK_STREAM'
+   62 |         m_Socket = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
+      |                                    ^~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/GameServer/PhongThanRelayClient.cpp:62:42: error: use of undeclared identifier 'IPPROTO_TCP'
+   62 |         m_Socket = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
+      |                                                 ^~~~~~~~~~~
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

@@ -1,0 +1,1 @@
+PASS=24 FAIL=2 FAILED: ./LuaExtend.c ./ldo.c

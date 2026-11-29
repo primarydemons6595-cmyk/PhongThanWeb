@@ -1,0 +1,5 @@
+¿Æ¼¼µÈ¼¶	Í¼±ê	ÌáÊ¾ĞÅÏ¢
+1	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\16.spr	#Cã thÓ ®Æt 1 ®iÓm håi sinh t¹m thêi trong chiÕn ®Êu
+2	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\17.spr	#Cã thÓ ®Æt 2 ®iÓm håi sinh t¹m thêi trong chiÕn ®Êu
+3	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\18.spr	#Cã thÓ ®Æt 3 ®iÓm håi sinh t¹m thêi trong chiÕn ®Êu
+4	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\19.spr	#Cã thÓ ®Æt 4 ®iÓm håi sinh t¹m thêi trong chiÕn ®Êu

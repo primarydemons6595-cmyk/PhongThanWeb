@@ -1,0 +1,7 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.cpp:7:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/PtWebRelayClient.h:73:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/Interface/IClient.h:12:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/MultiServer/Rainbow/Interface/RainbowInterface.h:18:12: fatal error: 'windows.h' file not found
+   18 |                 #include <windows.h>
+      |                          ^~~~~~~~~~~
+1 error generated.

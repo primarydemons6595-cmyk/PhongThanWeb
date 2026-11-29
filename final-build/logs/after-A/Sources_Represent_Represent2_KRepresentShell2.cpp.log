@@ -1,0 +1,11 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/KRepresentShell2.cpp:8:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/KRepresentShell2.h:12:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/KImageStore2.h:12:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/../../Engine/Src/KCriticalSection.h:16:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/../../Engine/Src/KWin32.h:322:10: error: use of undeclared identifier 'memcmp'
+  322 | { return memcmp(&a, &b, sizeof(GUID)) == 0; }
+      |          ^~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/KRepresentShell2.cpp:25:10: fatal error: '../../Engine/src/KColors.h' file not found
+   25 | #include "../../Engine/src/KColors.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2 errors generated.

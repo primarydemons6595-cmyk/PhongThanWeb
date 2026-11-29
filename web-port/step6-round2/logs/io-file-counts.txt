@@ -1,0 +1,2 @@
+files with >=1 callsite: 57
+files matching fopen|CreateFile anywhere (incl decl/comment): 116

@@ -1,0 +1,26 @@
+ObjID	LiveSkillID	SkillLevel	MouseStyle	Description	MiniSpr
+355	1	1	35	#Th秓 Dc c蕄 1	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+356	1	1	35	#Th秓 Dc c蕄 1	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+357	1	1	35	#Th秓 Dc c蕄 1	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+358	1	2	35	#Th秓 Dc c蕄 2	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+359	1	3	35	#Th秓 Dc c蕄 3	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+360	1	4	35	#Th秓 Dc c蕄 4	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+361	1	5	35	#Th秓 Dc c蕄 5	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+362	1	6	35	#Th秓 Dc c蕄 6	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+363	1	7	35	#Th秓 Dc c蕄 7	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+364	1	8	35	#Th秓 Dc c蕄 8	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+365	1	8	35	#Th秓 Dc c蕄 8	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+366	1	9	35	#Th秓 Dc c蕄 9	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+367	1	9	35	#Th秓 Dc c蕄 9	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+368	1	10	35	#Th秓 Dc c蕄 10	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+369	1	10	35	#Th秓 Dc c蕄 10	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+370	1	10	35	#Th秓 Dc c蕄 10	\spr\item\生活技能图库\小图标\13-13小图标植物.spr
+378	4	1	37		
+371	3	4	36	#Kho竛g Th筩h c蕄 4 	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+372	3	5	36	#Kho竛g Th筩h c蕄 5	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+373	3	6	36	#Kho竛g Th筩h c蕄 6	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+374	3	7	36	#Kho竛g Th筩h c蕄 7	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+375	3	8	36	#Kho竛g Th筩h c蕄 8	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+376	3	9	36	#Kho竛g Th筩h c蕄 9	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+377	3	10	36	#Kho竛g Th筩h c蕄 10	\spr\item\生活技能图库\小图标\13-13小图标石头.spr
+383	3	1	36	#Thanh уng Kho竛g c蕄 1	\spr\item\生活技能图库\小图标\13-13小图标石头.spr

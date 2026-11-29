@@ -1,0 +1,32 @@
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.cpp:14:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.h:24:44: error: expected ')'
+   24 |         /* [iid_is][out] */ void __RPC_FAR *__RPC_FAR *ppvObject);
+      |                                            ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.h:22:53: note: to match this '('
+   22 |     virtual HRESULT STDMETHODCALLTYPE QueryInterface( 
+      |                                                     ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.h:24:34: error: 'void' must be the first and only parameter if specified
+   24 |         /* [iid_is][out] */ void __RPC_FAR *__RPC_FAR *ppvObject);
+      |                                  ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.cpp:45:34: error: unknown type name 'LPLONG'; did you mean 'PLONG'?
+   45 |     return InterlockedIncrement((LPLONG)&m_ulRefCount);
+      |                                  ^~~~~~
+      |                                  PLONG
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:175:15: note: 'PLONG' declared here
+  175 | typedef long *PLONG;
+      |               ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.cpp:50:46: error: unknown type name 'LPLONG'; did you mean 'PLONG'?
+   50 |     ULONG ulRefCount = InterlockedDecrement((LPLONG)&m_ulRefCount);
+      |                                              ^~~~~~
+      |                                              PLONG
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:175:15: note: 'PLONG' declared here
+  175 | typedef long *PLONG;
+      |               ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.cpp:62:40: error: expected ')'
+   62 |     /* [iid_is][out] */ void __RPC_FAR *__RPC_FAR *ppvObject)
+      |                                        ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/KSocketClient2.cpp:60:57: note: to match this '('
+   60 | HRESULT STDMETHODCALLTYPE KSocketClient2::QueryInterface( 
+      |                                                         ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

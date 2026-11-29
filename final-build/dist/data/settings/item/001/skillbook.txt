@@ -1,0 +1,105 @@
+Ãû³Æ	µÀ¾ßÖÖÀà	¾ßÌåÀà±ğ	ÏêÏ¸Àà±ğ(¼¼ÄÜID)	¶¯»­ÎÄ¼şÃû	¶ÔÓ¦Îï¼şË÷Òı	¿í¶È	¸ß¶È	ËµÃ÷ÎÄ×Ö	¼Û¸ñ	ÊÇ·ñµş·Å	¸ºÖØ	Í­Ç®¼Û¸ñ	ÊÇ·ñÓĞÌØÊâÍ¼Æ¬	ÊÇ·ñÓĞÌØÊâĞÔ±ğ	ÊÇ·ñ¿ÉÒÔ¶ªÆú	ÊÇ·ñ¿ÉÒÔ½»»»	ÊÇ·ñ¿ÉÒÔ¶Ä²©	ÊÇ·ñ°ÚÌ¯	PKµôÂä±ê¼Ç	´æÔÚÊ±¼ä	ÊÇ·ñ¿ÉÂôÉÌµê
+#Ch­ëng T©m L«i	7	0	3	spr\item\¼¼ÄÜÊé\µÀÊ¿_À×Ïµ_ÕÆĞÄÀ×.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 4	40	0	1	0	0	0	0	1	1	1	0		0
+#L­u Tinh Th¹ch	7	1	4	spr\item\¼¼ÄÜÊé\µÀÊ¿_ÍÁÏµ_Á÷ĞÇÊ¯.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 6	60	0	1	0	0	0	0	1	1	1	0		0
+#B¨ng TuyÕt ®¹n	7	2	5	spr\item\¼¼ÄÜÊé\µÀÊ¿_±ùÏµ_±ùÑ©µ¯.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 8	80	0	1	0	0	0	0	1	1	1	0		0
+#Tİch LŞch Háa	7	3	6	spr\item\¼¼ÄÜÊé\µÀÊ¿_»ğÏµ_Åùö¨»ğ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 10	100	0	1	0	0	0	0	1	1	1	0		0
+#Tinh Th«ng L«i HÖ	7	4	7	spr\item\¼¼ÄÜÊé\µÀÊ¿_À×Ïµ_¾«Í¨À×Ïµ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 14	1000	0	1	0	0	0	0	1	1	1	0		0
+#Thiªn Phong §Şa NhËn	7	5	8	spr\item\¼¼ÄÜÊé\µÀÊ¿_ÍÁÏµ_Ìì·æµØÈĞ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 18	3000	0	1	0	0	0	0	1	1	1	0		0
+#B¨ng C¬ TuyÕt Cèt	7	6	9	spr\item\¼¼ÄÜÊé\µÀÊ¿_±ùÏµ_±ù¼¡Ñ©¹Ç.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 22	5000	0	1	0	0	0	0	1	1	1	0		0
+#Phong l©m háa s¬n	7	7	10	spr\item\¼¼ÄÜÊé\µÀÊ¿_»ğÏµ_·çÁÖ»ğÉ½.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 26	7000	0	1	0	0	0	0	1	1	1	0		0
+#H¹n §Şa L«i	7	8	11	spr\item\¼¼ÄÜÊé\µÀÊ¿_À×Ïµ_ºµµØÀ×.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 30	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tinh Th«ng Thæ HÖ	7	9	12	spr\item\¼¼ÄÜÊé\µÀÊ¿_ÍÁÏµ_¾«Í¨ÍÁÏµ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 34	30000	0	1	0	0	0	0	1	1	1	0		0
+#ThiÕt M· B¨ng Qua	7	10	13	spr\item\¼¼ÄÜÊé\µÀÊ¿_±ùÏµ_ÌúÂí±ø¸ê.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 38	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tinh Th«ng Háa HÖ	7	11	14	spr\item\¼¼ÄÜÊé\µÀÊ¿_»ğÏµ_¾«Í¨»ğÏµ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 42	30000	0	1	0	0	0	0	1	1	1	0		0
+#Phong V©n L«i §éng	7	12	15	spr\item\¼¼ÄÜÊé\µÀÊ¿_À×Ïµ_·çÔÆÀ×¶¯.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 46	30000	0	1	0	0	0	0	1	1	1	0		0
+#Ngò Nh¹c TriÒu T«ng	7	13	16	spr\item\¼¼ÄÜÊé\µÀÊ¿_ÍÁÏµ_ÎåÔÀ³¯×Ú.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 50	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tinh Th«ng B¨ng HÖ	7	14	17	spr\item\¼¼ÄÜÊé\µÀÊ¿_±ùÏµ_¾«Í¨±ùÏµ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 54	30000	0	1	0	0	0	0	1	1	1	0		0
+#ThËp Ph­¬ng LiÖt Háa	7	15	18	spr\item\¼¼ÄÜÊé\µÀÊ¿_»ğÏµ_Ê®ÍòÁÒ»ğ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 58	30000	0	1	0	0	0	0	1	1	1	0		0
+#L«i Phong Gi¸p	7	16	19	spr\item\¼¼ÄÜÊé\µÀÊ¿_À×Ïµ_À×·ç¼×.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 62	30000	0	1	0	0	0	0	1	1	1	0		0
+#Thiªn B¨ng ®Şa liÖt	7	17	20	spr\item\¼¼ÄÜÊé\µÀÊ¿_ÍÁÏµ_Ìì±ÀµØÁÑ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 66	30000	0	1	0	0	0	0	1	1	1	0		0
+#B¨ng Phong B¹o	7	18	21	spr\item\¼¼ÄÜÊé\µÀÊ¿_±ùÏµ_±ù·ç±©.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 70	30000	0	1	0	0	0	0	1	1	1	0		0
+#Chóc Dung Ch©n Khİ	7	19	22	spr\item\¼¼ÄÜÊé\µÀÊ¿_»ğÏµ_×£ÈÚÕæÆø.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 74	30000	0	1	0	0	0	0	1	1	1	0		0
+#L«i §éng Cöu thiªn	7	20	23	spr\item\¼¼ÄÜÊé\µÀÊ¿_À×Ïµ_À×¶¯¾ÅÌì.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 78	30000	0	1	0	0	0	0	1	1	1	0		0
+#HuyÒn N÷ Bæ Thiªn	7	21	24	spr\item\¼¼ÄÜÊé\µÀÊ¿_ÍÁÏµ_ĞşÅ®²¹Ìì.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 82	30000	0	1	0	0	0	0	1	1	1	0		0
+#B¨ng Phong V¹n Lı	7	22	25	spr\item\¼¼ÄÜÊé\µÀÊ¿_±ùÏµ_±ù·âÍòÀï.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 86	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tam Muéi Ch©n Háa	7	23	26	spr\item\¼¼ÄÜÊé\µÀÊ¿_»ğÏµ_ÈıÎ¶Õæ»ğ.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 90	30000	0	1	0	0	0	0	1	1	1	0		0
+#TÕ HuyÕt tr¶m	7	24	27	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 6	60	0	1	0	0	0	0	1	1	1	0		0
+#L¨ng Ba Vi Bé	7	25	28	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_Áè²¨Î¢²½.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 12	500	0	1	0	0	0	0	1	1	1	0		0
+#Khai s¬n tr¶m	7	26	29	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_¿ªÉ½Õ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 18	3000	0	1	0	0	0	0	1	1	1	0		0
+#Håi Phong Tr¶m	7	27	30	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_»Ø·çÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 24	8000	0	1	0	0	0	0	1	1	1	0		0
+#§iÖn Quang Tr¶m	7	28	31	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_µç¹âÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 30	30000	0	1	0	0	0	0	1	1	1	0		0
+#Hoµnh Kh«ng Tr¶m	7	29	32	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_ºá¿ÕÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 36	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tinh Th«ng §o¶n §ao	7	30	33	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¾«Í¨¶Ìµ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 42	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tinh Th«ng Tr­êng §ao	7	31	34	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_¾«Í¨³¤µ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 42	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tam §Çu Lôc Thñ	7	32	35	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_ÈıÍ·Áù±Û.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 48	30000	0	1	0	0	0	0	1	1	1	0		0
+#HuyÒn B¨ng tr¶m	7	33	36	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_Ğş±ùÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 54	30000	0	1	0	0	0	0	1	1	1	0		0
+#Háa Quang Tr¶m	7	34	37	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_»ğ¹âÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 60	30000	0	1	0	0	0	0	1	1	1	0		0
+#Liªn Hoµn Tr¶m	7	35	38	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_Á¬»·Õ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 66	30000	0	1	0	0	0	0	1	1	1	0		0
+#L¹c §Şa Tr¶m	7	36	39	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_ÂäµØÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 72	30000	0	1	0	0	0	0	1	1	1	0		0
+#ThuÇn D­¬ng Hé ThÓ	7	37	40	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_´¿Ñô»¤Ìå.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 78	30000	0	1	0	0	0	0	1	1	1	0		0
+#Thiªn Qu©n Tr¶m	7	38	41	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_Ç§¾ûÕ¶.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 84	30000	0	1	0	0	0	0	1	1	1	0		0
+#Khuynh Thµnh NhÊt Kİch	7	39	42	spr\item\¼¼ÄÜÊé\¼×Ê¿_³¤±øÆ÷_Çã³ÇÒ»»÷.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 90	30000	0	1	0	0	0	0	1	1	1	0		0
+#Kim Cang chó	7	40	43	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_½ğ¸ÕÖä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 10	500	0	1	0	0	0	0	1	1	1	0		0
+#Th«i Th©n Chó	7	41	44	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_´İÉíÖä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 20	4000	0	1	0	0	0	0	1	1	1	0		0
+#Bæ T©m Chó	7	42	45	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_²¹ĞÄÖä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 30	30000	0	1	0	0	0	0	1	1	1	0		0
+#C­êng C«ng chó	7	43	46	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_Ç¿¹¥Öä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 40	30000	0	1	0	0	0	0	1	1	1	0		0
+#Ph¸ Gi¸p chó	7	44	47	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_ÆÆ¼×Öä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 50	30000	0	1	0	0	0	0	1	1	1	0		0
+#Bå §Ò chó	7	45	48	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_ÆĞÌáÖä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 60	30000	0	1	0	0	0	0	1	1	1	0		0
+#Tr¶m T©m Chó	7	46	49	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_Õ¶ĞÄÖä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 70	30000	0	1	0	0	0	0	1	1	1	0		0
+#TËt Phong chó	7	47	50	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_¼²·çÖä.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 80	30000	0	1	0	0	0	0	1	1	1	0		0
+#V¹n Cèt Toµn Kh«	7	48	51	spr\item\¼¼ÄÜÊé\ÒìÈË_Ä§·¨_Íò¹ÅÈ«¿İ.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 90	30000	0	1	0	0	0	0	1	1	1	0		0
+#Lùc SÜ tÕ	7	49	450	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_Á¦Ê¿¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 5	50	0	1	0	0	0	0	1	1	1	0		0
+#Tr­êng Cung tÕ	7	50	451	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_Ìì¾ı¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 15	1500	0	1	0	0	0	0	1	1	1	0		0
+#Thiªn Vò tÕ	7	51	452	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_ĞÇ¾ı¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 25	6000	0	1	0	0	0	0	1	1	1	0		0
+#Liªn Nç TÕ	7	52	453	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_Á¬åó¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 35	30000	0	1	0	0	0	0	1	1	1	0		0
+#Háa L«i TÕ	7	53	454	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_»ğÀ×¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 45	30000	0	1	0	0	0	0	1	1	1	0		0
+#To¸i Cèt tÕ	7	54	455	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_Ëé¹Ç¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 55	30000	0	1	0	0	0	0	1	1	1	0		0
+#L­u Tinh tÕ	7	55	456	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_Á÷ĞÇ¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 65	30000	0	1	0	0	0	0	1	1	1	0		0
+#Truy Hån tÕ	7	56	457	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_×·»ê¼À.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 75	30000	0	1	0	0	0	0	1	1	1	0		0
+#Phong QuyÓn Tµn V©n	7	57	458	spr\item\¼¼ÄÜÊé\ÒìÈË_ÕÙ»½ÊŞ_·ç¾í²ĞÔÆ.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 85	30000	0	1	0	0	0	0	1	1	1	0		0
+#Bµn Cæ khai thiªn	7	58	62	spr\item\¼¼ÄÜÊé\ÅÌ¹Å¿ªÌì.spr	39	1	1	#S¸ch kü n¨ng sèng	4	0	1	0	0	0	0	1	1	1	0		0
+#Ban M«n Léng Phñ	7	59	128	spr\item\¼¼ÄÜÊé\°àÃÅÅª¸«.spr	39	1	1	#S¸ch kü n¨ng sèng	4	0	1	0	0	0	0	1	1	1	0		0
+# HuyÕt ChiÕn Sa Tr­êng  	7	60	1481	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch kü n¨ng gi¸p sÜ cÊp 60	50000	0	1	0	0	0	1	1	1	1	0		0
+# DÜ ChiÕn D­ìng ChiÕn  	7	61	1482	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng Gi¸p SÜ Lv.120	50000	0	1	0	0	0	1	1	1	1	0		0
+# B¸ch ChiÕn D­ Sinh  	7	62	1483	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng Gi¸p SÜ Lv.180	50000	0	1	0	0	0	1	1	1	1	0		0
+# NghiÖp Háa PhÇn T©m  	7	63	1484	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng §¹o SÜ Lv.60	50000	0	1	0	0	0	1	1	1	1	0		0
+#H¹o Nhiªn Chİnh Khİ	7	64	1485	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng §¹o SÜ Lv.120	50000	0	1	0	0	0	1	1	1	1	0		0
+# DÉn Háa Thiªu Th©n  	7	65	1486	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng §¹o SÜ Lv.180	50000	0	1	0	0	0	1	1	1	1	0		0
+# §éc Hµnh Thiªn H¹  	7	66	1487	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 60	50000	0	1	0	0	0	1	1	1	1	0		0
+# Cæ HoÆc Chóng Sinh  	7	67	1488	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng DŞ Nh©n Lv.120	50000	0	1	0	0	0	1	1	1	1	0		0
+# V¹n §éc Hé Th©n  	7	68	1489	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng DŞ Nh©n Lv.180	50000	0	1	0	0	0	1	1	1	1	0		0
+# Xung Phong H·m TrËn	7	69	1496	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh Gi¸p SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+# Ho¹ §Şa Vi Lao  	7	70	1516	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh Gi¸p SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+# Bèi Thñy NhÊt ChiÕn  	7	71	1500	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh Gi¸p SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+# Phong Ho¶ Lang Yªn  	7	72	1502	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh Gi¸p SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+# TuyÖt Kinh §o¹n M¹ch  	7	73	1506	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh DŞ Nh©n	50000	0	1	0	0	0	1	1	1	1	0		0
+# Kh« Méc Phïng Xu©n  	7	74	1508	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh DŞ Nh©n	50000	0	1	0	0	0	1	1	1	1	0		0
+# H×nh Thiªn ChiÕn ı  	7	75	1510	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh DŞ Nh©n	50000	0	1	0	0	0	1	1	1	1	0		0
+# HËu Thæ Lu©n Håi  	7	76	1522	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh DŞ Nh©n	50000	0	1	0	0	0	1	1	1	1	0		0
+# §Şa Phóc Thiªn Phiªn	7	77	1512	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh §¹o SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+#Nam Minh Ly Háa 1	7	78	1513	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh §¹o SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+# Tô Lı Cµn Kh«n  	7	79	1520	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh §¹o SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+# Tiªn Nh©n ChØ Lé  	7	80	1515	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng ChuyÓn Sinh §¹o SÜ	50000	0	1	0	0	0	1	1	1	1	0		0
+#Nam Minh Ly Háa	7	81	1548	spr\item\ji_neng_shu\dao_shi_huo_xi_nanminglihuo.spr	39	1	1	#S¸ch kü n¨ng ®¹o sÜ cÊp 70	30000	0	1	0	0	0	1	1	1	1	0		0
+#§o¶n Binh Giao TiÕp	7	82	1557	spr\item\ji_neng_shu\jia_shi_duan_bing_daobingjiaojie.spr	39	1	1	#S¸ch Kü N¨ng Gi¸p SÜ Lv.70	30000	0	1	0	0	0	1	1	1	1	0		0
+#TriÖu håi	7	83	1551	spr\item\ji_neng_shu\yi_ren_mo_fa_zhaohuan.spr	39	1	1	#S¸ch kü n¨ng dŞ nh©n cÊp 70	30000	0	1	0	0	0	1	1	1	1	0		0
+#ThÊu Cèt ThØ	7	84	1696	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv10	500	0	1	0	0	0	1	1	1	1	0		0
+#NhÊt Nh©n Thµnh Qu©n	7	85	1701	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv20	4000	0	1	0	0	0	1	1	1	1	0		0
+#§iÖn Quang	7	86	1706	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv30	30000	0	1	0	0	0	1	1	1	1	0		0
+#G©y Næ	7	87	1711	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv40	30000	0	1	0	0	0	1	1	1	1	0		0
+#Èn th©n	7	88	1716	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv50	30000	0	1	0	0	0	1	1	1	1	0		0
+#Lo¹n ThÇn	7	89	1721	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv60	30000	0	1	0	0	0	1	1	1	1	0		0
+#§o¹t M¹ng	7	90	1726	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv80	30000	0	1	0	0	0	1	1	1	1	0		0
+#B¸ch Bé Xuyªn D­¬ng	7	91	1731	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv90	30000	0	1	0	0	0	1	1	1	1	0		0
+#K×nh Cung	7	92	1736	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv5	4	0	1	0	0	0	1	1	1	1	0		0
+#Oai Hïng	7	93	1741	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv15	1500	0	1	0	0	0	1	1	1	1	0		0
+#¦ng Nh·n	7	94	1746	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv25	6000	0	1	0	0	0	1	1	1	1	0		0
+#TËt Hµnh	7	95	1751	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv35	30000	0	1	0	0	0	1	1	1	1	0		0
+#Tinh Th«ng Tr­êng Cung	7	96	1756	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv45	30000	0	1	0	0	0	1	1	1	1	0		0
+#BÉy	7	97	1761	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv55	30000	0	1	0	0	0	1	1	1	1	0		0
+#CÊp Cøu	7	98	1766	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv65	30000	0	1	0	0	0	1	1	1	1	0		0
+#Phï Hîp	7	99	1771	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv75	30000	0	1	0	0	0	1	1	1	1	0		0
+#Ph¶n Kİch	7	100	1776	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv85	30000	0	1	0	0	0	1	1	1	1	0		0
+#Xuyªn T©m ThØ	7	101	1781	spr\item\¼¼ÄÜÊé\¼×Ê¿_¶Ì±øÆ÷_¼ÀÑªÕ¶.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ Lv70	30000	0	1	0	0	0	1	1	1	1	0		0
+#TiÔn Xuyªn C­¬ng Tr­êng	7	102	1786	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ ChuyÓn Sinh Lv60	50000	0	1	0	0	0	1	1	1	1	0		0
+#QuyÕt T©m Kiªn §Şnh	7	103	1791	spr\item\other\ÖîºîÖ®Êé.spr	39	1	1	#S¸ch Kü N¨ng Vò SÜ ChuyÓn Sinh Lv120	50000	0	1	0	0	0	1	1	1	1	0		0

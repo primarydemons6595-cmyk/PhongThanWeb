@@ -1,0 +1,66 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:10:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KWin32Wnd.h:20:34: error: unknown type name 'LPPOINT'; did you mean 'PPOINT'?
+   20 | ENGINE_API void g_ScreenToClient(LPPOINT lpPoint);
+      |                                  ^~~~~~~
+      |                                  PPOINT
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KWin32.h:76:11: note: 'PPOINT' declared here
+   76 | } POINT, *PPOINT;
+      |           ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:12:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:26:2: error: unknown type name 'LPDIRECTDRAW'
+   26 |         LPDIRECTDRAW            m_lpDirectDraw;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:27:2: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   27 |         LPDIRECTDRAWSURFACE     m_lpDDSPrimary;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:28:2: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   28 |         LPDIRECTDRAWSURFACE     m_lpDDSBackBuf;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:29:2: error: unknown type name 'LPDIRECTDRAWCLIPPER'
+   29 |         LPDIRECTDRAWCLIPPER m_lpClipper;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:57:28: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   57 |         BOOL            PresentWindowCanvas(LPDIRECTDRAWSURFACE surface, HWND window);
+      |                                             ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:66:2: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   66 |         LPDIRECTDRAWSURFACE CreateSurface(int nWidth, int nHeight);
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:67:25: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   67 |         void            BltToFrontBuffer(LPDIRECTDRAWSURFACE pSurface, RECT* pDestRect, RECT* pSrcRect);
+      |                                          ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:68:24: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   68 |         void            BltToBackBuffer(LPDIRECTDRAWSURFACE pSurface, RECT* pDestRect, RECT* pSrcRect);
+      |                                         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:90:2: error: unknown type name 'DDSURFACEDESC'
+   90 |         DDSURFACEDESC   ddsd;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:91:2: error: unknown type name 'HRESULT'
+   91 |         HRESULT                 hres;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:102:43: error: use of undeclared identifier 'DDLOCK_WAIT'
+  102 |         hres = m_lpDDSPrimary->Lock(NULL, &ddsd, DDLOCK_WAIT, NULL);
+      |                                                  ^~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:103:6: error: use of undeclared identifier 'DD_OK'
+  103 |         if (DD_OK == hres)
+      |             ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:128:2: error: unknown type name 'DDSURFACEDESC'
+  128 |         DDSURFACEDESC   ddsd;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:129:2: error: unknown type name 'HRESULT'
+  129 |         HRESULT                 hres;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:140:43: error: use of undeclared identifier 'DDLOCK_WAIT'
+  140 |         hres = m_lpDDSBackBuf->Lock(NULL, &ddsd, DDLOCK_WAIT, NULL);
+      |                                                  ^~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:141:6: error: use of undeclared identifier 'DD_OK'
+  141 |         if (DD_OK == hres)
+      |             ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDDraw.h:175:59: error: use of undeclared identifier 'DDBLT_WAIT'
+  175 |                     m_lpDDSPrimary->Blt(lpRect, m_lpDDSBackBuf, lpRect, DDBLT_WAIT, NULL);
+      |                                                                         ^~~~~~~~~~
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:21:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.h:54:2: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   54 |         LPDIRECTDRAWSURFACE     m_pSurface;
+      |         ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.

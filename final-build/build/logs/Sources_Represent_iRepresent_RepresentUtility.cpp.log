@@ -1,0 +1,21 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Represent/iRepresent/RepresentUtility.cpp:3:17: error: expected namespace name
+    3 | using namespace Gdiplus;
+      |                 ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Represent/iRepresent/RepresentUtility.cpp:22:2: error: unknown type name 'GdiplusStartupInput'
+   22 |         GdiplusStartupInput gdiplusStartupInput;
+      |         ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Represent/iRepresent/RepresentUtility.cpp:23:66: error: use of undeclared identifier 'Ok'
+   23 |         if(GdiplusStartup(&gdiplusToken, &gdiplusStartupInput, NULL) != Ok)
+      |                                                                         ^~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Represent/iRepresent/RepresentUtility.cpp:32:2: error: use of undeclared identifier 'GdiplusShutdown'
+   32 |         GdiplusShutdown(gdiplusToken);
+      |         ^~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Represent/iRepresent/RepresentUtility.cpp:37:27: error: unknown type name 'WCHAR'; did you mean 'TCHAR'?
+   37 | int GetEncoderClsid(const WCHAR* format, CLSID* pClsid)
+      |                           ^~~~~
+      |                           TCHAR
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:72:14: note: 'TCHAR' declared here
+   72 | typedef char TCHAR;
+      |              ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

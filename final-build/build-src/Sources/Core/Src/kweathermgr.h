@@ -1,0 +1,1 @@
+KWeatherMgr.h

@@ -1,0 +1,31 @@
+±àºÅ	Ãû³Æ	ÃèÊö	ÏÔÊ¾Í¼ËØ	ÊÇ·ñÒş²Ø	×éºÅ£¨×éÄÚÏÔÊ¾»¥³â£©
+1	#Sa Hån	#Thu phôc vµi tªn Sa Hån xem cã thu ®­îc tin tøc g× kh«ng	\spr\item\npcicon\É³»ê.spr	0	1
+2	#§ao CÇm	#Thu phôc mét tªn §ao CÇm (xanh) xem cã thu ®­îc tin tøc g× kh«ng	\spr\item\npcicon\µ¶Çİ.spr	0	2
+3	#Tr­ Tinh	#D­ Kh¸nh cho biÕt ®· nh×n thÊy 4 Tr­ Tinh thİch xem m­a sao b¨ng ë Hoang m¹c	\spr\item\npcicon\»ÄÖí.spr	0	3
+4	#Lôc Quy	#Thu phôc vµi tªn Lôc Quy xem cã thu ®­îc tin tøc g× kh«ng	\spr\item\npcicon\ÎäÊ¿¹ê.spr	0	4
+5	#Háa Ng­	#D­ Kh¸nh cho biÕt ®· tõng nh×n thÊy nh÷ng con c¸ kú qu¸i d­íi biÓn	\spr\item\npcicon\»ğÓã.spr	0	5
+6	#ThiÕt Ng­	#§i t×m ThiÕt Ng­ v­¬ng, biÕt ®©u sÏ cã manh mèi	\spr\item\npcicon\Ìú¿øÓã.spr	0	6
+7	#Háa Ma	#Háa Ma tuæi thä rÊt ng¾n, xem L­u Ly Tr¶n cã thÓ gióp nã siªu ®é kh«ng?	\spr\item\npcicon\ÑÒ½¬ÊŞ.spr	0	7
+8	#Phi Gi¸p	#D­ Kh¸nh nãi:N¨m x­a bé l¹c Phi Gi¸p kh«ng ph¸i ®i tinh anh nµo tham gia chiÕn ®Êu	\spr\item\npcicon\·É¼×.spr	0	8
+9	#Háa Tµ	#D­ Kh¸nh rÊt cã Ên t­îng víi Háa Tµ	\spr\item\npcicon\»ğĞ°.spr	0	9
+10	#S¬n D­¬ng yªu	#CÇn ph¶i siªu ®é c¸c Tinh Anh (lam) gièng nh­ siªu ®é Tø T­îng Tinh Linh vËy	\spr\item\npcicon\³¤³ËÉñ.spr	0	10
+11	#L«i Tr¹ch thÇn	#CÇn ph¶i siªu ®é c¸c Tinh Anh (lam) gièng nh­ siªu ®é Tø T­îng Tinh Linh vËy	\spr\item\npcicon\À×ÔóÉñ.spr	0	10
+12	#B¨ng Linh	#C¸c tinh anh cña B¨ng Linh téc ®· ph¹m sai lÇm trong cuéc chiÕn n¨m x­a	\spr\item\npcicon\±ùÁé.spr	0	11
+13	#Hµ Cèt	#N¨m x­a c¸c chiÕn binh Hµ Cèt ®· bŞ mÊt lı trİ, chØ biÕt sö dông søc m¹nh cña m×nh	\spr\item\npcicon\ÏºÈË.spr	0	12
+14	#Hµ Cèt	#N¨m x­a c¸c chiÕn binh Hµ Cèt ®· xuÊt toµn lùc ®Ó chøng minh thùc lùc cña m×nh	\spr\item\npcicon\ÏºÈË.spr	0	12
+15	#Hµ Cèt	#ChiÕn binh cña Hµ Cèt téc ch­a cã dŞp nh×n thÊy sù anh dòng cña D­ Kh¸nh	\spr\item\npcicon\ÏºÈË.spr	0	12
+16	#Lam qu¸i	#N¨m x­a c¸c chiÕn binhLam Qu¸i ®· bŞ mÊt lı trİ, chØ biÕt sö dông søc m¹nh cña m×nh	\spr\item\npcicon\Á×Ñı.spr	0	12
+17	#Lam qu¸i	#N¨m x­a c¸c chiÕn binh Lam Qu¸i ®· xuÊt toµn lùc ®Ó chøng minh thùc lùc cña m×nh	\spr\item\npcicon\Á×Ñı.spr	0	12
+18	#Lam qu¸i	#ChiÕn binh Lam Qu¸i téc ch­a cã dŞp nh×n thÊy sù anh dòng cña D­ Kh¸nh	\spr\item\npcicon\Á×Ñı.spr	0	12
+19	#D· Mao thÇn	#CÇn ph¶i siªu ®é c¸c Tinh Anh (lam) gièng nh­ siªu ®é Tø T­îng Tinh Linh vËy	\spr\item\npcicon\Ò°Ã«Éñ.spr	0	13
+20	#Th¹ch thÇn	#CÇn ph¶i siªu ®é c¸c Tinh Anh (lam) gièng nh­ siªu ®é Tø T­îng Tinh Linh vËy	\spr\item\npcicon\ÎäÂŞÉñ.spr	0	13
+21	#Lam Cèt	#Lam Cèt cßn sèng sãt bŞ c©m hÕt, ®Æc biÖt lµ c¸c Lam S¾c Tinh Anh	\spr\item\npcicon\ËÀÁé.spr	0	14
+22	#Bè ThÇn	#Bè ThÇn tİnh c¸ch nhu nh­îc, b¾t chóng lµm tï binh sÏ t¨ng thªm ®­îc nguån gi¸n ®iÖp	\spr\item\npcicon\ÏàÁøÉñ.spr	0	15
+23	#Ma N÷	#Mét tªn tï binh Lam S¾c HuyÔn Linh sÏ kh«ng thÓ biÕt hÕt bİ mËt	\spr\item\npcicon\»Ã¾«.spr	0	16
+24	#§íi Tr¹i	#§íi Tr¹i tİnh c¸ch thÊt th­êng, cÇn ph¶i t×m hiÓu thËt kü l­ìng	\spr\item\npcicon\Éİ±È·òÈË.spr	0	17
+25	#Lôc Ng« ThÇn	#Lôc Ng« ThÇn vèn ®a nghi, b¹n ph¶i ®Õn gÇn thªm chót n÷a	\spr\item\npcicon\Â½Îá´óÉñ.spr	0	18
+26	#ThiÕt Bè ¶o c¶nh	#Trªn Sa M¹c ChÕt h¾n ®· ®­îc bän tiÓu l©u la cøu	\spr\item\npcicon\»ìãç.spr	1	19
+27	#Kim Tr¹i ¶o c¶nh	#§«ng H¶i Long Uyªn ®· tõng l­u vÕt tİch cña Kim Tr¹i ¶o c¶nh	\spr\item\npcicon\ÇîÆæ.spr	1	20
+28	#C«n Bèi ¶o c¶nh	#B¶o tiªu vµ §¹i phu lu«n ®i theo C«n Bèi	\spr\item\npcicon\÷Ò÷Ñ.spr	1	21
+29	#Lam B¸ ¶o c¶nh	#Lam B¸ vèn tİnh ®a nghi, n6ó thñ h¹ cña nã bŞ tiªu diÖt, nã còng sÏ tù ®éng biÕn mÊt	\spr\item\npcicon\—ƒè».spr	1	22
+30	#§¹i §iªu ¶o c¶nh	#§¹i §iªu vèn lµ tö ®Şch cña Bµn Cæ, nã Èn n¸u trong Bİch Du Cung	\spr\item\npcicon\´óÅô.spr	1	23

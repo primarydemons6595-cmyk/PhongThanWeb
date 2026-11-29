@@ -1,0 +1,4 @@
+che do         : tu nhat ky sample-output/sample-access.log
+dong hop le    : 14 (mo rong co offset: 6, dong loi: 0, trong/comment: 2)
+muc hotlist    : 9 (nguyen file: 5, pak theo trang: 4, tong so trang pak: 17)
+hotlist        : sample-output/hotlist-from-log.json (257 byte)

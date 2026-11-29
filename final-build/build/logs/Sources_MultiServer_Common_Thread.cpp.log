@@ -1,0 +1,17 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Thread.cpp:38:25: error: no member named '_beginthreadex' in the global namespace
+   38 |                 m_hThread = (HANDLE)::_beginthreadex(0, 
+      |                                       ^~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Thread.cpp:114:23: error: no member named 'TerminateThread' in the global namespace; did you mean 'CreateThread'?
+  114 |         if ( m_hThread && !::TerminateThread( m_hThread, exitCode ) )
+      |                              ^~~~~~~~~~~~~~~
+      |                              CreateThread
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:398:15: note: 'CreateThread' declared here
+  398 | unsigned long CreateThread(void *sec, unsigned long stack, void *start, void *param, unsigned long flags, unsigned long *tid);
+      |               ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Thread.cpp:114:60: error: too few arguments to function call, expected 6, have 2
+  114 |         if ( m_hThread && !::TerminateThread( m_hThread, exitCode ) )
+      |                            ~~~~~~~~~~~~~~~~~                      ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:398:15: note: 'CreateThread' declared here
+  398 | unsigned long CreateThread(void *sec, unsigned long stack, void *start, void *param, unsigned long flags, unsigned long *tid);
+      |               ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 errors generated.

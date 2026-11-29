@@ -1,0 +1,28 @@
+wasm-ld: error: duplicate symbol: g_pIInlinePicSink
+>>> defined in obj/Sources_Engine_Src_Text.cpp.o
+>>> defined in obj/Sources_GameClient_PhongThanClient.cpp.o
+
+wasm-ld: error: duplicate symbol: g_pMusic
+>>> defined in obj/Sources_Core_Src_KCore.cpp.o
+>>> defined in obj/Sources_GameClient_PhongThanClient.cpp.o
+
+wasm-ld: error: duplicate symbol: IR_GetCurrentTime()
+>>> defined in obj/Sources_Core_Src_ImgRef.cpp.o
+>>> defined in obj/Sources_GameClient_Ui_Elem_UiImage.cpp.o
+
+wasm-ld: error: duplicate symbol: l_Time
+>>> defined in obj/Sources_Core_Src_ImgRef.cpp.o
+>>> defined in obj/Sources_GameClient_Ui_Elem_UiImage.cpp.o
+
+wasm-ld: error: duplicate symbol: IR_UpdateTime()
+>>> defined in obj/Sources_Core_Src_ImgRef.cpp.o
+>>> defined in obj/Sources_GameClient_Ui_Elem_UiImage.cpp.o
+
+wasm-ld: error: duplicate symbol: g_GetGameScriptFunNum()
+>>> defined in obj/Sources_Core_Src_ScriptFuns.cpp.o
+>>> defined in obj/Sources_GameClient_Ui_ShortcutKey.cpp.o
+
+wasm-ld: error: duplicate symbol: GameScriptFuns
+>>> defined in obj/Sources_Core_Src_ScriptFuns.cpp.o
+>>> defined in obj/Sources_GameClient_Ui_ShortcutKey.cpp.o
+emcc: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_yf7kxkzd.rsp.utf-8' failed (returned 1)

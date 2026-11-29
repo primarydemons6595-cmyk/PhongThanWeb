@@ -1,0 +1,131 @@
+--- KDSound.h API ---
+20:	BOOL					Init();
+21:	void					Exit();
+24:	BOOL					CreateDirectSound();
+25:	BOOL					CreatePrimarySoundBuffer();
+--- DS API calls in KDSound.cpp ---
+      1 120:CreateSoundBuffer
+      1 85:DirectSoundCreate
+      1 88:DirectSoundCreate
+      1 93:SetCooperativeLevel
+      1 96:SetCooperativeLevel
+--- buffer methods used (all sound files) ---
+      3 ->Unlock(
+      3 ->SetVolume(
+      3 ->Play(
+      3 ->Lock(
+      3 ->GetStatus(
+      2 ->Stop(
+      2 ->SetPan(
+      2 ->SetCurrentPosition(
+      2 ->Restore(
+      1 ->SetFormat(
+--- all ->Method on DS buffers broader ---
+--- formats ---
+KMusic.cpp:163:		g_MessageBox("KWavMusic : Create sound buffer failed");
+--- sound class hierarchy ---
+KDSound.h:12:class ENGINE_API KDirectSound
+KWavSound.h:14:class ENGINE_API KWavSound
+KMusic.h:16:class ENGINE_API KMusic
+KWavMusic.h:15:class ENGINE_API KWavMusic : public KMusic
+KMp3Music.h:16:class ENGINE_API KMp3Music : public KMusic
+KMpgMusic.h:16:class ENGINE_API KMpgMusic : public KMusic
+KMp4Audio.h:16:class ENGINE_API KMp4Audio : public KMp3Music
+KSoundCache.h:14:class ENGINE_API KSoundCache : public KCache
+--- KWavSound buffer calls ---
+--- KMusic.cpp structure ---
+7:// Desc:	Wave Stream Music Class
+157:	dsbdesc.lpwfxFormat = &m_WaveFormat;
+163:		g_MessageBox("KWavMusic : Create sound buffer failed");
+344:	dwBytesRead = ReadWaveData((PBYTE)lpvPtr1, dwBytes1);
+392:// 函数:	ReadWaveData
+398:DWORD KMusic::ReadWaveData(LPBYTE lpBuf, DWORD dwLen)
+--- mp3 decode lib ---
+4:// File:	KMp3Music.cpp
+13:#include "mp3lib.h"
+14:#include "KMp3Music.h"
+16:#define MP3_BUFSIZE 60000 // mp3 data buffer
+46:typedef long (*mp3_decode_head)(unsigned char *buf, MPEG_HEAD* head);
+47:typedef long (*mp3_decode_init)(MPEG_HEAD *head,
+53:typedef void (*mp3_decode_info)(DEC_INFO *info);
+54:typedef void (*mp3_decode_data)(unsigned char *mp3, 
+55:								int *mp3_size,
+60:static mp3_decode_head Mp3DecodeHead = NULL;
+61:static mp3_decode_init Mp3DecodeInit = NULL;
+62:static mp3_decode_info Mp3DecodeInfo = NULL;
+63:static mp3_decode_data Mp3DecodeData = NULL;
+64:static BOOL LoadMp3Lib();
+65:static void FreeMp3Lib();
+KMp3Music.h:28:	virtual DWORD Mp3Decode(PBYTE lpPcmBuf, DWORD dwBufLen);
+--- SoundShell in client ---
+--- mp3 dll load ---
+68:// 功能:	加载 Mp3Lib.dll
+76:	g_GetFullPath(szPathName, "\\mp3lib.dll");
+77:	m_hDll = LoadLibrary(szPathName);
+80:		g_DebugLog("Can't load mp3lib.dll!");
+83:	Mp3DecodeHead = (mp3_decode_head)GetProcAddress(m_hDll, "mp3_decode_head");
+84:	Mp3DecodeInit = (mp3_decode_init)GetProcAddress(m_hDll, "mp3_decode_init");
+85:	Mp3DecodeInfo = (mp3_decode_info)GetProcAddress(m_hDll, "mp3_decode_info");
+86:	Mp3DecodeData = (mp3_decode_data)GetProcAddress(m_hDll, "mp3_decode_data");
+89:		g_DebugLog("There are errors in Mp3lib.dll!");
+93:	g_DebugLog("Mp3lib.dll load Ok!");
+--- KWavSound plays via? ---
+24:	g_MemZero(m_Buffer, sizeof(m_Buffer));
+51:	if (!g_pDirectSound) return FALSE;
+52:	pDirectSound = g_pDirectSound->GetDirectSound();
+65:	desc.dwBufferBytes = WavFile.GetWaveSize();
+70:	hres = pDirectSound->CreateSoundBuffer(&desc, &m_Buffer[0], NULL);
+77:	hres = m_Buffer[0]->Lock(0, WavFile.GetWaveSize(),
+86:	hres = m_Buffer[0]->Unlock(lpAudio, dwBytes, NULL, 0);
+93:		pDirectSound->DuplicateSoundBuffer(m_Buffer[0], &m_Buffer[i]);
+108:		SAFE_RELEASE(m_Buffer[i]);
+112:// 函数:	GetFreeBuffer
+113:// 功能:	取得空闲的SoundBuffer
+115:// 返回:	Sound Buffer Index
+117:int KWavSound::GetFreeBuffer()
+124:		if (m_Buffer[i] == NULL)
+127:		m_Buffer[i]->GetStatus(&Status);
+130:			//m_Buffer[i]->Restore();
+139:// 函数:	GetPlayBuffer
+140:// 功能:	取得正在播放的SoundBuffer
+142:// 返回:	Sound Buffer Index
+144:int KWavSound::GetPlayBuffer()
+--- client sound init ---
+53:KMusic *g_pMusic = NULL;
+392:    m_Sound.Init();
+404:    g_pCoreShell->SetMusicInterface((KMusic * ) & m_Music);
+408:    g_pMusic = &m_Music;
+458:    g_pMusic = NULL;
+462:        g_pCoreShell->SetMusicInterface(NULL);
+474:    m_Music.Close();
+475:    m_Sound.Exit();
+--- Core sound shell ---
+--- streaming: KMusic buffer refill ---
+23:	m_pSoundNotify = NULL;
+41:// 函数:	ThreadFunction
+46:void KMusic::ThreadFunction(void* lpParam)
+51:		if (!pMusic->HandleNotify())
+85:	if (!InitSoundNotify())
+95:	m_Thread.Create(ThreadFunction, this);
+110:	m_Thread.WaitForExit();
+111:	FreeSoundNotify();
+218:// 函数:	InitSoundNotify
+219:// 功能:	创建SoundNotify
+223:BOOL KMusic::InitSoundNotify()
+232:	m_PosNotify[0].dwOffset		= 0;
+233:	m_PosNotify[0].hEventNotify	= m_hEvent[0];
+234:	m_PosNotify[1].dwOffset		= m_dwBufferSize / 2;
+235:	m_PosNotify[1].hEventNotify	= m_hEvent[1];
+--- volume/pan ranges at call sites ---
+Core/Src/KMapMusic.cpp:186:			g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:233:				g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:244:				g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:257:				g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:264:					g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:286:			g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:296:			g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:354:					g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:364:			g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:380:				g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:409:		g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);
+Core/Src/KMapMusic.cpp:423:		g_pMusic->SetVolume(GAMEVALUE_TO_HUNDREDTHS_OF_DECIBELS);

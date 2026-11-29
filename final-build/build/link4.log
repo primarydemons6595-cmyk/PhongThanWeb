@@ -1,0 +1,27 @@
+wasm-ld: warning: function signature mismatch: SetCurrentDirectoryA
+>>> defined as (i32) -> void in obj/Sources_Engine_Src_KScanDir.cpp.o
+>>> defined as (i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: KItemGenerator::GetEquipmentTemplate(int, int) const
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: KItemGenerator::GetEquipmentTemplate(int, int) const
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: KItemGenerator::GetEquipmentTemplate(int, int) const
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: ItemGen
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: KItemGenerator::GetEquipmentTemplate(int, int) const
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_allocate_exception
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: std::bad_array_new_length::bad_array_new_length()
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: typeinfo for std::bad_array_new_length
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: std::bad_array_new_length::~bad_array_new_length()
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_throw
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_allocate_exception
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: typeinfo for std::length_error
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: std::length_error::~length_error()
+wasm-ld: error: too many errors emitted, stopping now (use -error-limit=0 to see all errors)
+emcc: warning: link failed with undefined C++ symbols. Try linking with 'em++' or passing '-sDEFAULT_TO_CXX'
+emcc: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_potmaazd.rsp.utf-8' failed (returned 1)

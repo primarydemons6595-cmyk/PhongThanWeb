@@ -1,0 +1,1 @@
+Không file gốc nào bị sửa ở bước 3: transport là 2 file MỚI (PtWebRelayClient.h/.cpp) đặt cạnh ClientStage trong Sources/MultiServer/Rainbow/, toàn bộ nội dung nằm trong #if defined(__EMSCRIPTEN__). Vì vậy thư mục backup này trống một cách có chủ ý -- không có bản gốc nào cần sao lưu. File KSG_EncodeDecode.cpp có trạng thái M trong git là của bước 1 (asm), không phải bước 3.

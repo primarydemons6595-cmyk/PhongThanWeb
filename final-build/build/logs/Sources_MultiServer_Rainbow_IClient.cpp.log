@@ -1,0 +1,13 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/IClient.cpp:4:19: error: redefinition of 'IID_IESClient'
+    4 | static const GUID IID_IESClient = 
+      |                   ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Headers/IClient.h:18:14: note: previous definition is here
+   18 | DEFINE_GUID( IID_IESClient, 
+      |              ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/IClient.cpp:8:19: error: redefinition of 'IID_IClientFactory'
+    8 | static const GUID IID_IClientFactory = 
+      |                   ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Headers/IClient.h:89:14: note: previous definition is here
+   89 | DEFINE_GUID( IID_IClientFactory, 
+      |              ^
+2 errors generated.

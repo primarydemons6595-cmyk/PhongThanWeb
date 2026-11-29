@@ -1,0 +1,6 @@
+Sources/Core/Src/LegacyDropPreflight.cpp
+Sources/Core/Src/LegacyDropRuntime.cpp
+Sources/Core/Src/CoreServerShell.cpp
+Sources/Engine/Src/md5.cpp
+Sources/Library/LuaLib/src/ltests.c
+Sources/Library/LuaLib/src/lua.c

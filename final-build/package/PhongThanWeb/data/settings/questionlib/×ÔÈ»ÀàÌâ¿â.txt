@@ -1,0 +1,507 @@
+ĞòºÅ	Ñ¡Ïî¸öÊı	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	Ñ¡Ïî5	Ñ¡Ïî6	´ğ°¸ĞòºÅ
+1	4	#B­ím ph¸t hiÖn ra ®­îc mïi h­¬ng nhê vµo ®©u?	#M¾t	#Hai r©u ë phİa tr­íc	#Kh¶ n¨ng b¾t mïi cao	#Khøu gi¸c			2
+2	4	#Hång Méc ®­îc xem lµ thÇn méc, nh÷ng kh¸i niÖm nµo d­íi ®©y kh«ng ®óng?	#Lµ mét lo¹i gç tèt dïng ®Ó chÕ biÕn ®å gia dông	#Th­êng sèng ë nh÷ng khu vùc cao tõ 1500 -2000 mĞt so víi mÆt n­íc biÓn.	#Ph¸t triÓn rÊt nhanh	#Lµ mét hiÖn t­îng l¹ xuÊt hiÖn thêi Tam ThÕ §ång §­êng			3
+3	4	#Ho¹t hãa th¹ch Ng©n h¹nh cßn gäi lµ C«ng tö thô bëi chóng cã nh÷ng ®Æc ®iÓm sau ®©y:	#Cµnh l¸ ®an ken vµo nhau	#Sinh tr­ëng chËm	#L¸ c©y xanh tèt quanh n¨m	#Da c©y xï x×			2
+4	4	#Mét lo¹i cá dŞa th­êng mäc chung víi lóa, cã thÓ lµm thuèc. §ã lµ:	#Xa tiÒn th¶o	#CÈu vÜ th¶o	#Kim ng­ th¶o	#Lan th¶o			2
+5	4	#§á lße loÑt th­êng ®Ó chØ nh÷ng vËt nµo d­íi ®©y?	#Loµi d­¬ng xØ n­íc	#§éng vËt phï du	#Tïng méc	#NÊm			1
+6	4	# Thñy hå l« th­êng ®Ó chØ loµi nµo d­íi ®©y:	#Nhôy hoa	#Qu¶	#Th©n	#L¸			4
+7	4	#Tø qu©n tö dïng ®Ó chØ:	#Mai, cóc, tróc, sen	#Tïng, cóc, tróc, lan	#Sen, cóc, tróc, tïng	#Mai, cóc, tróc, lan			4
+8	4	#Sinh tån vµ ph¸t triÓn liªn quan ®Õn ngµnh nµo d­íi ®©y?	#Sinh häc	#Khoa häc tù nhiªn	#M«i tr­êng	#Y häc			1
+9	4	#T­¬ng nho dÜ muéi c©u nãi nµy dïng ®Ó chØ hµnh ®éng gióp ®ì nhau khi khã kh¨n, nghÜa gèc ban ®Çu cña nã lµ ®Ó chØ:	#Gi÷a chim víi chim	#Gi÷a c¸ víi c¸	#Gi÷a ngùa víi ngùa	#gi÷a ng­êi víi ng­êi			2
+10	4	#N¨m 1934 n­íc Mü bŞ mét trËn thiªn tai tµn ph¸, ®ã lµ:	#B·o	#§éng ®Êt	#Sãng thÇn	#B·o c¸t			1
+11	4	#AIDS lµ mét lo¹i:	#Virus DNA	#VirusRNA	#Sinh vËt ®¬n bµo	#Sinh vËt ®a bµo			2
+12	4	#DNA tªn tiÕng Hoa gäi lµ:	#H¹ch d­êng	#TuyÕn phiªu	#Bµo mËt	#Tho¸t d­ìng			4
+13	4	#DNA chñ yÕu tån t¹i ë:	#TÕ bµo chÊt	#Mµng tÕ bµo	#NhiÔm s¾c thÓ	#N¬i kh¸c			3
+14	4	#Virus SARS cã d¹ng:	#H×nh nãn	#vu«ng	#H×nh cÇu	#H×nh èng			4
+15	4	#Con ®­êng l©y nhiÔm HIV th«ng qua:	#Da	#Hİt thë	#M¸u	#Ngñ chung			3
+16	4	#HIV cßn gäi lµ héi chøng suy gi¶m miÔn dŞch m¾c ph¶i, viÕt t¾t cña ch÷ tiÕng anh:	#AIDS	#ALDS	#ADIS	#ASDI			1
+17	4	#HuyÖt nµo d­íi ®©y kh«ng thÓ lµm gi¶m say tµu xe:	#HuyÖt th¸i d­¬ng	#HuyÖt ©n ®­êng	#HuyÖt thÇn ®×nh	#HuyÖt tø b¸ch			4
+18	4	#Thêi ®iÓm ®Ó nhç r¨ng tèt nhÊt lµ:	#Kho¶ng 6 giê s¸ng	#Kho¶ng 4 giê s¸ng	#Kho¶ng 12 giê tr­a	#Kho¶ng 9 giê s¸ng			1
+19	4	#C¸ heo tr¾ng dùa vµo ®©u ®Ó ®Şnh vŞ?	#ThŞ gi¸c	#Thİnh gi¸c	#Xóc gi¸c	#Khøu gi¸c			2
+20	4	#C¸ heo tr¾ng İt xuÊt hiÖn ë vïng biÓn cña n­íc:	#Braxil	#Trung Quèc	#Ph¸p	#§øc			2
+21	4	#C¸ heo tr¾ng thuéc ®éng vËt nµo?	#C¸	#Loµi bß s¸t	#§éng vËt cã vó	#Loµi l­ìng c­			3
+22	4	#GÊu tr¾ng sinh tr­ëng ë ®©u?	#Th¶o nguyªn Ch©u Phi	#B¾c cùc	#Sa m¹c	#Rõng nhiÖt ®íi			2
+23	4	#Ng­êi da tr¾ng th­êng cã mµu m¾t xanh bëi v×:	#Cã nhiÒu s¾c tè xanh	#NhiÒu vi ta min	#Cã mét chÊt ®Æc biÖt mµu xanh	#ThiÕu s¾c tè ®en			4
+24	4	#Hoa loa kÌn tr­îng tr­ng cho:	#T×nh yªu	#T×nh b¹n	#Xin lçi	#ThuÇn khiÕt			4
+25	4	#Hoa b¸ch hîp kÕt hîp víi ng©n h¹nh cã t¸c dông:	#Bæ m¸u	#Xoa dŞu vÕt th­¬ng	#An thÇn	#Bæ thËn			4
+26	4	#B¸ch héi huyÖt ë:	#Gi÷a ®Ønh ®Çu	#Hai bªn th¸i d­¬ng	#Ên ®­êng	#D­íi 2 hèc m¾t			1
+27	4	#Vua cña loµi hoa lµ:	#Hoa hång	#Hoa mÉu ®¬n	#Hoa sen	#Hoa Cóc			2
+28	4	#§­îc x­ng ho¹t hãa th¹ch lµ:	#Ng©n h¹nh	#C©y hße	#Lª	#Tïng			1
+29	4	#§­îc gäi thùc vËt ho¹t hãa th¹ch lµ:	#Ng©n Sam	#Thñy sam	#C¸p tö	#Thèc sam			2
+30	4	#Lo¹i thùc vËt nµo d­íi ®©y ®­îc xem lµ vua cña c¸c loµi vËt?	#Long nh·n	#C©y b«ng gßn	#Cóc phó quı	#Hoa sen			2
+31	4	#Loµi c¸ nµo d­íi ®©y ®­îc xem lµ anh hóng qu¸n qu©n thî lÆn?	#C¸ voi xanh	#C¸ voi b«ng	#C¸ mËp	#C¸ k×nh			3
+32	4	#Vua cña c¸c loµi c©y lµ:	#C©y th©n méc	#Loµi d­¬ng xØ	#Loµi song m©y	#Loµi th©n th¶o			3
+33	4	#Loµi ®éng vËt ®­îc xem lµ dµn nh¹c d­íi n­íc, ®ã lµ:	#C¸ heo ®Çu to	#C¸ voi xanh	#C¸ mËp	#C¸ voi b«ng			1
+34	4	#D¬i cã thÓ ®Şnh vŞ vµo ban ®ªm lµ nhê:	#ThŞ gi¸c	#Thİnh gi¸c	#VŞ gi¸c	#Sãng siªu ©m			4
+35	4	#Tim cña ®éng vËt cã vï n»m ë:	#Phİa d­íi bªn tr¸i	#Phİa trªn bªn tr¸i	#Ph¸i d­íi bªn ph¶i	#Ph¸i trªn bªn ph¶i			1
+36	4	#D©y thÇn kinh ®iÒu khiÓn nh·n cÇu gåm:	#6	#8	#10	#12			1
+37	4	#§Ëu t»m cßn cã tªn gäi kh¸c lµ:	#§Ëu hå	#§Ëu la h¸n	#§Ëu xanh	#§Ëu nµnh			1
+38	4	#D©u t©y lo¹i thùc vËt th©n:	#Gç	#Th¶o	#Th©n bß	#Qu¶			3
+39	4	#Hoa cña c©y d©y t©y th­êng cã mµu:	#Hång	#Lam	#Hoµng	#B¹ch			4
+40	4	#Loµi c¸ ®Î nhiÒu trøng nhÊt lµ:	#Ca diÕt	#C¸ chĞp	#C¸ chµy	#C¸ la h¸n			4
+41	4	#Cæ cña H­u cao cæ cã mÊy ®èt?	#07:00	#05:00	#03:00	#09:00			1
+42	4	#Cæ cña h­u dµi, cæ cña nhiÕm ng¾n lµ bëi v×:	#Cæ h­u cã nhiÒu ®èt	#NhiÕm kh«ng cã ®èt x­¬ng cæ	#H­u ¨n l¸ c©y trªn cao	#H­u cÇn quan s¸t tõ xa			3
+43	4	#§Ó ph©n biÖt nÊm vµ vi khuÈn dùa vµo:	#Vi khuÈn, ch©n khuÈn	#Ch©n khuÈn, vi trïng	#Vi trïng, vi trïng	#Ch©n khuÈn, ch©n khuÈn			3
+44	4	#H¹t cã thÓ gieo trång mäc thµnh c©y:	#D©u t©y	#Kh­¬ng	#G¹o	#Khoai t©y			3
+45	4	#TrÇn b× ®­îc lµm tõ vá cña tr¸i c©y nµo?	#Quıt	#Cam	#t¾c	#Chanh			3
+46	4	#Mét ng­êi lín trung b×nh mçi ngµy cÇn bao nhiªu kh«ng khİ?	#12 mĞt khèi	#14 mĞt khèi	#16 mĞt khèi	#10 mĞt khèi			2
+47	4	# Tãc cña mét ng­êi tr­ëng thµnh kho¶ng bao nhiªu sîi?	#10 v¹n	#100 v¹n	#10000000 sîi	#1 v¹n			1
+48	4	#Mét ng­êi lín mét lóc cã thÓ uèng bao nhiªu n­íc?	#kho¶ng 500ml	#kho¶ng1000ml	#kho¶ng2000ml	#kho¶ng3000ml			4
+49	4	#Hµm r¨ng cña ng­êi tr­ëng thµnh cã tÊt c¶ bao nhiªu c¸i?	#28	#30	#32	#34			3
+50	4	#Tªn tiÕng anh viÕt t¾t cña mét lo¹i bÖnh xuÊt hiÖn c¸ch ®©y kh«ng l©u	#SARS	#ARDS	#RDS	#DIC			2
+51	4	#D¹ dµy cña mét ng­êi tr­ëng thµnh khi nhŞn ®ãi vµ ¨n no t¨ng lªn bao nhiªu lÇn?	#2 lÇn	#5 lÇn	#10 lÇn	#20 lÇn			4
+52	4	#Qu¶ nµo d­íi ®©y ¨n xong uèng n­íc l· dÔ bŞ ®au bông?	#T¸o	#Lª	#Cµ chua	#Hång			4
+53	4	#Nguyªn nh©n th­êng hay ®á mÆt lµ g×?	#Do m¾c cì	#ë l©u ngoµi n¾ng	#HuyÕt ¸p t¨ng gi¶m thÊt th­êng	#Do c¬ thÓ thiÕu n­íc			1
+54	4	#Ngoµi c¸ voi ra cßn ®éng vËt nµo to lín d­íi n­íc n÷a kh«ng?	#B¸o biÓn	#Voi biÓn	#S­ tö biÓn	#H¶i cÈu			2
+55	4	#Theo truyÒn thuyÕt, h×nh d¸ng ban ®Çu cña ph­îng hoµng lµ:	#Khæng T­íc	#¤ Nha	#TrÜ Kª	#Uyªn ¦¬ng			3
+56	4	#Theo truyÒn thuyÕt Hµm xa x¹ ¶nh lµ:	#Mét lo¹i c¸	#Mét lo¹i trïng	#Mét lo¹i chim	#Mét lo¹i hoa			2
+57	4	#KÑo hå l« ®­îc lµm tõ nguyªn liÖu:	#S¬n trµ	#T¸o hång	#S¬n d­îc	#T¸o ®en			1
+58	4	#Mïa xu©n còng lµ mïa sinh s¶n cña:	#Õch	#VŞt	#Nßng näc	#Ngçng trêi			2
+59	4	#Loµi ®éng vËt nµo d­íi ®©y ®­îc xem lµ to lín, dòng m·nh nhÊt?	#Voi	#Hæ	#Rång	#C¸ voi xanh			4
+60	4	#Loµi ®éng vËt nµo d­íi ®©y dïng tiÕng kªu ®Ó quyÕn rñ b¹n t×nh?	#Õch	#§iÓu	#DÕ mÌn	#C¸ heo			1
+61	4	#C¸ voi #ã##H­¬ng K×nh###ó#¸#####ÄH­¬ng #####º	##µLan H­¬ng	#ã·##H­¬ng	###µ#H­¬ng	#Long ##H­¬ng			4
+62	4	#Dùa vµo ®©u ®Ó biÕt ®­îc tuæi cña ngùa?	#R¨ng	#Mãng	#Bêm	#Mİ m¾t			1
+63	4	#ë ®é cao, bé phËn h« hÊp nµo cña con ng­êi cÇn thay ®æi?	#3	#4	#5	#6			2
+64	4	#YÕu tè m«i tr­êng nµo lµm cho khoai lang gi¶m tinh bét?	#14	#15	#16	#17			2
+65	4	#ë nhiÖt ®é nµo khoai t©y dÔ nÈy mÇm?	#4	#3	#2	#1			2
+66	4	#Trõ nh÷ng tr­êng hîp ngo¹i lÖ, tim cña ng­êi n»m ë ®©u?	#D­íi	#Trªn	#Tr¸i	#Ph¶i			3
+67	4	#TÇng « z«n gióp ng¨n:	#¸nh s¸ng	#Tia hång ngo¹i	#Tia tö ngo¹i	#Läc kh«ng khİ			3
+68	4	#Tuæi thä cña voi lµ bao nhiªu?	#20	#30	#50	#100			4
+69	4	#R¨ng cña voi b×nh th­êng mçi n¨m dµi bao nhiªu cm?	#12 cm	#15cm	#17cm	#19cm			3
+70	4	#Mçi phót voi hİt thë mÊy lÇn?	#10 lÇn	#20 lÇn	#100 lÇn	#200 lÇn			1
+71	4	#GÊu tróc con míi sinh nÆng bao nhiªu?	#Kho¶ng 100 gram	#Kho¶ng 500 gram	#Kho¶ng 1000 gram	#Kho¶ng 1500 gram			1
+72	4	#R¨ng thá th­êng ®Ó chØ:	#R¨ng cöa	#R¨ng to	#R¨ng hµm nhá	#R¨ng hµm lín			4
+73	4	#Kangaroo cã thÓ nh¶y xa bao nhiªu?	#Kho¶ng 7m	#Kho¶ng 5m	#Kho¶ng 3m	#Kho¶ng 1m			3
+74	4	#SÕu ®Çu ®á di chuyÓn vÉn d÷ nguyªn ®éi h×nh, h·y cho biÕt ®ã lµ nh÷ng h×nh nµo?	#110	#90	#45	#30			1
+75	4	#MËt do c¬ quan nµo bµi tiÕt ra?	#Tói mËt	#TÕ bµo gan	#èng mËt	#TuyÕn tôy			2
+76	4	#Protein sau khi tiªu hãa ®­îc ph©n gi¶i thµnh:	#A xİt a-min	#Lipit	#Anbumin	#ChÊt ®­êng			1
+77	4	#Khi gång lªn c¬ b¾p sÏ cã hiÖn t­îng nh­ thÕ nµo?	#Co rót l¹i	#Kh«ng co thay ®æi g×	#Ng¾n l¹i	#Dµi ra			3
+78	4	#Khi khøu gi¸c cña b¹n kh«ng cßn c¶m gi¸c, rÊt cã thÓ:	#C¬ quan h« hÊp yÕu ®i	#Gan suy yÕu	#Tim suy yÕu	#Phæi suy yÕu			4
+79	4	#Trªn tr¸i ®Êt cã kho¶ng bao nhiªu loµi thùc vËt?	#480000 loµi	#380000 loµi	#280000 loµi	#30 loµi			2
+80	4	#Trªn tr¸i ®Êt loµi ®éng vËt nµo to nhÊt?	#Hµ m·	#Voi	#C¸ voi xanh	#Khñng long			3
+81	4	#§éng vËt cã vó lín nhÊt hµnh tinh lµ:	#Khñng long	#Voi	#C¸ voi	#Tª gi¸c			3
+82	4	#§«ng trïng h¹ th¶o lµ:	#Vi khuÈn	#S©u bä	#Siªu vi trïng	#NÊm			4
+83	4	#Ph©n lo¹i ®éng vËt sÕp tõ lín ®Õn nhá lÇn l­ît nh­ sau:	#C­¬ng, méc, giíi, m«n khoa, thuéc, chñng	#Thuéc, chñng, giíi, m«n, c­¬ng, môc, khoa	#Giíim m«n, c­¬ng, khoa, thuéc, chñng	#Giíi, m«n, thuéc, chñng, c­¬ng, môc, khoa			3
+84	4	#Giíi ®éng vËt ®­îc ph©n thµnh mÊy m«n?	#9	#12	#16	#20			2
+85	4	#Loµi ®éng vËt nµo d­íi ®©y cã da dµy?	#Voi, hæ	#Tr©u rõng, hæ	#Tr©u rõng, tª gi¸c	#Heo rõng, ngùa v»n			3
+86	4	#Rau gi¸ chñ yÕu do thµnh phÇn nµo sau ®©y?	#MÇm	#RÔ mÇm	#L¸	#Th©n mÇm			2
+87	4	#Y häc gäi gi¸ ®Ëu lµ g×?	#Gi¸ ®Ëu	#Gi¸ tr¾ng	#Rau mÇm	#Gi¸ mÇm			4
+88	4	#C¸ch tèt nhÊt cho søc kháe cña con ng­êi lµ:	#Hoa Trµ	#Lôc Trµ	#Hång Trµ	#¤ Long Trµ			2
+89	4	#ë nh÷ng vïng cã l­îng m­a nhiÒu, cã lîi g× cho l¸ c©y kh«ng?	#Cã, gióp cho c©y quang hîp tèt h¬n	#Kh«ng cã lîi, v× c©y kh«ng ®ñ ¸nh s¸ng ®Ó quang hîp	#Cã, v× c©y kh«ng bao giê thiÕu n­íc	#Kh«ng, v× qu¸ d­ thõa n­íc l¸ c©y dÔ bŞ óng.			1
+90	4	#C¸ sÊu hay ch¶y n­íc m¾t lµ do:	#L­îng n­íc trong m¾t qu¸ nhiÒu	#Do ®éc tè trong n­íc	#Do nãng qu¸	#Do xÊu hæ			1
+91	4	#T¹i sao C¸ sÊu ch¶y n­íc m¾t?	#V× c¶m thÊy buån	#§æ må h«i	#Kh¸t n­íc	#§ãi bông			3
+92	4	#C¸ sÊu ghĞt nhÊt mµu g×?	#Hång	#B¹ch	#Lam	#Hoµng			4
+93	4	#Tai do nh÷ng bé phËn nµo cÊu t¹o nªn?	#2	#3	#4	#5			2
+94	4	#Pháng cÊp 2 cã ®Æc ®iÓm lµ:	#Pháng ngoµi da	#Pháng líp da bªn trong	#Pháng ®Õn líp thŞt bªn trong	#Tæn th­¬ng ®Õn ®éng m¹ch			2
+95	4	#L¹nh run lËp cËp lµ biÓu hiÖn cña:	#BÖnh sèt rĞt	#KiÕt lş	#Gai cét sèng	#BÖnh c¶m			1
+96	4	#YÕu tè nµo sau ®©y lµm t¨ng ®é phÌn trong ®Êt?	#Ma gie	#KÏm	#Ka-li	#Kh«ng liªn quan ®Õn 3 chÊt trªn			1
+97	4	#Loµi chim nµo bay cao nhÊt?	#§µ ®iÓu	#¦ng	#H¶i ©u	#Kªn kªn			3
+98	4	#Cã tÊt c¶ bao nhiªu loµi ong?	#50000 loµi	#70000 loµi	#10 loµi	#12 loµi			4
+99	4	#MËt ong ®­îc c¸c ong thî chiÕt xuÊt tõ:	#PhÊn hoa	#MËt hoa	#N­íc hoa	#Nhôy hoa			2
+100	4	#Qu¸ trinh thô phÊn cña hoa mãng tay?	#Nhê ong b­ím	#Nhê giã	#Qu¶ giµ tù nøc ra, h¹t r¬i xuèng ®Êt vµ n¶y mÇm	#Mét sè ®éng vËt ¨n qu¶ råi ph¸t t¸n ë n¬i kh¸c			3
+101	4	#NÕu c¶ cha vµ mÑ ®Òu m¾c bÖnh mï mµu th×:	#Con c¸i còng m¾c bÖnh mï mµu	#Kh«ng ¶nh h­ëng	#Con trai nhÊt ®Şnh còng sÏ bŞ di truyÒn bÖnh mï mµu	#Con g¸i sÏ bŞ di truyÒn bÖnh mï mµu			3
+102	4	#Vua cña c¸c lo¹i h¹t sÊy kh« lµ:	#Long nh·n	#v¶i	#H¹ch §µo	#H¹t dÎ			1
+103	4	#Qu¸ tr×nh quang hîp cña l¸ lµ:	#Hİt thë kh«ng khİ	#ThÈm thÊu	#Bèc h¬i	#Th¶i «-xi			3
+104	4	#L¸ c©y tai thá cã h×nh d¸ng nh­ mét b«ng hoa, kú thùc chóng chØ lµ:	#L¸ non	#C¸nh hoa	#L¸ mµu tr¾ng	#§µi hoa			1
+105	4	#Giíi tİnh cña ong thî lµ:	#Gièng c¸i	#Gièng ®ùc	#Kh«ng ph©n biÖt	#Trung tİnh			1
+106	4	#KÎ thï cña gµ trèng lµ:	#Ngçng	#DiÒu h©u	#RÕt	#MÌo			3
+107	4	#Quy ®Şnh an toµn cho mçi lÇn hiÕn m¸u lµ:	#200-400ml	#300-500ml	#400-500ml	#500-600ml			1
+108	4	#KÕt cÊu cña gen di truyÒn DNA lµ:	#Cã kÕt cÊu h×nh xo¾n èc	#KÕt cÊu h×nh xo¾n èc ®«i	#KÕt cÊu m¾c xİch	#Kh«ng cã h×nh d¹ng nµo c¶.			2
+109	4	#V× sao mòi cña chã lu«n lu«n ­ít?	#Do c¸c tÕ bµo ë mòi ho¹t ®éng m¹nh	#Th­êng xuyªn uèng n­íc nªn bŞ ­íc	#Kh«ng muèn mòi kh«	#Th­êng hay liÕm mòi			1
+110	4	#Ph¹m vi thİnh gi¸c cña chã:	#20----20000Hz	#15----50000Hz	#60----65000Hz	#100----80000Hz			3
+111	4	#Vµo nh÷ng ngµy trêi nãng, ®Ó lµm gi¶m nhiÖt ®é c¬ thÓ chã th­êng:	#Da	#LÌ l­ìi	#Nh·n t×nh	#VÓnh tai			2
+112	4	#V× sao chã th­êng hay lÌ l­ìi?	#Thêi tiÕt qu¸ nãng	#Kh¸t n­íc	#Thãi quen	#§ãi			1
+113	4	#Thµnh phÇn chñ yÕu ®Ó cÊu t¹o r¨ng vµ x­¬ng lµ:	#Na tri	#Phèt-pho	#Ma-gie	#Can-xi			4
+114	4	#Thµnh phÇn dÔ bŞ biÕn chÊt trong thøc ¨n lµ:	#Lizin	#Aginin	#Leuxin	#A-m«-ni-¾c			1
+115	4	#Tñy x­¬ng khi bŞ tia X lµm tæn h¹i th­êng dÉn ®Õn t×nh tr¹ng:	#ThiÕu m¸u	#ThiÕu chÊt s¾t	#ThiÕu kÏm	#ThiÕu chÊt kho¸ng			1
+116	4	#H¹t h­íng d­¬ng ®­îc lÊy tõ:	#Hoa h­íng d­¬ng	#Hoa Cóc	#Joa lan	#Hoa mÉu ®¬n			1
+117	4	#Sù bÊt tiÖn nhÊt cña rïa lµ:	#ThŞ gi¸c	#Thİnh gi¸c	#VŞ gi¸c	#Xóc gi¸c			2
+118	4	#C©y trong cïng mét v­ên cã thÓ bŞ lai gièng lµ do:	#Sù thô phÊn chĞo cña hoa	#Do kho¶ng c¸ch gi÷a c¸c c©y qu¸ gÇn.	#Do c«n trïng thô phÊn	#Do t¸c ®éng cña giã			4
+119	4	#¡n nhiÒu rau ch©n vŞt dÔ bŞ:	#ThiÕu chÊt s¾t	#ThiÕu kÏm	#ThiÕu can-xi	#ThiÕu vi-ta-min			3
+120	4	#H¶i s©m lµ lo¹i ®éng vËt:	#§éng vËt bß s¸t	#§éng vËt th©n mÒm	#§éng vËt cã vó	#§éng vËt ruét khoang			4
+121	4	#Lóc nguy hiÓm, trèn tr¸nh kÎ thï, h¶i s©m th­êng bá l¹i:	#Gai	#§u«i	#Ruét	#§Çu			3
+122	4	#C¸ heo cã tÊt c¶ bao nhiªu c¸i r¨ng?	#50 c¸i	#100 c¸i	#150 c¸i	#200 c¸i			4
+123	4	#Loµi sinh vËt nµo nhiÒu nhÊt d­íi biÓn?	#§éng vËt th©n mÒm	#H¶i t¶o	#Loµi gi¸p x¸c	#C¸			1
+124	4	#Hµ m· cã thÓ ng©m m×nh d­íi n­íc bao l©u?	#10 phót	#30 phót	#1 giê	#45 phót			2
+125	4	#V× sao hµ m· thİch ng©m m×nh d­íi n­íc?	#Th©n h×nh to lín kh«ng thÓ ch×m	#Kh«ng thİch øng víi nhiÖt ®é thay ®æi bªn ngoµi	#Tai vµ mòi cã van ®ãng tù ®éng, n­íc kh«ng thÓ vµo	#Ch©n ng¾n di chuyÓn trªn ®Êt liÒn rÊt khã kh¨n			2
+126	4	#KhØ th­êng hay b¾t g× cho nhau?	#RËn	#Bä chĞt	#Bïn	#Muèi			4
+127	4	#C¬ quan ®Çu tiªn cña hÖ h« hÊp lµ:	#Xoang mòi	#Cæ häng	#YÕt hÇu	#Khoang miÖng			1
+128	4	#PhÊn trªn c¸nh cña b­¬m b­ím cã t¸c dông g×?	#Ngôy trang	#Lµm ®Ñp	#Kh«ng thÊm n­íc	#B¶o vÖ			3
+129	4	#S¾c tè trªn c¸nh hoa quyÕt ®Şnh mµu s¾c cña hoa, vËy ®èi víi hoa cã mµu tr¾ng th×:	#Chøa s¾c tè xanh lam nh¹t	#Kh«ng chøa s¾c tè	#Chøa s¾c tè xanh lôc nh¹t	#Chøa s¾c tè mµu tr¾ng			2
+130	4	#Bé phËn cã thÓ ¨n ®­îc cña sóp l¬ lµ:	#L¸	#Th¶o	#Qu¶	#Hoa			4
+131	4	#Bé phËn cã thÓ ¨n ®­îc cña d­a leo lµ:	#Gç	#Th¶o	#L¸	#Qu¶			4
+132	4	#Tai cña ch©u chÊu n»m ë:	#§Çu	#PhÇn bông	#Trªn c¸nh	#Trªn ®ïi			2
+133	4	#Bé phËn thİnh gi¸c cña ch©u chÊu ë:	#§ïi tr­íc	#§ïi sau	#PhÇn bông	#Trªn ®Çu			1
+134	4	#Loµi thùc vËt nµo sau ®©y biÕt ®i?	#Nh©n s©m	#Linh chi	#TuyÕt liªn	#C©y m¾c cì			4
+135	4	#Mçi ch©n cña gµ cã bao nhiªu mãng vuèt?	#1	#5	#3	#4			3
+136	4	#Lo¹i d­îc th¶o nµo d­íi ®©y cã thÓ gi¶i ®éc?	#Kim tiÒn th¶o	#H¶i kim sa	#Ho¹t th¹ch	#Th¹ch vi			1
+137	4	#Thuéc loµi ®éng vËt cã vó, nh­ng l¹i ®Î trrøng ®ã lµ:	#R¾n	#C¸ voi	#Thó má vŞt	#¤ Quy			3
+138	4	#Tai trong cña c¸ diÕc ngoµi chøc n¨ng nghe ra cßn cã t¸c dông g×?	#Gi÷ c¬ thÓ th¨ng b»ng	#Khøu gi¸c	#Th¨m dß sãng ©m	#Hİt thë			1
+139	4	#§iÓm yÕu nhÊt trªn c¬ thÓ cña khñng long lµ:	#L­ng	#PhÇn bông	#Vai	#§Çu			2
+140	4	#TÕ bµo nµo d­íi ®©y cã h×nh thøc ph©n bµo?	#TÕ bµo thÇn kinh	#C¬ b¾p	#TÕ bµo huyÕt	#TÕ bµo thùc vËt			4
+141	4	#L¨ng qu¨ng lµ Êu trïng cña ®éng vËt nµo?	#Muçi	#D¸n	#Hå §iÖp	#Bä chĞt			1
+142	4	#Tæ cña chim Ğn vµng cßn ®­îc gäi:	#Mao yÕn	#B¹ch yÕn	#HuyÕt yÕn	#YÕn c¨n			2
+143	4	#Hµm l­îng tinh trïng cã trong tinh dŞch lµ bao nhiªu?	#0.1	#0.2	#0.3	#0.4			1
+144	4	#Dùa vµo s¸ch kû lôc guinness thÕ giíi ghi l¹i, chim h¶i yÕn cã thÓ bao ®­îc bao xa?	#22530.2km	#23530.2km	#24530.2km	#25530.2km			1
+145	4	#Nguyªn nh©n dÉn ®Õn bÖnh bß ®iªn lµ:	#Siªu vi trïng	#Vi khuÈn	#Protein	#DŞch h¹ch			2
+146	4	#§¹i ®a sè c¸c loµi c¸ thë b»ng c¬ quan g×?	#Da	#Mang	#VÈy	#Phæi			2
+147	4	#Thuèc kh¸ng sinh cã t¸c dông tiªu diÖt vi khuÈn g©y bÖnh nh­ng nÕu dïng kh«ng ®óng c¸ch sÏ g©y ra t¸c dông phô, nh÷ng lo¹i thuèc nµo sau ®©y nÕu uèng nhiÒu qu¸ sÏ dÉn ®Õn ®iÕc tai?	#Penicillin	#Erythromycin	#Terramycin	#Streptomycin			4
+148	4	#Nßng näc hİt thë b»ng g×?	#Phæi	#Lç khİ	#Da	#Mang			4
+149	4	#Chim c«ng xße c¸nh lµ ®Ó:	#QuyÕn rò b¹n t×nh	#Lµm cho ®Ñp h¬n	#Uy hiÕp ®èi ph­¬ng	#Táa nhiÖt			1
+150	4	#Tuæi thä cña c¸ heo lµ:	#5-10 n¨m	#10-15 n¨m	#15-20 n¨m	#20-30 n¨m			1
+151	4	#Loµi c«n trïng nµo võa sinh ra ®· chÕt?	#L¨ng qu¨ng	#Phï du	#Thñy tøc	#Trïng biÕn h×nh			2
+152	4	#T¸c dông cña ruét lµ:	#Gióp tiªu hãa	#Gi÷ dŞch tiªu hãa	#TiÕt ra chÊt xóc t¸c	#Kh«ng cã t¸c dông g×			4
+153	4	#Tªn gäi kh¸c cña chån lµ:	#§iªu hïng	#§¹i lang	#Thñy ®iªu	#Thô l·n			1
+154	4	#Mçi phót chuét hİt thë mÊy lÇn?	#20 lÇn	#50 lÇn	#100 lÇn	#200 lÇn			4
+155	4	#C¸ chĞp th­êng du ngo¹n khi nµo?	#Lóc thêi tiÕt n¾ng r¸o	#V­ît qua lóc nguy hiÓm	#N¬i n­íc c¹n	#Lóc trêi m­a			2
+156	4	#Tæ tiªn cña loµi l­ìng c­ lµ:	#C¸	#Loµi chim	#Loµi t¶o	#Loµi vi sinh vËt			1
+157	4	#Hai con hµ m· cã thÓ träng nh­ nhau, ®Êu víi nhau con nµo sÏ th¾ng?	#Con cã miÖng to	#Sõng nhän	#R¨ng s¾c	#Xem ra ngang b»ng nhau			1
+158	4	#Tèc ®é ch¹y cña b¸o lµ:	#100km/giê	#90km/giê	#80km/giê	#70km/giê			1
+159	4	#Trong s¸u con vËt ( Heo, tr©u, ngùa, dª, chã, gµ) con vËt nµo ®­îc con ng­êi thuÇn hãa sím nhÊt?	#Heo	#M·	#Gµ	#Ng­u			1
+160	4	#Long diªn h­¬ng ®­îc chÕ biÕn tõ ®©u?	#C¸ voi xanh	#Hæ k×nh	#C¸ mËp	#C¸ k×nh			3
+161	4	#§éng vËt cã vï lín nhÊt trªn c¹n lµ:	#Tinh tinh	#Voi	#S­ tö	#Hæ			2
+162	4	#Bøu cña l¹c ®µ n»m ë ®©u?	#®­êng	#muèi	#Thñy	#BĞo ph×			4
+163	4	#Ngùa th­êng ngñ ë t­ thÕ nµo?	#Ngñ nghiªng	#Ngñ ®øng	#Ngñ ngåi	#Ngñ n»m			2
+164	4	#Cµ ®éc d­îc th­êng ra hoa vµo:	#Th¸ng 3	#Th¸ng 4	#Th¸ng 7	#Th¸ng 8			4
+165	4	#Ch©n tr­íc vµ ch©n sau cña mÌo, mçi ch©n cã mÊy mãng vuèt?	#Mçi ch©n ®Òu cã 5 c¸i	#Mçi ch©n ®Òu cã 4 c¸i	#Ch©n tr­íc 5 c¸i, ch©n sau 4 c¸i	#Ch©n tr­íc 4 c¸i, ch©n sau 5 c¸i			3
+166	4	#Ch©n tr­íc vµ ch©n sau cña mÌo, mçi ch©n cã mÊy mãng vuèt?	#Mçi ch©n ®Òu cã 5 c¸i	#Mçi ch©n ®Òu cã 4 c¸i	#Ch©n tr­íc 5 c¸i, ch©n sau 4 c¸i	#Ch©n tr­íc 4 c¸i, ch©n sau 5 c¸i			3
+167	4	#MÌo khi nh¶y tõ trªn cao xuèng sÏ:	#Ch©n tr­íc tiÕp ®Êt	#Ch©n sau tiÕp ®Êt	#Bèn ch©n tiÕp ®Êt	#Kh«ng biÕt			3
+168	4	#Chu kú cña sèng cña l«ng mµy lµ:	#Nöa th¸ng	#1 th¸ng	#2 th¸ng	#3 th¸ng			3
+169	4	#Mü nh©n thô, tªn khoa häc cña nã lµ:	#Tïng	#B¹ch d­¬ng	#Ng©n h¹nh	#D­¬ng thô			2
+170	4	#G¹o thuéc thµnh phÇn nµo cña thùc vËt?	#Th¶o	#H¹t mÇm	#Qu¶	#L¸			2
+171	4	#Tæ ong th­êng cã h×nh d¹ng g×?	#H×nh lôc gi¸c	#H×nh tam gi¸c	#H×nh ngò gi¸c	#H×nh b¸t gi¸c			1
+172	4	#Thøc ¨n cña ong thî lµ g×?	#PhÊn hoa	#C¸nh hoa	#MËt ong	#S¸p ong			1
+173	4	#Mùc th­êng b¬i theo h­íng:	#H­íng vÒ bªn tr¸i c¬ thÓ	#H­íng vÒ bªn ph¶i c¬ thÓ	#B¬i giËt lïi	#Kh«ng ®Şnh h­íng ®­îc			3
+174	4	#Loµi r¾n ®éc nhÊt míi ®­îc ph¸t hiÖn gÇn ®©y lµ:	#R¾n ®u«i chu«ng	#R¾n hæ mang	#R¾n m¾t kİnh	#R¾n lôc			4
+175	4	#Bé phËn nµo d­íi ®©y kh«ng thuéc hÖ h« hÊp cña c¸?	#Mang	#V©y	#§u«i	#VÈy			2
+176	4	#Lo¹i vitamin nµo d­íi ®©y cã thÓ hßa tan?	#Vitamin A	#Vitamin B	#Vitamin D	#Vitamin K			2
+177	4	#§éng vËt nµo d­íi ®©y kh«ng ph¶i lµ ®éng vËt cã vó d­íi biÓn?	#B¸o biÓn	#H¶i m·	#C¸ voi	#C¸ heo			2
+178	4	#Sinh vËt nµo d­íi ®©y kh«ng thuéc loµi c¸?	#Thùc nh©n ng­	#Ng¹c ng­	#C¸ voi	#NhiÖt ®íi ng­			3
+179	4	#Loµi thùc vËt nµo d­íi ®©y cã thÓ dïng ®Ó chÕ biÕn long n·o?	#C©y v¹n tuÕ	#C©y nh·n	#C©y phong	#Tïng			2
+180	4	#Loµi nµo d­íi ®©y kh«ng thuéc chim di tró?	#Ğn	#Cß	#Se sÎ	#¦ng			3
+181	4	#Loµi ®éng nµo d­íi ®©y cã tiÕng kªu gièng chim?	#C¸ heo	#C¸ voi tr¾ng	#C¸ mËp	#C¸ ngõ			2
+182	4	#Mïi h­¬ng cña loµi hoa nµo d­íi ®©y cã h¹i cho søc kháe cña con nguêi?	#Hoa Tu-lİp	#C©y v¹n tuÕ	#Hoa l·nh thñy	#Hæ vÜ lan			1
+183	4	#Loµi c©y nµo d­íi ®©y cho ra gç nhÑ nhÊt?	#Du méc	#LiÔu méc	#Khinh méc	#Hoa méc			3
+184	4	#Sinh vËt nµo d­íi ®©y lµ sinh vËt ®¬n bµo?	#C¸nh cam	#S¸n m¸ng	#Bä rïa	#Gi¸p s¸t trïng			1
+185	4	#Lo¹i Vitamin nµo d­íi ®©y hÊp thô canxi?	#Vitamin B1	#Vitamin B2	#Vitamin B12	#Vitamin B6			2
+186	4	#Loµi thùc vËt nµo d­íi ®©y ®­îc c¸c nhµ khoa häc nghiªn cøu nhiÒu nhÊt?	#Lóa n­íc	#Nam giao	#Yªn th¶o	#Cá linh l¨ng			2
+187	4	#Loµi c©y nµo d­íi d©y ®­îc trång ®Ó lÊy h¹t?	#C©y dÎ	#H¹ch §µo	#C©y cao su	#Hång t¸o			4
+188	4	#Loµi ®éng vËtnµo d­íi ®©y lµ kÎ thï cña nhİm?	#Sãi	#Chån	#Dª	#KiÕn			2
+189	4	#N·o thïy ph¶i s¶n sinh ra:	#Hãc m«n t¨ng tr­ëng	#Hãc m«n sinh dôc	#Hãc m«n kİch thİch	#Néi tiÕt tè			1
+190	4	#Chøc n¨ng cña n·o:	#H« hÊp	#Ph¶n x¹	#Trung khu ng«n ng÷	#Hãc m«n sinh tr­ëng			1
+191	4	#Cã thÓ lµm thay ®æi vŞ gi¸c cña con ng­êi:	#C©y ít	#H¹t tÇn b×	#Qu¶ thÇn bİ	#V« hoa qu¶			3
+192	4	#N¨ng l­îng cã thÓ phãng thİch vµ tİch lòy ë:	#HÖ tiªu hãa	#HÖ tuÇn hoµn	#Gan	#TÕ bµo			4
+193	4	#T¹i sao gµ vÉn th­êng hay ¨n ®Êt?	#Trong ®Êt cã c«n trïng	#Thİch ¨n ®Êt	#§Êt lµ thøc ¨n cña gµ	#Gióp tiªu hãa			4
+194	4	#Chanh thuéc:	#Hä c©y mï t¹c	#Hä hoa lan	#Hä c©y lı h­¬ng	#Hä ®Ëu			3
+195	4	#§Ó biÕt tuæi cña tr©u vµ ngùa ta xem:	#Ch©n	#Tai	#Mòi	#R¨ng			4
+196	4	#Hµm l­îng chÊt bĞo trong s÷a nguyªn chÊt lµ bao nhiªu?	#2.4%-2.8%	#3.4%-3.8%	#4.4%-4.8%	#5.4%-5.8%			2
+197	4	#Tr©u, bß cã mÊy d¹ dµy?	#1	#2	#3	#4			4
+198	4	#YÕu tè nµo sau ®©y ¶nh h­ëng lín nhÊt ®Õn n«ng s¶n?	#S©u bÖnh	#Thç nh­ìng	#N­íc	#Khİ hËu			4
+199	4	#NhiÔm s¾c thÓ cña n÷ lµ:	#XX	#YY	#XY	#SX			1
+200	4	#Ngã sen thuéc bé phËn nµo cña sen?	#Gç	#Th¶o	#Qu¶	#Nh÷ng ®¸p ¸n trªn ®Òu kh«ng ®óng			2
+201	4	#DÊu hiÖu ®Ó nhËn biÕt rõng nhiÖt ®íi:	#Rõng rËm, cã nhiÒu c©y long n·o	#Trong rõng kh«ng cã thùc vËt d©y leo	#VÜ ®é cña rõng cã thuéc vïng nhiÖt ®íi	#Xem trong rõng cã ®éng vËt nhiÖt ®íi hay kh«ng?			1
+202	4	#M¸u cña cua cã mµu:	#Hång	#B¹ch	#§en	#Lam			4
+203	4	#N­íc bät tr¾ng cña cua cã t¸c dông g×?	#B«i tr¬n	#§uæi kÎ thï	#Hİt thë	#Lµm ®Ñp			3
+204	4	#Qu¶ t¸o, lª ®­îc bé phËn nµo cña hoa thô phÊn?	#Nhôy hoa	#NhŞ hoa	#Th©n bß	#Cuèng hoa			3
+205	4	#C©y t¸o gÇn gièng víi lo¹i nµo d­íi ®©y?	#BÌo	#V©n sam	#C©y phong	#C©y t­êng vi			4
+206	4	#Trøng chim c¸nh côt ®­îc Êp bao nhiªu l©u th× në thµnh chim non?	#10-20 ngµy	#20-30 ngµy	#30-40 ngµy	#40-50 ngµy			4
+207	4	#Chim c¸nh côt th­êng ®Î trõng vµo mïa:	#Mïa xu©n	#Mïa h¹	#Mïc thu	#Mïa ®«ng			3
+208	4	#Qu¸ tr×nh Êp trøng cña chim c¸nh côt th­êng do:	#Chim c¸nh côt bè	#Chim c¸nh côt mÑ	#C¶ chim bè vµ mÑ lu©n phiªn nhau	#Chóng ch¼ng hÒ quan t©m			1
+209	4	#Chim c¸nh côt mÊy th¸ng ®Î trøng mét lÇn?	#Th¸ng 3	#Th¸ng 4	#Th¸ng 5	#Th¸ng 6			3
+210	4	#Õch nh¸i ngoµi phæi ra cßn cã thªm c¬ quan nµo ®Ó thë?	#§ïi	#Da	#L¸ l¸ch	#Gan			2
+211	4	#Chuån chuån th­êng hay t¾m n­íc lµ v×:	#KiÕm thøc ¨n	#Uèng n­íc	#§Î trøng	#T×m b¹n t×nh			3
+212	4	#Gµ th­êng t¾m b»ng c¸ch	#Kh«ng biÕt	#Th­êng b¬i d­íi hå	#ë biÓn	#N»m trªn c¸t			4
+213	4	#Lo¹i thŞt nµo d­íi ®©y İt cholesterol?	#Gµ	#ThŞt vŞt	#ThŞt thá	#Bß			3
+214	4	#Lo¹i ®éng vËt nµo d­íi ®©y kh«ng ph¶i c«n trïng?	#Ruåi	#NhÖn	#D¸n	#Hå §iÖp			2
+215	4	#Giun ¨n thøc ¨n trng ®Êt b»ng:	#§Çu	#Bông	#§u«i	#Kh«ng biÕt			2
+216	4	#Trªn thÕ giíi cã tÊt c¶ bao nhiªu loµi ®om ®ãm?	#100 loµi	#500 loµi	#1000 loµi	#2000 loµi			4
+217	4	#Bé x­¬ng ng­êi cã tÊt c¶ bao nhiªu chiÕc?	#205	#206	#210	#250			4
+218	4	#TÕ bµo nµo cña con ng­êi kh«ng thÓ phôc håi?	#TÕ bµo huyÕt	#TÕ bµo n·o	#TÕ nµo da	#TÕ bµo néi t¹ng			2
+219	4	#Ng­êi mang thai bao nhiªu ngµy?	#120 ngµy	#365 ngµy	#180 ngµy	#280 ngµy			4
+220	4	#R¨ng s÷a gåm bao nhiªu c¸i?	#18 c¸i	#20 c¸i	#22 c¸i	#24 c¸i			2
+221	4	#ChiÒu cao cña trÎ do ¶nh h­ëng bao nhiªu phÇn tr¨m tõ gen di truyÒn cña bè mÑ?	#Cha 35%, mÑ 35%	#Cha 30%, mÑ 40%	#Cha 40%, mÑ 30%	#Cha 50%, mÑ 50%			1
+222	4	#L­ìi cã thÓ ph©n biÖt ®­îc c¸c vŞ:	#Chua, ngät ®¾ng, cay	#Ngät, chua, mÆn, ®¾ng	#Ngät, ch¸t, ®¾ng, chua	#§¾ng, ngät, chua, cay			2
+223	4	#Tim ng­êi cã mÊy v¸ch ng¨n?	#1	#2	#3	#4			4
+224	4	#M¸u cña cua cã mµu g×?	#B¹ch	#Mµu xanh	#Mµu g¹ch	#Hoµng			2
+225	4	#Hµm r¨ng ng­êi tr­ëng thµnh cã bao nhiªu c¸i?	#16	#20	#28	#32			2
+226	4	#ChØ tay cã t¸c dông g× kh«ng? Nh÷ng quan niÖm nµo d­íi ®©y kh«n ®óng?	#Lµm c¨n cø ®Ó ph©n biÖt huyÕt thèng?	#Gióp c¬ quan ®iÒu tra dÔ dµng ph¸ ¸n.	#§Ó tr¸nh khi cÇm ®å dÔ tr¬n tuét.	#BiÓu thŞ søc kháe vµ tİnh c¸ch			4
+227	4	#Tai ng­êi cã thÓ nghe ®­îc ë tÇn sè	#0-10000Hz	#0-20000Hz	#20-10000Hz	#20-20000Hz			4
+228	4	#Tai ng­êi cã thÓ nghe ®­îc tÇn sè sãng ©m ë ph¹m vi bao nhiªu Hz?	#10000 Hz	#20000 Hz	#65000 Hz	#120000 Hz			2
+229	4	#§Ó lµn da lu«n t­¬i trÎ vµ mÒm m¹i, phô n÷ bao l©u nªn ch¨m sãc da mét lÇn?	#1 n¨m	#Nöa n¨m	#Mét th¸ng	#Nöa th¸ng			3
+230	4	#§Ó x¸c ®Şnh mµu da ng­êi ta th­êng quan s¸t vïng:	#C¸nh tay	#Tø chi	#§ïi	#Vïng sau g¸y			1
+231	4	#Nhãm m¸u nµo d­íi ®©y thuéc nhãm m¸y nhËn?	#Nhãm m¸u A	#Nhãm m¸u	#Nhãm m¸u O	#Nhãm m¸u AB			3
+232	4	#Ba tiªu phiÕn ®­îclµm b»ng g×?	#L¸ ba tiªu	#L¸ cä	#L¸ bå quú	#Kh«ng biÕt			3
+233	4	# Con ng­êi ph¸t hiÖn ra t¸c dông cña cµ phª tõ loµi ®éng vËt nµo?	#Lõa	#Dª	#Thá	#Ng­u			2
+234	4	#Bé phËn gi÷ c©n b»ng c¬ thÓ ë ng­êi lµ:	#§¹i n·o	#TiÓu n·o	#CÇu n·o	#Can n·o			2
+235	4	#Bé phËn nµo cña l­ìi ®­îc cho lµ nh¹y c¶m nhÊt?	#§Çu l­ìi	#MÆt l­ìi	#Cuèng l­ìi	#MĞp l­ìi			1
+236	4	#Bé x­¬ng s­ên cña ng­êi cã bao nhiªu chiÕc?	#12	#24	#10	#20			1
+237	4	#Tim cña ng­êi b¾t ®Çu ho¹t ®éng khi nµo?	#Bµo thai ®­îc 3 ngµy tuæi	#Bµo thai ®­îc 3 tuÇn tuæi	#Bµo thai ®­îc 3 th¸ng tuæi	#Khi sinh ra			2
+238	4	#DiÖn tİch b×nh qu©n cña c¬ thÓ ng­êi lµ:	#1.5m vu«ng	#2m vu«ng	#2.5m vu«ng	#3m vu«ng			2
+239	4	#HuyÕt qu¶n cña ng­êi cã mÊy lo¹i?	#2	#3	#4	#5 lo¹i			2
+240	4	#Bé phËn nµo d­íi ®©y gióp gióp läc ®éc tè trong c¬ thÓ?	#ThËn	#D¹ dµy	#Gan	#Phæi			3
+241	4	#C¬ thÓ ng­êi cã bao nhiªu d©y thÇn kinh?	#9	#10	#11	#12			4
+242	4	#TuyÕn må h«i tËp trung nhiÒu nhÊt ë ®©u?	#N¸ch	#Trªn mÆt	#Bµn tay vµ lßng bµn ch©n	#L­ng			3
+243	4	#Bé phËn h« hÊp cña con ng­êi gåm:	#Xoang mòi vµ khİ qu¶n	#Khİ qu¶n vµ phæi	#Khİ qu¶n vµ nh¸nh khİ qu¶n	#§­êng h« hÊp vµ phæi			4
+244	4	#C¬ thÓ ng­êi cã thÓ dÉn ®iÖn lµ v×:	#Protein	#BĞo ph×	#Thñy	#Trong c¬ thÓ ng­êi cã nguyªn tè kim lo¹i			3
+245	4	#Vïng da nµo ®­îc cho lµ mÉn c¶m nhÊt?	#Da tay	#§Çu ngãn tay	#Ngãn ch©n	#Khuûu tay			2
+246	4	#§¹i trµng dµi kho¶ng:	#0.5m	#1.5m	#2.5m	#3.5m			2
+247	4	#N­íc trong c¬ thÓ chiÕm träng l­îng kho¶ng:	#0.6	#0.58	#0.5	#0.7			1
+248	4	#Cã bao nhiªu cÆp nhiÔm s¾c thÓ ng­êi?	#24 cÆp	#23 cÆp	#42 cÆp	#12 cÆp			2
+249	4	#Hång tÕ bµo trong c¬ thÓ ng­êi cã thÓ sèng ®­îc:	#10 ngµy	#30 ngµy	#60 ngµy	#120 ngµy			4
+250	4	#Cã bao nhiªu b¾p thŞt trong c¬ thÓ ng­êi?	#H¬n 300	#H¬n 400	#H¬n 500	#H¬n 600			4
+251	4	#N­íc trong c¬ thÓ ng­êi chiÕm träng l­îng lµ:	#0.7	#0.3	#0.1	#0.6			1
+252	4	#Bèn bé phËn ®­îc xem lµ quan träng nhÊt trong c¬ thÓ ng­êi lµ: Tim, n·o, lµ l¸ch vµ:	#Phæi	#Gan	#Ruét	#HuyÕt qu¶n			1
+253	4	#Bé phËn dµi nhÊt cña c¬ quan tiªu hãa lµ:	#Ruét thõa	#Ruét giµ	#Ruét non	#Trùc trµng			3
+254	4	#Ruét non ë ng­êi dµi:	#3--5 mĞt	#5--7 mĞt	#7--9 mĞt	#9--11 mĞt			2
+255	4	#Bé x­¬ng ng­êi cã bao nhiªu ®èt?	#206	#216	#226	#236			1
+256	4	#Bé x­¬ng ng­êi cã bao nhiªu ®èt?	#32	#33	#34	#35			2
+257	4	#B« x­¬ng s­ên cã bao nhiªu chiÕc?	#11	#12	#22	#24			4
+258	4	#C¬ quan nµo d­íi ®©y dÔ bŞ l·o hãa?	#Lång ngùc	#TuyÕn gi¸p	#L¸ l¸ch	#Gan			1
+259	4	#Bé m¸y gi¶i ®éccña c¬ thÓ ng­êi lµ:	#D¹ dµy	#ThËn	#Gan	#Phæi			3
+260	4	#C¬ quan lín nhÊt cña c¬ thÓ ng­êi lµ:	#Da	#Phæi	#Gan	#D¹ dµy			1
+261	4	#Bé phËn dÔ bŞ l·o hãa nhÊt c¶u c¬ thÓ ng­êi lµ:	#Lång ngùc	#§¹i n·o	#Cét sèng	#Nh·n t×nh			1
+262	4	#B¹ch nh·n cÇu vµ h¾c nh·n cÇu ë m¾t ng­êi thùc chÊt lµ:	#Cñng m¹c vµ mâng m¾t	#Cñng m¹c vµ ®ång tö	#Gi¸c m¹c vµ mâng m¾t	#Gi¸c m¹c vµ ®ång tö			1
+263	4	#Bé tãc cña ng­êi cã kho¶ng:	#60000	#70000	#80000	#90000			3
+264	4	#Bé phËn nµo d­íi ®©y gióp truyÒn ©m thanh ë ng­êi?	#Bé x­¬ng	#§ïi	#kh«ng khİ	#Thİnh gi¸c thÇn kinh			1
+265	4	#NÕu mang tÊt c¶ nhiÔm s¾c thÓ ë ng­êi sÕp l¹i th× sÏ gÊp bao nhiªu lÇn kho¶ng c¸ch tõ tr¸i ®Êt ®Õn mÆt trêi?	#H¬n 200 lÇn	#H¬n 400 lÇn	#H¬n 600 lÇn	#H¬n 800 lÇn			3
+266	4	#Hoa thñy tiªn thİch hîp víi nhiÖt ®é nµo?	#8-1°C	#8-12°C	#8-13°C	#8-22°C			2
+267	4	#S©u ba l¸ cïng hä víi:	#KiÕn	#NhÖn	#Cµ tİm	#Ong			3
+268	4	#Gan cña c¸ mËp chiÕm bao nhiªu thÓ träng?	#0.3	#0.4	#0.63	#0.25			4
+269	4	#ThŞ lùc cña c¸ mËp:	#B×nh th­êng	#RÊt tèt	#Kh«ng biÕt	#RÊt tÖ			4
+270	4	#Trong tr­êng hîp ph¶i thay gan nh­ng kh«ng t×m ra ng­êi hiÕn gan, ng­êi ta cã thÓ t×m ®Õn thµnh phÇn nµo sau ®©y ®Ó thay thÕ?	#Gan heo	#Gan ngùa b¹ch	#Gan bß	#Gan nh©n t¹o			2
+271	4	#Nguyªn nh©n xuÊt huyÕt ®­êng tiªu hãa th­êng thÊy nhÊt lµ:	#H­ tói mËt	#DËp lång ngùc	#LoĞt d¹ dµy	#Ung th­ d¹ dµy			3
+272	4	#Giai ®o¹n thanh thiÕu niªn hÖ nµo d­íi ®©y ph¸t triÓn m¹nh?	#HÖ thÇn kinh	#HÖ tiªu hãa	#HÖ tuÇn hoµn	#HÖ h« hÊp			1
+273	4	#Loµi chim nµo d­íi ®©y ®­îc sÕp vµo danh s¸ch loµi ®éng vËt quı hiÕm?	#Chim §ç Quyªn	#Chim YÕn	#Chim trÜ	#§an §Ønh H¹c			4
+274	4	#Bé bé phËn cña n·o sau nèi víi cÇu n·o vµ tñy sèng gióp ®iÒu tiÕt hÖ thèng h« hÊp ®ã lµ:	#§¹i n·o	#N·o	#Diªn tñy	#TiÓu n·o			3
+275	4	#Mçi mét giê c©y xanh hÊp thô bao nhiªu khİ carbon dioxide (CO2)?	#15	#24	#36	#11			1
+276	4	#Loµi c¸ TÇm sèng ë biÓn ®en cã tuæi thä bao nhiªu?	#ThÊp nhÊt 100 n¨m	#Cao nhÊt 50 n¨m	#Cao nhÊt150 n¨m	#Cao nhÊt 100 n¨m			4
+277	4	#Sù duy tr× nßi gièng cña sinh vËt lµ nhê:	#Thô tinh trøng	#Ph«i thai	#Êu trïng	#Hµi nhi			3
+278	4	#§Æc ®iÓm c¬ b¶n cña sinh vËt ®a bµo lµ:	#Protein	#DŞch h¹ch	#TÕ bµo	#Muèi v« c¬			1
+279	4	#Sinh vËttrong thêi kú ph¸t triÓn gäi lµ:	#B¹ch ng¹c kû	#§¹i t©n sinh	#Trung t©n sinh	#Chu la kû			3
+280	4	#Sù trao ®æi chÊt cña hÖ thùc vËt lµ:	#Sinh tr­ëng	#Quang hîp	#H« hÊp	#Tiªu hãa vµ bµi tiÕt			2
+281	4	#Sinh vËt tiÕn hãa theo h­íng:	#§Êu tranh sinh tån	#Kh¶ n¨ng thİch nghi	#Lùa chän tù nhiªn	#Thİch nghi ph¸t triÓn			3
+282	4	#§Æc tİnh c¬ b¶n cña sinh vËt lµ:	#Tİnh di truyÒn	#Sù trao ®æi chÊt cña sinh vËt	#TÕ bµo	#Sinh tr­ëng vµ ph¸t dôc			2
+283	4	#Trong c¬ thÓ sinh vËt nhiÒu nhÊt lµ:	#ChÊt ®­êng	#Li pİt	#Protein	#DŞch h¹ch			3
+284	4	#Loµi vËt hay sèng b¸m trªn t­êng lµ:	#Õch	#Th»n l»n	#R¾n	#Th¹ch sïng			4
+285	4	#Loµi c«n trïng dïng l­ìi ®Ó nÕm lµ:	#KiÕn	#Ruåi	#Ong	#NhÖn			3
+286	4	#Loµi chim nµo cã thÓ ngñ khi bay?	#Chim hång h¹c	#Chim ruåi	#Se sÎ	#DiÒu h©u			2
+287	4	#Thêi gian nµo trong ngµy trİ nhí con ng­êi ho¹t ®éng tèt nhÊt?	#6 ®Õn 7 giê	#6 ®Õn 8 giê	#8 ®Õn 10 giê	#10 ®Õn 11 giê			1
+288	4	#Loµi c¸ nµo d­íi ®©y trªn ®Çu ph¸t quang?	#C¸ lon m©y	#C¸ thiªn thÇn	#C¸ voi	#C¸ nhao			2
+289	4	#Loµi thùc vËt nµo d­íi ®©y ph¸t triÓn nhanh nhÊt?	#C©y ng« ®ång	#Tróc	#D­¬ng thô	#Tïng			2
+290	4	#¡n nhiÒu ®­êng sÏ lµm nguyªn tè nµo sau ®©y?	#Vitamin B3	#Vitamin B2	#Vitamin B1	#Vitamin C			3
+291	4	# Loµi thó ¨n kiÕn mçi ngµy cã thÓ ¨n bao nhiªu kiÕn?	#15000 con	#20000 con	#25000 con	#30000 con			4
+292	4	#DÇu c¸ cã lîi cho m¾t, bëi v× trong dÇu c¸ cã chøa:	#Vitamin A	#Vitamin B	#Vitamin C	#Vitamin D			1
+293	4	#Theo b¹n n­íc hoa nªn dïng ë phÇn nµo trªn c¬ thÓ?	#Sau g¸y	#ë n¸ch	#Khuûu tay	#Tãc			1
+294	4	#Bä hung tai sao th­êng ë nh÷ng n¬i d¬ bÈn?	#Lµm vÖ sinh	#Sinh s¶n	#DÊu hiÖu c¶nh b¸o	#Kh«ng biÕt			2
+295	4	#SÜ ®a lÔ cßn ®­îc gäi lµ:	#Lª	#Qu¶ lı	#D©u t©y	#Hång			3
+296	4	#Loµi nµo d­íi ®©y ®­îc xem lµ ®éc nhÊt?	#Søa	#B¹ch tuét	#C¸ nãc	#San h«			1
+297	4	#Loµi c¸ nµo d­íi ®©y b¬i nhanh nhÊt?	#C¸ cê	#C¸ th­¬ng	#C¸ kiÕm	#C¸ mËp			1
+298	4	#Loµi ®éng vËt di tró víi lé tr×nh xa nhÊt:	#Ğn	#C¸ håi	#H¶i ©u	#Linh d­¬ng			3
+299	4	#Loµi ®éng vËt cã s­¬ng sèng lín nhÊt?	#Voi	#C¸ voi xanh	#Hµ m·	#C¸ mËp			2
+300	4	#Loµi c¸ voi lín nhÊt lµ:	#Hæ k×nh	#C¸ voi xanh	#C¸ k×nh	#C¸ mËp			2
+301	4	#Ng­êi cao nhÊt thÕ giíi kho¶ng:	#2,35m	#2,40m	#2,45m	#2,50m			3
+302	4	#Loµi thùc vËt cã tuæi thä ng¾n nhÊt:	#Ngâa tïng	#Hµm tu th¶o	#§µi tiÓn	#Khiªn ng­u hoa			1
+303	4	#§iÒu kiÖn nµo d­íi ®©y ¶nh h­ëng trùc tiÕp ®Õn sù ph¸t triÓn cña thùc vËt?	#n­íc m­a	#NhiÖt ®é	#§Şa thÕ	#¸nh n¾ng			1
+304	4	#Sù tho¸t h¬i n­íc cña c©y qua:	#L¸ c©y	#Vá c©y	#Cµnh c©y	#Th©n c©y			1
+305	4	#Lan d¹ h­¬ng mäc nhiÒu nhÊt ë ®©u?	#L¸	#Qu¶	#Gç	#Nhôy hoa			1
+306	4	#Th»n l»n thuéc loµi ®éng vËt nµo?	#§éng vËt ruét khoang	#§éng vËt bß s¸t	#Gaİp s¸t	#§éng vËt cã vó			1
+307	4	#kÎ thï cña s©u rãm lµ:	#Chim kh¸ch	#Chim gâ kiÕn	#Chim hû th­íc	#Se sÎ			3
+308	4	#TuÕ hµn tam h÷u lµ ®Ó chØ:	#Mai, tïng, tróc	#Mai, tïng, lan	#Tïng, lan, mai	#Tróc, mai, lan			1
+309	4	#H¹t ®µo cøng lµ do:	#H¹t mÇm	#Vá h¹t	#Nh©n h¹t	#Vá ngoµi cña h¹t			3
+310	4	#Trung t©m n·o th­êng ®Ó chØ:	#N·o trung gian	#N·o gi÷a	#Thïy n·o	#CÇu n·o			3
+311	4	#Lo¹i quıt nµo cã thÓ ¨n ®­îc h¹t?	#Gç	#Th¶o	#H¹t mÇm	#Qu¶			4
+312	4	#Khoai t©y cã mÊy lo¹i?	#Gç	#Th¶o	#L¸	#Qu¶			2
+313	4	#Kh«ng nªn ®Ó khoai t©y ë:	#N¬i kh« r¸o	#Tho¸ng m¸t	#N¬i ¸nh n¾ng trùc tiÕp chiÕu vµo	#Trong phßng kİn			3
+314	4	#V× sao m¾t thá cã mµu ®á?	#V× trßng ®en cña m¾t thá lµ mµu ®á	#Trong ®en kh«ng cã mµu	#M¸u tô nhiÒu	#Hµm l­îng s¾t trong m¸u thá rÊt cao			2
+315	4	#PhÉu thuËt chia thµnh: TiÓu, trung, vµ ®¹i phÉu thuËt. C¾t da thuéc lo¹i nµo d­íi ®©y:	#TiÓu phÉu thuËt	#Trung phÉu thuËt	#§¹i phÉu thuËt	#Kh«ng thuéc ba lo¹i trªn			3
+316	4	#§Ó da kh«ng bŞ ®en, nªn İt dïng:	#Khoai t©y	#Cµ tİm	#Lª	#MÌ			1
+317	4	#§Ó tr¸nh bŞ thiÕu m¸u kh«ng nªn ¨n nhiÒu:	#Cµ chua	#Quıt	#Hång	#Chanh			3
+318	4	#V× sao c¸ th­êng hay b¬i thµnh tõng ®µn?	#§Ó phßng chèng kÎ thï	#Do tİnh bÇy ®µn	#§Ó dÔ s¨n måi	#T×m b¹n t×nh			2
+319	4	#N¬i duy nhÊt cã 2 l¨ng mé cña hoµng ®Õ lµ:	#Trïng Kh¸nh	#T©y An	#TÇn Hoµng ®¶o	#T« Ch©u			2
+320	4	#Duy nhÊt loµi ®éng vËt cã vó nµo d­íi ®©y bay ®­îc?	#U«ng ­ng	#D¬i	#Thiªn nga	#Cß tr¾ng			2
+321	4	#Duy nhÊt cã mét loµi chim cã thÓ bay ®­îc tø phİa lµ:	#Phông hoµng	#Chim kh¸ch	#Chim ruåi	#Chim cuckoo			3
+322	4	#Bé phËn gióp c©n b»ng c¬ thÓ:	#TiÒn ®×nh	#N·o thïy	#N·o tr¸i	#N·o ph¶i			1
+323	4	#Muçi cã mÊy ®«i c¸nh?	#1 ®«i	#2 ®«i	#3 ®«i	#4 ®«i			1
+324	4	#Trong ®Õm tèi, muçi ph¸t hiÖn ra muc tiªu nhê:	#Khøu gi¸c	#Thİnh gi¸c	#ThŞ gi¸c	#NhiÖt ®é			4
+325	4	#CÆp sõng trªn ®Çu èc sªn cã t¸c dông:	#T×m thøc ¨n	#Phßng thñ	#Leo trÌo	#Dß ®­êng			4
+326	4	#ít thuéc lo¹i:	#Rau ¨n l¸	#¡n qu¶	#¡n cñ	#Rau trång d­íi n­íc			2
+327	4	#Ngò cèc gåm cã: Kª, t¾c, m¹ch, thôc, ®¹o, hay cßn gäi:	#§Ëu ®á, kª, g¹o, ®Ëu t­¬ng, lóa n­íc	#G¹o, kª, lóa m×, ®Ëu t­¬ng, lóa n­íc	#Kª, lóa m¹ch, lóa m×, ®Ëu t­¬ng, lóa n­íc	#Kª, lóa m¹ch, g¹o, ®Ëu t­¬ng, lóa n­íc			3
+328	4	#Khoai t©y vµ khoai lang thuéc lo¹i:	#C©y lÊy cñ	#C©y th©n cñ	#Khoai t©y thuéc lÊy cñ, khoai lang thuéc c©y th©n cñ	#Khoai t©y thuéc c©y th©n cñ, khoai lang thuéc c©y lÊy cñ.			4
+329	4	#Mòi cña chóng ta cã bao nhiªu thÇn kinh khøu gi¸c?	#3000000	#50 v¹n	#500 v¹n	#8000000			3
+330	4	#PhÇn mµu tr¾ng cña c©y m· ®Ò lµ:	#Hoa	#§µi hoa	#L¸ thay ®æi	#Th¶o			2
+331	4	#Lo¹i t¶o nµo d­íi ®©y cã thÓ ¨n ®­îc?	#Hång t¶o	#H¹t t¶o	#Lôc t¶o	#Qu¸n t¶o			2
+332	4	#Bao nhiªu l©u tÕ bµo da cã thÓ thay mét lÇn?	#15 ngµy	#20	#27 ngµy	#31 ngµy			3
+333	4	#G©n xanh cßn gäi:	#§ïi	#D©y ch»ng	#§éng m¹ch huyÕt qu¶n	#TÜnh m¹ch huyÕt qu¶n			4
+334	4	#D­a mµ chóng ta th­êng cßn gäi lµ:	#D­a hÊu	#Bİ ng«	#Hoa h­íng d­¬ng	#C©y d­a hång			3
+335	4	#Khi gÆp kÎ thï qu¹ th­êng dïng má ®Ó mæ, bë v×:	#Qu¹ ®ang tøc giËn	#BiÓu hiÖn sù tù vÖ	#Ph¶n x¹ theo b¶n n¨ng	#Ngöi thÊy mïi l¹			2
+336	4	#Mùc nan vµ b¹ch tuét ®Òu thuéc ®éng vËt nµo?	#C¸	#§éng vËt th©n mÒm	#§éng vËt ruét khoang	#§éng vËt bß s¸t			2
+337	4	#Thùc vËt cã tİnh:	#Sinh s«i	#N¶y mÇm	#Dinh d­ìng	#Bµo tö			3
+338	4	#Mét tªn gäi kh¸c cña rÕt lµ:	#Kh­u dÉn	#B¹ch tóc	#S¸ trïng	#Hång trïng			2
+339	4	#Loµi hoa quı nhÊt ë Hi ThÕ S¬n Trµ lµ:	#Hång	#Kim hoa trµ	#Hoa sen	#Méc miªn hoa			2
+340	4	#Bé phËn dµi nhÊt trªn c¬ thÓ dÕ mÌn lµ:	#§Çu	#Ch©n	#PhÇn bông	#R©u			2
+341	4	#¢m thanh dÕ mÌn ph¸tra tõ:	#Mòi	#YÕt hÇu	#C¸nh	#Bông			3
+342	4	#Giai ®o¹n nµo d­íi ®©y tim ®Ëp nhanh nhÊt?	#BĞ trai	#Nam giai ®o¹n vŞ thµnh niªn	#Chã	#Ng­u			3
+343	4	#Loµi ®éng vËt nµo d­íi ®©y da dµy nhÊt?	#C¸ voi	#C¸ sÊu	#Voi	#Hµ m·			4
+344	4	#Lo¹i nµo d­íi ®©y võa cã dinh d­ìng cao võa cã thÓ gi¶i ®éc?	#Søa	#San h«	#§Üa	#San h«			1
+345	4	#Lo¹i bÖnh nµo d­íi ®©y dÔ l©y lan?	#Phæi kÕt h¹ch	#BÖnh ®au m¾t hét	#KiÕt lş	#BÖnh truyÒn nhiÔm			3
+346	4	#§iÒu kiÖn nµo d­íi ®©y gióp h¹t n¶y mÇm tèt nhÊt?	#NhiÖt ®é thİch hîp	#§ñ ¸nh s¸ng	#§é pH thİch hîp	#§ñ n­íc			3
+347	4	#Chim gâ kiÕn th­¬ng hay gâ lªn c©y lµ ®Ó:	#T×m thøc ¨n	#§e däa ®èi ph­¬ng	#§Ó dÔ s¨n måi	#S¾p ®i ngñ			2
+348	4	#Loµi ®éng vËt nµo d­íi ®©y kh«ng thuéc ®éng vËt cã vó?	#D¬i	#Rïa biÓn	#Chuét tói	#C¸ voi			2
+349	4	#Loµi ®éng vËt nµo d­íi ®©y cã nĞt gièng ng­êi?	#KhØ	#C¸	#Heo	#Tinh tinh			3
+350	4	#Loµi ®éng vËt nµo d­íi ®©y do con ®ùc ch¨m sãc con?	#H¶i m·	#Thó má vŞt	#C¸ voi	#NhÖn			1
+351	4	#Loµi ®éng vËt nµo d­íi ®©y thuéc ®éng vËt cã vó?	#C¸ voi xanh	#C¸ mËp	#C¸ mËp	#C¸ voi x¸m			2
+352	4	#Loµi thùc vËt nµo d­íi ®©y thuéc c©y l¸ kim?	#Dung thô	#Méc miªn thô	#Tïng	#C©y phong			3
+353	4	#Lo¹i kiÕn nµo d­íi ®©y kh«ng thuéc loµi c¸nh mµng?	#KiÕn ®en	#KiÕn tr¾ng	#KiÕn ®á	#Mèi			2
+354	4	#Lo¹i cËy nµo d­íi ®©y kh«ng thÓ trång hai vô trªn cïng mét m¶nh ®Êt?	#Lóa n­íc	#C©y ®ay	#D­a hÊu	#Khoai t©y			3
+355	4	#Loµi thùc vËt nµo d­íi ®©y cã thÓ tiÕt ra ®éc tè tiªu diÖt c«n trïng?	#Thñy sam	#C©y gç thu	#B¹ch tïng	#Hoa s¬n tïng			3
+356	4	#HÖ sinh th¸i nµo d­íi ®©y cã kh¶ n¨ng ®iÒu tiÕt kĞm nhÊt?	# Rõng non	# Rõng nguyªn sinh	#Rõng thuÇn chñng############################	#Rõng hçn hîp			3
+357	4	#§éng thùc vËt nµo d­íi ®©y cã hµm l­îng canxi cao nhÊt?	#T¶o biÓn	#T«m	#Cua	#Cµ tİm			2
+358	4	#Loµi c¸ nµo d­íi ®©y ®­îc mÖnh danh lµ  TŞnh H¶i Long?	#§¹i hoµng ng­	#Man ng­	#§¸i ng­	#Mùc			3
+359	4	#ChÊt nµo d­íi ®©y cung cÊp nhiÖt l­îng cao nhÊt?	#®­êng	#BĞo ph×	#Tinh bét	#Protein			2
+360	4	#Loµi ®éng vËt cã tói nµo d­íi ®©y nu«i con b»ng s÷a?	#GÊu tói	#Chuét tói	#§¹i lang	#Chuét tói			1
+361	4	#Loµi c¸ nµo d­íi ®©y cÇn hµm l­îng «-xi cao nhÊt?	#C¸ biÓn	#C¸ n­íc ngät	#C¸ n­íc lî	#C¸ hå			4
+362	4	#Loµi c¸ nµo d­íi ®©y thuéc loµi ®éng vËt cã vó?	#Khñng long	#D¬i	#C¸ l­ìng tiªm	#Se sÎ			2
+363	4	#Loµi ho nµo d­íi ®©y në vµo mïa hÌ?	#Th¹ch lùu	#BiÕn diÖp méc	#§¹i diÖp hoa chóc	#NhÊt phÈm hång			3
+364	4	#Thø nµo d­íi ®©y thuéc nhãm t­ liÖu tù nhiªn:	#S¾t thĞp	#L¹c	#§¸ hoa c­¬ng	#§­êng sucroza			2
+365	4	#Loµi ®éng vËt nµo d­íi ®©y thuéc ®éng vËt th©n cøng?	#NhÒn nhÖn	#Ruåi	#Bß c¹p	#èc sªn			2
+366	4	#Liªn quan ®Õn ve c©u nµo d­íi ®©y kh«ng ®óng?	#Vßng ®êi cña ve kho¶ng 2 tuÇn	#Trªn thÕ giíi cã kho¶ng 1600 loµi ve	#Êu trïng cña ve cã thÓ s«ng d­íi ®Êt ®Õn 6 n¨m	#Nh÷ng kh¸i niÖm trªn ®Çu sai			4
+367	4	#Loµi nµo d­íi ®©y kh«ng ph¶i c«n trïng?	#Hå §iÖp	#D¸n	#Chuån chuån	#NhÖn			4
+368	4	#Loµi hoa nµo d­íi ®©y cã ®éc?	#Hoa Cóc	#Khiªn ng­u hoa	#Hoa mai	#Thñy tiªn			4
+369	4	#Lo¹i rau nµo d­íi ®©y cã thÓ lµm gi¶m huyÕt ¸p?	#cÇn	#B¾p cµi tr¾ng	#ba	#Cµ rèt			1
+370	4	#Lo¹i bÖnh nµo d­íi ®©y cã liªn quan ®Õn cao huyÕt ¸p?	#Nhåi m¸u c¬ tim	#Phæi kÕt h¹ch	#S¸n m¸ng	#Viªm khíp			1
+371	4	#Loµi c«n trïng nµo d­íi ®©y cã sù biÕn hoa?	#Con ve	#Ong	#Chuån chuån	#DÕ mÌn			2
+372	4	#Khøu gi¸c cña ®éng vËt nµo d­íi ®©y thİnh nhÊt?	#Thá	#Chuét	#Nhİm	#Chã			4
+373	4	#4 lo¹i ngäc trai d­íi ®©y, lo¹i nµo quı nhÊt?	# Ngäc lÊy tõ trai thiªn nhiªn	#Ngäc lÊy tõ trai nu«i cÊy	#Ngäc lÊy tõ trai biÓn	# Ngäc lÊy tõ trai ®en			4
+374	4	#Liªn quan vÒ h­u cao cæ khi ngñ, kh¸i niÖm nµo d­íi ®©y kh«ng ®óng?	#Dùa vµo gèc c©y ngñ	#ChØ chîp m¾t trong vµi gi©y	#Ngñ n»m	#Ngñ ®øng			4
+375	4	#ChÊt nµo d­íi ®©y cã liªn quan ®Õn bÖnh cao huyÕt ¸p?	#Vitamin	#Cholesterol	#BĞo ph×	#ChÊt h÷u c¬			4
+376	4	#§éng vËt nµo d­íi ®©y kh«ng thuéc hä mÌo?	#B¸o ®èm	#S­ tö	#GÊu	#Hæ			3
+377	4	#Vµo nh÷ng  ngµy hÌ voi kh«ng ngõng ve vÈy tai lµ v×:	#§uæi ruåi	#Gi¶m nhiÖt ®é	#Kªu gäi ®ång lo¹i	#§ãi			2
+378	4	#Gai trªn th©n c©y lµ do:	#TÕ bµo c©y tho¸i hãa	#Gç	#L¸ c©y ph©n hñy	#Môc n¸t			3
+379	4	#Loµi chim lín nhÊt hiÖn nay lµ:	#§¹i bµng	#Ngçng	#§µ ®iÓu	#H¶i ©u			3
+380	4	#Loµi ®éng vËt to nhÊt hiÖn nay lµ:	#Voi	#GÊu	#Tª gi¸c	#Tr©u n­íc			2
+381	4	#§¸i dÇm lµ hiÖn t­îng:	#Ng­êi bŞ nhiÔm trïng ®­êng tiÓu	#Ng­êi bÖnh tiÓu ®­êng	#Ng­êi bŞ cao huyÕt ¸p	#Ng­êi bŞ c¶m			2
+382	4	#C©y cao su ®­îc xem lµ loµi c©y cho gç tèt bëi v×:	#Hoa v¨n tØ mØ	#RÊt khã ®ãng ®inh	#§é cøng cao	#Cã thÓ chŞu ®­îc n¾ng m­a			1
+383	4	#Tim v¸ch nµo d­íi ®©y dµy nhÊt?	#T©m nhÜ ph¶i	#T©m nhÜ tr¸i	#T©m thÊt tr¸i	#T©m thÊt ph¶i			3
+384	4	#Tinh tinh cßn ®­îc gäi:	#D· nh©n	#ThiÖn nh©n	#L©m nh©n	#B¹n			3
+385	4	#TÕ bµo b¹ch cÇu ph¸t triÓn m¹nh nhÊtë thêi ®iÓm nµo?	#TrÎ s¬ sinh_Thanh niªn	#TrÎ s¬ sinh_ThiÕu niªn	#Thanh niªn _Trung niªn	#Trung niªn_ng­êi giµ			1
+386	4	#Muçi ®ùc hót g×?	#MËt hoa	#Nhùa c©y	#M¸u	#S­¬ng			1
+387	4	#Cua ®ùc cã lóc ph¸t ra ©m thanh lµ ®Ó:	#Gäi thñy triÒu	#HÊp dÉn b¹n t×nh	#Ph¸t tİn hiÖu	#Më héi			2
+388	4	#GÊu tróc thuéc hä nµo?	#Hä mÌo	#Hä gÊu	#Hä gÊu mÌo	#Hä gÊu tróc			3
+389	4	#Mét sè ®éng vËt cã kh¶ n¨ng ph¸t quang vµo ban ®ªm, hiÖn t­îng nµy lµ:	#Uy hiÕp ®èi ph­¬ng	#Soi ®­êng ban ®ªm	#t¨ng thªm vÎ ®Ñp	#§¸nh lõa ®èi ph­¬ng			2
+390	4	#Hoa tuyÕt liªn cã mµu:	#Hång ®Ëm	#Hång nh¹t	#B¹ch	#Hoµng			1
+391	4	#Thµnh phÇn nµo d­íi ®©y gióp m¸u ®«ng mçi khi bŞ th­¬ng?	#Hång huyÕt cÇu	#B¹ch huyÕt cÇu	#TiÓu cÇu	#HuyÕt thanh			3
+392	4	#HuyÕt dŞch chiÕm:	#%3-%4	#%4-%5	#%5-%6	#%7-%8			4
+393	4	#HuyÕt dŞch cã chøa thµnh phÇn nµo d­íi ®©y?	#Protein	#KÏm	#Methyl	#Lipit			2
+394	4	#L«ng mi cã t¸c dông g×?	#Ng¨n bôi r¬i vµo m¾t	#Lµm ®Ñp	#Lµm cho m¾t ®Ñp h¬n	#Phßng trõ vi khuÈn			1
+395	4	#M¾t cña v­¬ng m·n xµ cã mµu g×?	#B¹ch	#Hoµng	#Xanh	#Mµu hång phÊn			2
+396	4	#N­íc m¾t cã c«ng dông g×? Chän ®¸p ¸n nµo ®óng nhÊt.	#Gi÷ cho m¾t kh«ng bŞ kh«	#Röa nh÷ng bôi bÈn trong m¾t	#S¸t trung	#§iÒu tiÕt ®é Èm trong m¾t			4
+397	4	#Nh·n cÇu cã h×nh g×?	#H×nh b¸n nguyÖt	#H×nh cÇu	#H×nh bÇu dôc	#B¸n bÇu dôc			2
+398	4	#Chim nh¹n v× sao hay bay thµnh h×nh ch÷ b¸t?	#Kh«ng muèn t¸ch rêi	#TiÕt kiÖm søc lùc	#B¶o vÖ cho nhau	#Kh«ng biÕt			2
+399	4	#Hµnh t©y ®­îc trång nhiÒu ë ®©u?	#L¸	#Th¶o	#Qu¶	#Gç			2
+400	4	#Khİ «xy chiÕm bao nhiªu phÇn tr¨m trong kh«ng khİ?	#0.51	#0.41	#0.31	#0.21			4
+401	4	#Thá rõng mçi n¨m cã thÓ sinh bao nhiªu con?	#50 con	#20 con	#10 con	#5 con			2
+402	4	#Hai mÆt cña phiÕn l¸ cã mÊy mµu?	#B¹ch	#Hoµng	#Xanh	#Trong suèt			4
+403	4	#C©y m¾c cì bao nhiªu l©u th× trë l¹i b×nh th­êng?	#0.02 gi©y	#0.05  gi©y	#0.08  gi©y	#0.11  gi©y			3
+404	4	#Lo¹i l¸ cña c©y nµo d­íi ®©y l©u tµn nhÊt?	#L¸ trinh n÷	#L¸ l·nh sam	#L¸ tïng	#L¸ ng« ®ång			2
+405	4	#Mét tæ ong cã bao nhiªu ong chóa?	#1	#2	#3	#4			1
+406	4	#Vµo mïa thu t«m hïm th­êng hay di tró ®Ó kiÕm n¬i sinh s¶n, con tr­íc nèi ®u«i con sau, v× sao chóng l¹i ®i theo trËt tù nh­ vËy?	#Sî l¹c ®µn	#Phßng hê kÎ thï	#Mét cc¸h du ngo¹n	#B¶o vÖ nh÷ng con yÕu			3
+407	4	#Mét ng­êi tr­ëng thµnh cã tÊt c¶ bao nhiªu tÕ bµo?	#16000 v¹n	#17000 v¹n	#18000 v¹n	#19000 v¹n			3
+408	4	#Mét b×nh 220ml s÷a cã bao nhiªu calo?	#500 calo	#800 calo	#1500 calo	#3000 calo			1
+409	4	#Insulin lµ mét lo¹i:	#Li pİt	#Protein	#ChÊt ®­êng	#ChÊt xóc t¸c			2
+410	4	#§éng vËt cã c¸nh kh«ng thuéc loµi chim:	#Có mÌo	#Ğn	#D¬i	#§an §Ønh H¹c			3
+411	4	#Nh÷ng h¹ng môa nµo d­íi ®©y kh«ng thuéc hiÖn t­îng sinh vËt?	#Xu©n miªn bÊt gi¸c hiÓu	#Xø xø v¨n ®Ò ®iÓu	#D¹ lai phong vò thanh	#Hoa l¹c tri ®a thiÓu			3
+412	4	#Lo¹i bÖnh kh«ng thuéc hÖ thèng miÔn dŞch lµ:	#BÖnh phong thÊp	#BÖnh thÊp khíp	#BÖnh ban sëi	#BÖnh b¹ch t¹ng			4
+413	4	#Lo¹i thùc phÈm nµo d­íi ®©y ¶nh h­ëng ®Õn søc kháe?	#Mì heo	#Chocolate	#KÑo	#Thøc ¨n «i thiu			3
+414	4	#HiÖn t­îng nµo d­íi ®©y ph¶n ¸nh hiÖn t­îng vËt hËu häc?	#Kinh trËp	#B¹ch lé	#Cèc Vò	#Thanh minh			1
+415	4	#Tæ hîp nµo d­íi ®©y kh«ng cã kÕt cÊu tÕ bµo?	#LËp kh¾c thø thÓ	#C©u ®oan tuyÒn thÓ	#Phİ khuÈn thÓ	#Chi nguyªn thÓ			3
+416	4	#Nh÷ng kh¸i niÖm nµo d­íi ®©y kh«ng ®óng vÒ chim anh vò?	#Cho nghe ®i nghe l¹i nhiÒu lÇn mét c©u	#Lóc d¹y chim nãi ph¶i th­êng xuyªn cho ¨n	#Lóc d¹y nãi kh«ng ®­îc l¾c l­	#Kh«ng nªn d¹y liªn tôc			3
+417	4	#Nh÷ng bÖnh nµo d­íi ®©y lµ bÖnh truyÒn nhiÔm?	#Phæi kÕt h¹ch	#BÖnh Sida	#BÖnh ®á m¾t	#Viªm d¹ dµy			1
+418	4	#Ph©n biÖt c¸ voi víi c¸c laßi c¸ kh¸c?	#C¸ch sinh s¶n	#H« hÊp	#NhiÖt ®é m¸u	#Ngñ			4
+419	4	#Loµi ®éng vËt nµo d­íi ®©y kh«ng cã sõng?	#Muçi	#Ong	#Hå §iÖp	#NhÖn			4
+420	4	#Lo¹i c«n trïng nµo d­íi ®©y cã h¹i cho rau?	#Kim quy	#§Şa tµm	#èc sªn	#Hå §iÖp			3
+421	4	#D­íi ®©y loµi nµo kh«ng ph¶i lµ ®éng vËt m¸u l¹nh?	#R¾n	#Õch	#Th»n l»n	#Chuét			4
+422	4	#Lo¹i thùc phÈm nµo d­íi ®©y cã thÓ lµm Êm bông?	#Tái	#NghÖ	#Hµnh	#Hå tiªu			2
+423	4	#Loµi ®éng vËt nµo d­íi ®©y kh«ng thuéc loµi v­în?	#Kim t¬ hÇu	#Tinh tinh	#H¾c tinh tinh	#§¹i tinh tinh			1
+424	4	#Loµi ®éng vËt nµo d­íi ®©y thuéc th©n mÒm?	#èc sªn	#T»m	#Trïng biÕn h×nh	#§Üa			1
+425	4	#Loµi thùc vËt nµo d­íi ®©y thuéc th©n mÒm?	#Thùc vËt d­íi n­íc	#Thùc vËt trªn c¹n	#Thùc vËt n­íc lî	#Thùc vËt n­íc ngät			2
+426	4	#Loµi ®éng vËt cã v¶y nµo d­íi ®©y thuéc ®éng vËt cã vó?	#C¸ voi	#Xuyªn s¬n gi¸p	#C¸ sÊu	# ng­êi			2
+427	4	#T­ thÕ n»m ngñ nµo d­íi kh«ng tèt cho søc kháe?	#T­ thÕ n»m co	#N»m sÊp	#N»m ngöa	#N»m nghiªng			4
+428	4	#ChÊt nµo d­íi ®©y nÕu gia t¨ng vÉn kh«ng ¶nh h­ëng ®Õn søc kháe ng­êi?	#KÏm	#Canxi	#Protein	#S¾t			1
+429	4	#Loµi Dª nµo d­íi ®©y cho l­îng s÷a cao nhÊt?	#Dª M«ng Cæ	#Dª T©y T¹ng	#Dª T©n C­¬ng	#Dª C¸p NhÜ T©n			2
+430	4	#Lo¹i thùc vËt nµo d­íi ®©y dïng ®Ó lÊy gç?	#Tïng	#T¸o	#B¸ch	#C©y v¹n tuÕ			2
+431	4	#Loµi thùc vËt nµo d­íi ®©y cã thÓ lµm thuèc?	#Lóa n­íc	#Yªn th¶o	#§«ng tiÓu m¹ch	#B¹c hµ			3
+432	4	#Qu¶ h¹nh nh©n ngoµi mµu vµng ra cßn cã mµu nµo kh¸c?	#Xanh	#Mµu ®en	#Mµu x¸m	#Mµu xanh			2
+433	4	#H¹nh nh©n thuéc lo¹i qu¶:	#Nh©n qu¶	#H¹ch qu¶	#Kiªn qu¶	#Phóc qu¶			3
+434	4	#Nguªn nh©n dÉn ®Õn bÖnh m¾t hét lµ:	#Siªu vi trïng	#LËp kh¾c thø thÓ	#Vi khuÈn	#L©y nhiÔm			4
+435	4	#Loµi bä ngùa ë Indonesia cã ®é dµi bao nhiªu?	#10mm	#20mm	#30mm	#40mm			3
+436	4	#TrÎ em ®Õn mÊy th¸ng tuæi th× nªn cho ¨n dÆm?	#2-3 th¸ng	#5-6 th¸ng	#7-8 th¸ng	#9-10 th¸ng			2
+437	4	#TrÎ em thiÕu I-èt sÏ dÔ m¾c bÖnh:	#BÖnh ®ao	#BÖnh ng­êi khæng lå	#BÖnh ng­êi lïn	#BÖnh ®au l­ng			1
+438	4	#§om ®ãm ®ùc vµ c¸i ph¸t s¸ng cã g× kh¸c nhau?	#Kh«ng cã g× kh¸c biÖt	#§om ®ãm ®ùc kh«ng ph¸t s¸ng	#§om ®ãm c¸i ph¸t s¸ng nhiÒu h¬n	#§om ®ãm ®ùc ph¸t s¸ng nhiÒu h¬n			3
+439	4	#Dinh d­ìng thÊp thô qua c¬ quan nµo?	#D¹ dµy	#Ruét non	#Thùc qu¶n	#Ruét giµ			2
+440	4	#Trøng cña c¸ chµy cßn gäi lµ g×?	#TiÓu tr­ng	#H¾c ng­	#Yªm ng­	#Hµm ng­			2
+441	4	#L¸ cña dÇu tïng lµ:	#2 kim 1 trßn	#3 kim 1 trßn	#4 kim 1trßn	#5 kim 1 trßn			1
+442	4	#C©y tÕch mïa nµo cho gç tèt nhÊt?	#Mïa xu©n	#Mïa h¹	#Mïc thu	#Mïa ®«ng			4
+443	4	#Nguyªn nh©n cña say xe lµ do mÊt c©n b»ng cña:	#Tim	#TiÓu n·o	#D¹ dµy	#Tai			4
+444	4	#Mét loµi ®éng vËt cã tèc ®é nhai rÊt nhanh kho¶ng 4000 lÇn/ phót ®ã lµ:	#Ng­u	#Sãi	#Se sÎ	#Cãc			4
+445	4	#Mét loµi ®éng vÊt cã sõng gièng sõng nai, ®Çu gièng ngùa, th©n gièng lõa, ¨n cá ®ã lµ:	#Hoµng d­¬ng	#Kú L©n	#Mi léc	#Tµng linh d­¬ng			3
+446	4	#Mét loµi thùc vËt cã hoa gièng khİ cÇu lµ:	#Th¶o	#L¸	#Qu¶	#Gç			3
+447	4	#HuyÕt dŞch cña bµo thai ®­îc h×nh thµnh tõ:	#Chøc n¨ng t¹o m¸u cña gan	#Do sù ph©n chia tÕ bµo cña tñy x­¬ng	#Chøc n¨ng t¹o m¸u cña phæi	#Sù t¸ch ®«i cña tÕ bµo m¸u			2
+448	4	#Tªn gèc cña ng­ mü hoa lµ:	#LÖ xu©n hoa	#LÖ h¹ hoa	#LÖ thu hoa	#LÖ ®«ng hoa			1
+449	4	#Loµi vËt cã ®Æc ®iÓm gÇn gièng ng­êi nhÊt lµ:	#H¾c tinh tinh	#V­în	#KhØ	#C¸ heo			1
+450	4	#Qu¸ tr×nh trao ®æi chÊt ë lóa diÔn ra ë:	#B»ng rÔ	#B»ng nh¸nh	#B»ng l¸	#B»ng th©n			2
+451	4	#§Ó kh«ng bŞ lÖnh cæ cÇn chó ı:	#Ngñ gèi thÊp	#Ngñ gèi mÒmj	#Xoa bãp vïng cæ th­êng xuyªn	#Chó ı khi tËp thÓ dôc			2
+452	4	#Khi gÆp kÎ thï c¸ sÊu th­êng dïng bé phËn nµo ®Ó tÊn c«ng?	#MiÖng	#Th©n	#§u«i	#R¨ng			3
+453	4	#Tæ cña chim uyªn ­¬ng th­êng ®Æt ë:	#Trªn c©y	#Bê s«ng	#D­íi n­íc	#Bôi c©y			1
+454	4	#Hoa hång th­êng në hoa vµo mïa nµo?	#Mïa xu©n	#Mïa h¹	#Mïc thu	#Mïa ®«ng			2
+455	4	#Loµi thùc vËt nµo d­íi ®©y cã hµm l­îng I-èt cao nhÊt?	#T¶o tİa	#T¶o biÓn	#H¶i s©m	#Hoµng hoa ng­			2
+456	4	#PCR lµ kİ hiÖu viÕt t¾t cña ph¶n øng nµo d­íi ®©y?	#Ph¶n øng cña dung m«i	#Ph¶n øng d©y chuyÒn	#Ph¶n øng ng­îc	#Kh«ng biÕt			1
+457	4	#TÕ bµo ph©n hãa ë:	#C¨n quan	#Sinh tr­ëng	#Th©n tr­êng	#Thµnh thôc			4
+458	4	#Mµu l¸ c©y cã mµu ®Ëm nhÊt th­êng ë:	#Th­îng b¾c	#Th­îng nam	#H¹ b¾c	#H¹ nam			2
+459	4	#ë nhiÖt ®é cao ng­êi ta th­êng s­ëi Êm b»ng:	#Hİt thë	#Bøc x¹	#§æ må h«i	#TruyÒn dÉn			3
+460	4	#Bé phËn quan träng nhÊt trong hÖ h« hÊp lµ:	#Gan	#ThËn	#Phæi	#D¹ dµy			1
+461	4	#Thµnh phÇn nµo sau ®©y cã tİnh axİt cao nhÊt?	#N­íc m¾t	#M¸u	#N­íc tiÓu	#DŞch vŞ			4
+462	4	#ë tuæi thanh thiÕu niªn hãc m«n nµo sau ®©y ph¸t triÓn m¹nh nhÊt?	#Hãc m«n sinh dôc, insulin	#Hãc m«n sinh tr­ëng, cooctizon	#Insulin, hãc m«n sinh tr­ëng	#Cooctizon, hãc m«n sinh dôc			4
+463	4	#D­íi ®©y lo¹i thùc phÈm mang l¹i dinh d­ìng cao nhÊt:	#Thñy	#Protein	#®­êng	#BĞo ph×			1
+464	4	#Thµnh phÇn nµo d­íi ®©y gãp phÇn vµo qu¸ tr×nh lµm tiªu hãa thøc ¨n?	#Khoang miÖng	#Sù co bãp cña d¹ dµy	#DŞch vŞ tiªu hãa	#Men tiªu hoa			4
+465	4	#ë tÊt c¶ nh÷ng loµi d· thó, loµi nµo d­íi ®©y cã tim nhá nhÊt?	#S­ tö	#Hæ	#Heo rõng	#B¸o ®èm			1
+466	4	#Tr­íc ®ªm t©n h«n, chó rÔ bŞ lµm mãn ngon cho c« d©u ®ã lµ:	#Muçi A no phen	#Bä ngùa	#Hå §iÖp	#Bä rïa			2
+467	4	#HuyÕt t­¬ng trong m¸u cã chøc n¨ng:	#Läc chÊt ®éc	#Cung cÊp ¤xy	#Lµm l­u th«ng tÕ bµo m¸u	#Lµm ®«ng m¸u			3
+468	4	#NÕu trong gia ®×nh cha bŞ bÖnh mï mµu th× sÏ di truyÒn ®Õn:	#Con g¸i	#Con trai	#Ch¸u g¸i	#Ch¸u trai			4
+469	4	#Ph©n lo¹i thùc vËt tr­íc tiªn cÇn ph©n lo¹i:	#Môc	#Thuéc	#Lo¹i	#Khoa			4
+470	4	#Nguyªn tè nguyªn chÊt tån t¹i trong thÕ giíi tù nhiªn:	#Kim	#B¹c	#§ång	#Uranium			1
+471	4	#M¾t b¹ch tuét ë:	#Phİa ®Çu	#Bông	#Mét bªn	#§u«i			4
+472	4	#B¹ch tuét cã mÊy vßi?	#6	#8	#10	#12			2
+473	4	#Êu trïng ong do ong phô tr¸ch?	#BÊt kú con ong nµo	#Ong thî	#Mét lo¹i Êu trïng kh¸c	#Ong chóa			2
+474	4	#C©y l¸ kim cßn gäi lµ:	#L¹c diÖp	#Lôc diÖp	#Tïng	#D­¬ng thô			1
+475	4	#Lo¹i v¾t xin lÊy tõ loµi ®éng vËt nµo d­íi ®©y cã thÓ phßng chèng ®­îc bÖnh ®Ëu mïa?	#Bß s÷a	#Heo	#Gµ trèng	#R¾n			1
+476	4	#Lo¹i thùc vËt ¨n cñ, sèng d­íi n­íc cã thÓ lµm thuèc:	#C©y ít	#Bİ ng«	#Cµ rèt	#Cñ sen			3
+477	4	#ThÓ träng huyÕt dŞch cña mét ng­êi lín:	#2--4%	#4--6%	#6--8%	#8--10%			3
+478	4	#NhiÖt ®é ë n¸ch trung b×nh:	#36-37#	#36.5-37.2#	#35.7-36.7#	#37.1-37.8#			1
+479	4	#Tim cña mét ng­êi kháe m¹nh ®Ëp bao nhiªu lÇn trong mét phót?	#ít	#70	#100	#120			2
+480	4	#Hµm l­îng r­îu v­ît qu¸ møc cho phĞp nµo d­íi ®©y sÏ kh«ng ®­îc l¸i xe?	#0.00006	#0.00005	#0.00004	#0.00003			4
+481	4	#Ng­êi b×nh th­êng cã bao nhiªu nhiÔm s¾c thÓ?	#36	#48	#46	#38			3
+482	4	#§éHP cña mét ng­êi b×nh th­êng:	#7.30--7.40	#7.35--7.45	#7.00--7.50	#7.45--7.55			2
+483	4	#Thùc vËt hİt khİ g×?	#carbon dioxide (CO2)	#¸nh n¾ng	#Thñy	#Kho¸ng chÊt			3
+484	4	#C¬ quan sinh s¶n cña thùc vËt ë ®©u?	#Th¶o	#Gç	#L¸	#Hoa			4
+485	4	#Sù quang hîp cña thùc vËt cã t¸c dông t¹o ra:	#TuyÕn lËp thÓ	#Néi chÊt	#§Şnh ph©n	#DiÖp lôc			4
+486	4	#Tø qu©n tö bao gåm:	#Lan	#Cóc	#Tróc	#Tïng			4
+487	4	#Mãng tay chuyÓn sang mµu xanh lµ dÊu hiÖu cña bÖnh:	#BÖnh tim	#BÖnh gan	#ThiÕu m¸u	#Ung th­ m¸u			3
+488	4	#Nguyªn liÖu lµm s¬n ®­îc lÊy tõ:	#Tróc	#C©y cao su	#C©y nh·n	#C©y ®inh l¨ng			4
+489	4	#Cam th¶o cã vŞ:	#Ngät	#Chua	#§¾ng	#Cay			1
+490	4	#Mét loµi th¶o méc th©n mÒm, m¸u tr¾ng, cã thÓ lµm thuèc ®ã lµ g×?	#Thùc vËt	#§éng vËt	# ng­êi	#S©u bä			3
+491	4	#§ç träng trong ®«ng y th­êng ®Ó chØ:	#Th©n c©y	#Vá c©y	#Nh¸nh c©y	#L¸ c©y			2
+492	4	#Lo¹i th¶o mét cã thÓ ch÷a ®­îc bÖnh ®Ëu mïa lµ:	#PhÊn hoa	#L¸	#Qu¶	#Gç			4
+493	4	#Trong ®«ng y ng­êi ta hay dïng: Kim, thñy, háa, thæ, méc ®Ó chØ ngò t¹ng, vËy phæi thuéc vÒ:	#Thñy	#Háa	#Thæ	#Kim			2
+494	4	#§éng vËt lóc t©m tr¹ng vui vÎ ®u«i cña chóng th­êng cã d¹ng:	#Th¼ng	#Cong	#Ngoe nguÈy	#Kh«ng cã biÓu hiÖn g×			3
+495	4	#Mét mãn ¨n chuyªn dµnh cho vua chóa ®ã lµ:	#B¾c Kinh yÕn	#Kim t¬ yÕn	#B¹ch yªu yÕn	#Ch©m vÜ yÕn			2
+496	4	#T¶o tİa kİ sinh ë:	#Th©n h¶i t¶o	#Th©n san h«	#Th©n nham th¹ch	#Gi¸p x¸c			3
+497	4	#Loµi chim bay nhanh nhÊt hiÖn nay lµ:	#¦ng	#§¹i thiªn nga	#U«ng ­ng	#Chim s¬n ca			1
+498	4	#Loµi ®éng vËt cã thÓ tuyÖt thùc l©u nhÊt lµ:	#¤ Quy	#l¹t ®µ	#Bß	#M·ng xµ			4
+499	4	#§éng vËt th©n mÒm lín nhÊt lµ:	#B¹ch tuét	#Mùc nan	#B¹ch tuét	#Søa			1
+500	4	#C¬ quan cã diÖn tİch lín nhÊt:	#Ruét	#Gan	#Da	#N·o			3
+501	4	#Bé phËn cã c«ng dông nhiÒu nhÊt?	#ThËn	#Gan	#D¹ dµy	#Tim			2
+502	4	#HÖ thùc vËt nµo d­íi ®©y thuéc hÖ thùc vËt cÊp cao?	#Thùc vËt h¹t trÇn	#Thùc vËt h¹t kİn	#Thùc vËt rong rªu	#Loµi d­¬ng xØ			2
+503	4	#§éng vËt leo trÌo cÊp cao lµ:	#R¾n	#¤ Quy	#Th»n l»n	#C¸ sÊu			4
+504	4	#Loµi h¶i quy nhá nhÊt lµ:	#¤ Quy	#§åi måi	#L¨ng b× quy	#Lôc mao quy			2
+505	4	#HuyÕt ¸p kÕ ®Çu tiªn ®­îc dïng ®Ó do huyÕt ¸p ®éng vËt nµo?	#Ng­u	#M·	#Chã	#MÌo			2
+506	4	#C¸ chµy ®Î trøng vµo mïa nµo?	#Mïa xu©n	#Mïa h¹	#Mïa thu	#Mïa ®«ng			3

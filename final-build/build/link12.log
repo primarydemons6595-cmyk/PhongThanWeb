@@ -1,0 +1,26 @@
+wasm-ld: warning: function signature mismatch: SetCurrentDirectoryA
+>>> defined as (i32) -> void in obj/Sources_Engine_Src_KScanDir.cpp.o
+>>> defined as (i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: warning: function signature mismatch: mp3_decode_init
+>>> defined as (i32, i32, i32, i32, i32, i32) -> i32 in obj/Sources_Engine_Src_KMp3Music.cpp.o
+>>> defined as (i32, i32, i32, i32, i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: warning: function signature mismatch: mp3_decode_frame
+>>> defined as (i32, i32, i32) -> void in obj/Sources_Engine_Src_KMp3Music.cpp.o
+>>> defined as (i32, i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: error: obj/Sources_Engine_Src_KSG_MD5_String.cpp.o: undefined symbol: md5_init(md5_state_s*)
+wasm-ld: error: obj/Sources_Engine_Src_KSG_MD5_String.cpp.o: undefined symbol: md5_append(md5_state_s*, unsigned char const*, int)
+wasm-ld: error: obj/Sources_Engine_Src_KSG_MD5_String.cpp.o: undefined symbol: md5_finish(md5_state_s*, unsigned char*)
+wasm-ld: error: obj/Sources_GameClient_PhongThanClient.cpp.o: undefined symbol: GetClientRect(unsigned long, tagRECT*)
+wasm-ld: error: obj/Sources_GameClient_Ui_Elem_WndEdit.cpp.o: undefined symbol: SetCaretPos
+wasm-ld: error: obj/Sources_GameClient_Ui_Elem_WndEdit.cpp.o: undefined symbol: SetCaretPos
+wasm-ld: error: obj/Sources_GameClient_Ui_Elem_WndEdit.cpp.o: undefined symbol: SetCaretPos
+wasm-ld: error: obj/Sources_GameClient_Ui_Elem_Wnds.cpp.o: undefined symbol: GetClientRect(unsigned long, tagRECT*)
+wasm-ld: error: obj/Sources_GameClient_Ui_FilterTextLib.cpp.o: undefined symbol: CreateTextFilter
+wasm-ld: error: obj/Sources_GameClient_Ui_UiShell.cpp.o: undefined symbol: CreateFileA
+wasm-ld: error: obj/Sources_Represent_Represent2_KImageStore2.cpp.o: undefined symbol: GlobalMemoryStatus
+wasm-ld: error: obj/Sources_Represent_Represent2_KRepresentShell2.cpp.o: undefined symbol: ShutdownGdiplus()
+wasm-ld: error: obj/Sources_Represent_Represent2_KRepresentShell2.cpp.o: undefined symbol: SaveBufferToJpgFile24(char*, void*, int, int, int, unsigned int)
+em++: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_qo_i0npp.rsp.utf-8' failed (returned 1)

@@ -1,0 +1,5 @@
+¿Æ¼¼µÈ¼¶	Í¼±ê	ÌáÊ¾ÐÅÏ¢
+1	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\56.spr	#Cã thÓ s¶n xuÊt ®¹o cô s¬ cÊp
+2	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\57.spr	#Cã thÓ s¶n xuÊt ®¹o cô trung cÊp
+3	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\58.spr	#Cã thÓ s¶n xuÊt ®¹o cô cao cÊp
+4	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\59.spr	#Cã thÓ s¶n xuÊt ®¹o cô tèi cao

@@ -1,0 +1,5 @@
+ø∆ººµ»º∂	Õº±Í	Ã· æ–≈œ¢
+1	\Spr\Ui4\ø∆ºº ˜Õº±Í\28.spr	#Bi’n th©n s¨ c p (ßπo s‹)
+2	\Spr\Ui4\ø∆ºº ˜Õº±Í\29.spr	#Bi’n th©n trung c p (ßπo s‹)
+3	\Spr\Ui4\ø∆ºº ˜Õº±Í\30.spr	#Bi’n th©n cao c p (ßπo s‹)
+4	\Spr\Ui4\ø∆ºº ˜Õº±Í\31.spr	#Bi’n th©n tËi cao (ßπo s‹)

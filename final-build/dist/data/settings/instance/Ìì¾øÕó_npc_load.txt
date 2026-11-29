@@ -1,0 +1,3 @@
+NpcName	TemplateID	NpcKind	NpcCamp	NpcLevel	PositionX	PositionY	LoadMode	ScriptFile
+开明神	38	0	5	1	50240	95008	1	\script\instance\death\开明神_death.lua
+美女蚌	34	0	5	1	50250	95010	1	\script\instance\death\美女蚌_death.lua

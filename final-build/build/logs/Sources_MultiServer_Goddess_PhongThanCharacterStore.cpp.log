@@ -1,0 +1,14 @@
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Goddess/PhongThanCharacterStore.cpp:4:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Goddess/../../../Headers/PhongThanMagicRetention.h:48:50: error: use of undeclared identifier 'INVALID_FILE_SIZE'
+   48 |  DWORD size=GetFileSize(f,0),got=0;bool ok=size!=INVALID_FILE_SIZE&&size<=limit;
+      |                                                  ^~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Goddess/PhongThanCharacterStore.cpp:212:21: error: unknown type name 'ULARGE_INTEGER'
+  212 |                     ULARGE_INTEGER stamp;
+      |                     ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Goddess/PhongThanCharacterStore.cpp:341:24: error: use of undeclared identifier 'GetSystemTimeAsFileTime'
+  341 |         FILETIME time; GetSystemTimeAsFileTime(&time);
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Goddess/PhongThanCharacterStore.cpp:342:9: error: unknown type name 'ULARGE_INTEGER'
+  342 |         ULARGE_INTEGER stamp; stamp.LowPart = time.dwLowDateTime; stamp.HighPart = time.dwHighDateTime;
+      |         ^
+4 errors generated.

@@ -1,0 +1,168 @@
+ÐòºÅ	Ñ¡Ïî¸öÊý	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	´ð°¸ÐòºÅ
+1	4	#B×nh L­u Ly lµ Ph¸p b¶o thuéc hÖ nµo?	0	0	0	0	0
+2	4	#Th¸i D­¬ng ch©m lµ Ph¸p b¶o thuéc hÖ nµo?	0	0	0	0	0
+3	4	#Ma V­¬ng Cöu Linh sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+4	4	#Ma V­¬ng D­¬ng TiÔn sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+5	4	#Ma V­¬ng ThiÕt Bè sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+6	4	#Ma V­¬ng Kim Tr¹i  sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+7	4	#Ma V­¬ng C«n Bèi sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+9	4	#Ma V­¬ng Lam B¸ sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+10	4	#Ma V­¬ng Bµn Cæ sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+11	4	#Ma V­¬ng §¹i §iªu sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+12	4	#Ma V­¬ng Giao Long sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+13	4	#Ma V­¬ng Ly Long sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+17	4	#Ma V­¬ng Di Long sÏ xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+18	4	#Trong tø ®¹i mª cung: Phong mª cung lµ lo¹i nµo d­íi ®©y?	0	0	0	0	0
+19	4	#Trong tø ®¹i mª cung: Háa mª cung lµ lo¹i nµo d­íi ®©y?	0	0	0	0	0
+20	4	#Trong tø ®¹i mª cung:Thæ mª cung lµ lo¹i nµo d­íi ®©y?	0	0	0	0	0
+21	4	#Trong tø ®¹i mª cung:Thñy mª cung lµ lo¹i nµo d­íi ®©y?	0	0	0	0	0
+22	4	#Lèi vµo BÝch Du Cung ë b¶n ®å nµo?	0	0	0	0	0
+23	4	#Lèi vµo Khæn Tiªn Cung ë b¶n ®å nµo?	0	0	0	0	0
+24	4	#NÕu muèn vµo Thanh §ång S¬n ®µo kho¸ng, ph¶i ®èi tho¹i víi Thî §ång nµo?	0	0	0	0	0
+22	4	#NPC XÝch Tïng Tö hîp thµnh vËt phÈm ë b¶n ®å nµo?	0	0	0	0	0
+23	4	#Muèn cèng hiÕn §ång thau cho l·nh ®Þa, ph¶i ®i gÆp Thñ Khè ë ®©u?	0	0	0	0	0
+27	4	#Muèn vµo thµnh thÞ cña 1 l·nh ®Þa nµo ®ã, ph¶i ®Õn b¶n ®å nµo?	0	0	0	0	0
+28	4	#NÕu muèn vµo V¹n Tiªn TrËn (Thæ), ph¶i vµo b¶n ®å nµo ®Ó t×m ®iÓm TruyÒn tèng?	0	0	0	0	0
+29	4	#NÕu muèn vµo V¹n Tiªn TrËn (Thñy), ph¶i vµo b¶n ®å nµo ®Ó t×m ®iÓm TruyÒn tèng?	0	0	0	0	0
+30	4	#NÕu muèn vµo V¹n Tiªn TrËn (Háa), ph¶i vµo b¶n ®å nµo ®Ó t×m ®iÓm TruyÒn tèng?	0	0	0	0	0
+31	4	#NÕu muèn vµo V¹n Tiªn TrËn (Phong), ph¶i vµo b¶n ®å nµo ®Ó t×m ®iÓm TruyÒn tèng?	0	0	0	0	0
+32	4	#Qu¸i nµo d­íi ®©y kh«ng xuÊt hiÖn ë §«ng H¶i Long Uyªn?	0	0	0	0	0
+33	4	#Qu¸i nµo d­íi ®©y kh«ng xuÊt hiÖn ë Hiªn Viªn ®éng tÇng 5?	0	0	0	0	0
+34	4	#Qu¸i nµo d­íi ®©y kh«ng xuÊt hiÖn ë B¨ng Xuyªn chi cùc	0	0	0	0	0
+35	4	#Qu¸i nµo d­íi ®©y kh«ng xuÊt hiÖn ë Sa M¹c ChÕt?	0	0	0	0	0
+36	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Lam Qu¸i vµ L«i Tr¹ch thÇn#	0	0	0	0	0
+37	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Lam Qu¸i vµ D· Mao thÇn#	0	0	0	0	0
+38	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Ma N÷ vµ Bè ThÇn#	0	0	0	0	0
+39	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Th¹ch thÇn vµ D· Mao thÇn#	0	0	0	0	0
+40	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy L«i Tr¹ch thÇn vµ S¬n D­¬ng yªu#	0	0	0	0	0
+41	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Lam Qu¸i vµ Quû §¨ng#	0	0	0	0	0
+42	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Ngäc N÷ vµ H¶i s©m?	0	0	0	0	0
+43	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Cù Th¹ch vµ Tr­ Tinh#	0	0	0	0	0
+44	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy Háa Tµ vµ Phi Gi¸p#	0	0	0	0	0
+45	4	#T¹i b¶n ®å nµo cã thÓ ®ång thêi t×m thÊy L¹c C¬ vµ Chiªu ThÇn#	0	0	0	0	0
+46	4	#Hçn Nguyªn Ch©u cã tÊt c¶ mÊy thuéc tÝnh?	0	0	0	0	0
+47	4	#Hçn Nguyªn Ch©u sau khi t¨ng cÊp 9 lÇn, sÏ yªu cÇu ®¼ng cÊp bao nhiªu?	0	0	0	0	0
+48	4	#B¸ L¹c Nh·n cÊp 14 cã thÓ c­êng hãa thó c­ìi tr¾ng cÊp bao nhiªu?	0	0	0	0	0
+49	4	#Hoµn nguyªn Thó c­ìi xanh Tiªn Ma cÊp 15 thµnh B¸ L¹c Nh·n dïng ®¹o cô nµo d­íi ®©y?	0	0	0	0	0
+50	4	#Ngò Quang Th¹ch t¨ng ®iÓm s¸t th­¬ng g×?	0	0	0	0	0
+51	4	#C¸c b¶n ®å  nµo d­íi ®©y cã 4 ®iÓm TruyÒn tèng?	0	0	0	0	0
+52	4	#C¸c b¶n ®å  nµo d­íi ®©y cã 3 ®iÓm TruyÒn tèng?	0	0	0	0	0
+53	4	#C¸c b¶n ®å  nµo d­íi ®©y cã 2 ®iÓm TruyÒn tèng?	0	0	0	0	0
+54	4	#C¸c b¶n ®å  nµo d­íi ®©y chØ cã 1 ®iÓm TruyÒn tèng?	0	0	0	0	0
+55	4	#Qu¸i nµo d­íi ®©y r¬i ra B¨ng C¬?	0	0	0	0	0
+56	4	#NPC nµo r¬i ra TuyÕt Cèt?	0	0	0	0	0
+57	4	#Qu¸i nµo d­íi ®©y r¬i ra §o¶n KiÕm?	0	0	0	0	0
+58	4	#Qu¸i nµo d­íi ®©y r¬i ra M¶nh Gi¸p?	0	0	0	0	0
+59	4	#Qu¸i nµo d­íi ®©y r¬i ra MÆt Quû?	0	0	0	0	0
+60	4	#Qu¸i nµo d­íi ®©y r¬i ra Háa Vò?	0	0	0	0	0
+61	4	#B¶n ®å nµo d­íi ®©y th«ng ®­îc víi TriÒu Ca?	0	0	0	0	0
+62	4	#Qu¸i nµo d­íi ®©y th­êng xuÊt hiÖn ë b¶n ®å Môc D·?	0	0	0	0	0
+63	4	#Qu¸i nµo d­íi ®©y kh«ng xuÊt hiÖn ë ¶i Du Hån?	0	0	0	0	0
+64	4	#Qu¸i nµo cã c¶ ë Hiªn Viªn ®éng vµ B¨ng Xuyªn?	0	0	0	0	0
+65	4	#B¶n ®å nµo d­íi ®©y kh«ng thÓ sö dông Håi thµnh phï?	0	0	0	0	0
+66	4	#TruyÒn tèng s­ trong ChiÕn tr­êng ViÔn Cæ cã thÓ ®­a ng­êi ch¬i vÒ nh÷ng n¬i nµo?	0	0	0	0	0
+67	4	#Ng­êi ch¬i ®¼ng cÊp bao nhiªu sÏ kh«ng thÓ vµo Tr­ Lung thµnh tr¹i?	0	0	0	0	0
+68	4	#C¸c b¶n ®å t©n thñ d­íi ®©y, n¬i nµo cã nhiÒu lo¹i qu¸i nhÊt?	0	0	0	0	0
+69	4	#Tõ T©y Kú hoÆc TriÒu Ca, ph¶i th«ng qua b¶n ®å nµo míi cã thÓ ®Õn ®­îc 1 trong tø ®¹i mª cung?	0	0	0	0	0
+70	4	#Mª cung nµo d­íi ®©y kh«ng ph¶i lµ mét b¶n ®å nhÊt thÓ?	0	0	0	0	0
+71	4	#§å Th­ qu¸n thuéc b¶n ®å nµo?	0	0	0	0	0
+72	4	#ThuyÒn phu ®­a ng­êi vµo Tam Tiªn ®¶o thuéc b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+73	4	#Th¹ch L©m TiÔu BÝch lµ chØ b¶n ®å nµo?	0	0	0	0	0
+74	4	#B¶n ®å nµo d­íi ®©y kh«ng thÓ dïng Di ngo¹i phï ®Ó ®Õn?	0	0	0	0	0
+75	4	#B¶n ®å nµo d­íi ®©y bè côc ®èi xøng?	0	0	0	0	0
+76	4	#BÝch Du Cung cã b¶n ®å nµo kh«ng lµ nhÊt thÓ?	0	0	0	0	0
+77	4	#B¶n ®å nµo d­íi ®©y kh«ng th«ng víi hÖ thèng thµnh thÞ?	0	0	0	0	0
+78	4	#V¹n Tiªn TrËn nµo vµo tõ Ngäc H­ Cung?	0	0	0	0	0
+79	4	#Trong qu¸ tr×nh tÇm b¶o, Vïng ®Êt Èm ­ít lµ chØ ë ®©u?	0	0	0	0	0
+80	4	#D­¬ng TiÔn xuÊt hiÖn ë b¶n ®å nµo d­íi ®©y?	0	0	0	0	0
+81	4	#Ng­êi ch¬i cÊp bao nhiªu míi ®­îc vµo V¹n Tiªn TrËn (Háa)?	0	0	0	0	0
+82	4	#NguyÖt L·o th­êng ë b¶n ®å nµo?	0	0	0	0	0
+83	4	#TrÊn Nguyªn §¹i Tiªn th­êng ë b¶n ®å nµo?	0	0	0	0	0
+84	4	#Trªn ®­êng VËn L­¬ng, sÏ gÆp bao nhiªu Gi¸p VËn quan bÞ c­íp?	0	0	0	0	0
+85	4	#Trong BÝch Du Cung, qu¸i th­êng cÊp cao nhÊt lµ bao nhiªu?	0	0	0	0	0
+86	4	#Lóc xin phÐp lËp L·nh ®Þa, ph¶i gÆp NPC nµo?	0	0	0	0	0
+87	4	#Lóc xin phÐp x©y thµnh, ph¶i gÆp NPC nµo?	0	0	0	0	0
+88	4	#Qu¸i nµo d­íi ®©y kh«ng thuéc cÊp 50?	0	0	0	0	0
+89	4	#Qu¸i nµo d­íi ®©y kh«ng xuÊt hiÖn ë BÝch Du cung?	0	0	0	0	0
+90	4	#NPC nµo ®æi ®iÓm søc lùc	0	0	0	0	0
+91	4	#Sau khi mÊt ®¹o cô nhiÖm vô, t×m Nhµ kh¶o cæ ë b¶n ®å nµo mua l¹i?	0	0	0	0	0
+92	4	#Con b¹c th­êng ë b¶n ®å nµo?	0	0	0	0	0
+93	4	#Trong ChiÕn tr­êng ViÔn Cæ, NPC nµo cã thÓ ®­a ng­êi ch¬i vµo phe ThÇn N«ng?	0	0	0	0	0
+94	4	#BOSS nµo d­íi ®©y kh«ng xuÊt hiÖn trong lôc ®¹i mª cung?	0	0	0	0	0
+95	4	#Ng­êi ch¬i ®Õn ngµy sinh nhËt, gÆp NPC nµo nhËn quµ?	0	0	0	0	0
+96	4	#Trªn Thanh §ång S¬n cã bao nhiªu má §ång thau?	0	0	0	0	0
+97	4	#Bao nhiªu ®iÓm Danh väng sÏ ®æi ®­îc 1 ®iÓm Søc lùc?	0	0	0	0	0
+98	4	#Bao nhiªu ®iÓm Danh väng sÏ ®æi ®­îc 1 Tha S¬n Th¹ch?	0	0	0	0	0
+99	4	#'TuyÕt Qu¸i' kh«ng xuÊt hiÖn ë khu vùc nµo d­íi ®©y?	0	0	0	0	0
+100	4	#Ph¸p b¶o nµo d­íi ®©y cã ®­îc qua viÖc hîp thµnh?	0	0	0	0	0
+101	4	#Th¸i D­¬ng ch©m + Cµn Kh«n XÝch + Hång thñy tinh cã thÓ hîp thµnh ra ph¸p b¶o g×?	0	0	0	0	0
+102	4	#Hçn Thiªn L¨ng + vò khÝ + Lam b¶o th¹ch khi tiÕn hµnh n©ng cÊp vò khÝ cho ra hiÖu qu¶ g×?	0	0	0	0	0
+103	4	#BÊt NghÜa HÇu cã s¸ch ch­ hÇu ®Ó x©y dùng Thµnh thÞ, «ng ta giÊu ë ®©u?	0	0	0	0	0
+104	4	#Lo¹i h×nh nµo kh«ng ph¶i vËt tæ Thµnh thÞ?	0	0	0	0	0
+105	4	#Nh÷ng ng­êi s¸t sinh nhiÒu ®Òu bÞ l­u ®µy ®Õn h¶i ®¶o xa x«i, ®¶o ®ã tªn g×?	0	0	0	0	0
+106	4	#Trung Hång ®¬n håi phôc ®­îc bao nhiªu sinh lùc? §õng nãi ng­¬i kh«ng biÕt, ng­¬i ®· dïng qua råi mµ?	0	0	0	0	0
+107	4	#NPC Hoµng Phi Hæ ®øng ë maps nµo trong trß ch¬i?	0	0	0	0	0
+108	4	#Trong trß ch¬i, TiÓu Tam T­êng lµ chØ g×?	0	0	0	0	0
+109	4	#§Þa T©m cã h×nh d¹ng g×?	0	0	0	0	0
+110	4	#Bªn c¹nh Thñ Khè cã mÊy c¸i r­¬ng?	0	0	0	0	0
+111	4	#Ngäc H­ Cung cã mÊy §¹i phu?	0	0	0	0	0
+112	4	#NPC nµo trong thµnh b¸n Håi thµnh phï?	0	0	0	0	0
+113	4	#§iÓm truyÒn tèng tornt thµnh cã thÓ chuyÓn ®i mÊy khu vùc?	0	0	0	0	0
+114	4	#Tam S¬n quan 1 cã mÊy lo¹i qu¸i?	0	0	0	0	0
+115	4	#§Æng ThiÒn Ngäc ë t¹i maps nµo?	0	0	0	0	0
+116	4	#TrÇn Quý Trinh lµ ®øng hay ngåi?	0	0	0	0	0
+117	4	#T¹p Th­¬ng Lý ë thµnh nµo?	0	0	0	0	0
+118	4	#VËt nµo d­íi ®©y kh«ng thuéc Lôc ®aÞo Tinh hoa?	0	0	0	0	0
+119	4	#Qu¸i nµo xuÊt hiÖn ë B¨ng Xuyªn TuyÕt Cèc?	0	0	0	0	0
+120	4	#Gi¸p SÜ kh«ng cã kü n¨ng nµo d­íi ®©y?	0	0	0	0	0
+121	4	#§¹o SÜ torng trß ch¬i cã thÓ häc ®­îc bao nhiªu kü n¨ng?	0	0	0	0	0
+122	4	#DÞ Nh©n cÊp 20 dïng c¸nh nµo d­íi ®©y?	0	0	0	0	0
+123	4	#Xi V­u Mé cã mÊy Thiªn Qu©n?	0	0	0	0	0
+124	4	#T¹p Th­¬ng V­¬ng ë thµnh thÞ nµo?	0	0	0	0	0
+125	4	#DÞ Nh©n kh«ng cã kü n¨ng nµo d­íi ®©y?	0	0	0	0	0
+126	4	#VËt phÈm nµo d­íi kh«ng liªn quan ®Õn hîp thµnh ®å Cam?	0	0	0	0	0
+127	4	#VËt phÈm nµo d­íi kh«ng liªn quan ®Õn hîp thµnh Ph¸p b¶o song thuéc tÝnh?	0	0	0	0	0
+128	4	#VËt phÈm nµo d­íi kh«ng liªn quan ®Õn hîp thµnh kh¶i gi¸p Cam?	0	0	0	0	0
+129	4	#Ph­¬ng Tr­îng ®¶o cã mÊy lo¹i qu¸i?	0	0	0	0	0
+130	4	#Th¸c Th¸p Lý Thiªn V­¬ng ë thµnh nµo?	0	0	0	0	0
+131	4	#NhÞ Lang ThÇn  D­¬ng TiÔn kh«ng cã trong maps nµo d­íi ®©y?	0	0	0	0	0
+132	4	#§ång Quan cã thÓ ®i qua mÊy khu vùc?	0	0	0	0	0
+133	4	#Giao Long xuÊt hiÖn lóc mÊy giê?	0	0	0	0	0
+134	4	#T©y m«n TriÒu Ca th«ng víi khu vùc nµo?	0	0	0	0	0
+135	4	#Cæng nµo ë TriÒu Ca th«ng víi 2 khu vùc?	0	0	0	0	0
+136	4	#Hå Hû MÞ ë maps nµo?	0	0	0	0	0
+137	4	#Tèng DÞ Nh©n ë maps nµo?	0	0	0	0	0
+138	4	#B¾c m«n T©y Kú th«ng víi khu vùc nµo?	0	0	0	0	0
+139	4	#T©y Kú cã cæng nµo th«ng ®­îc víi 2 khu vùc?	0	0	0	0	0
+140	4	#Nguyªn liÖu nµo bªn d­íi kh«ng hîp thµnhNghÜa KhÝ*Hæ ®Çu Hé Gi¸p?	0	0	0	0	0
+141	4	#Nguyªn liÖu nµo bªn d­íi kh«ng hîp thµnh Quy Nguyªn*ChuÈn §Ò lÖnh?	0	0	0	0	0
+142	4	#Nguyªn liÖu nµo bªn d­íi hîp thµnh Thñy Linh phï?	0	0	0	0	0
+143	4	#Cµn Kh«n XÝch +Lam B¶o Th¹ch sÏ hîp thµnh vò khÝ cã thuuéc tÝnh s¸t th­¬ng g×?	0	0	0	0	0
+144	4	#B×nh L­u Ly+BÝch Tú Bµ cã thÓ hîp thµnh Ph¸p b¶o g×?	0	0	0	0	0
+145	4	#ChiÕu Yªu KÝnh ®­îc hîp thµnh tõ 2 Ph¸p b¶o nµo?	0	0	0	0	0
+146	4	#Vò khÝ nµo cÊp 50 kh«ng thÓ sö dông?	0	0	0	0	0
+147	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ Háa vÉn cã thÓ hîp thµnh?	0	0	0	0	0
+148	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ Thæ vÉn cã thÓ hîp thµnh?	0	0	0	0	0
+149	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ B¨ng vÉn cã thÓ hîp thµnh?	0	0	0	0	0
+150	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ L«i vÉn cã thÓ hîp thµnh?	0	0	0	0	0
+151	4	#BOSS nµo sau ®©y kh«ng n»m trong 3 BOSS lín ë Tr­ Lung thµnh tr¹i?	0	0	0	0	0
+152	4	#BOSS NhÞ Lang ThÇn kh«ng sö dông kü n¨ng nµo sau ®©y?	0	0	0	0	0
+153	4	#NghÞch Thiªn §»ng Vô XÝch DiÖm Kú L©n gióp Gi¸p SÜ t¨ng bao nhiªu xuÊt chiªu vò khÝ?	0	0	0	0	0
+154	4	#Thuéc tÝnh Hçn Thiªn Phñ xanh cã tèi ®a mÊy sao?	0	0	0	0	0
+155	4	#C«n Bèi mçi ngµy xuÊt hiÖn tèi ®a mÊy lÇn?	0	0	0	0	0
+156	4	#Vu Lan Bån sau khi th¨ng cÊp vµi lÇn, sÏ yªu cÇu ®¼ng cÊp bao nhiªu?	0	0	0	0	0
+157	4	#Nam Thiªn m«n th«ng ®Õn Tiªn Ma giíi thuéc b¶n ®å nµo?	0	0	0	0	0
+158	4	#Thµnh nµo d­íi ®©y cÇn cã tr¹ng th¸i M«n bµi Thµnh thÞ míi ®­îc bµy b¸n?	0	0	0	0	0
+159	4	#NPC nµo ®ång thêi cã c¶ ë TriÒu Ca vµ T©y Kú?	0	0	0	0	0
+160	4	#Léc ®µi cã ë b¶n ®å nµo?	0	0	0	0	0
+161	4	#Danh väng S­ m«n ®¹t bao nhiªu míi ®­îc gÆp Hoµng Phi Hæ mua V« cÊp Quy Ch©n KÝnh?	0	0	0	0	0
+162	4	#Sö dông Väng Duyªn ®¬n sÏ håi phôc bao nhiªu néi lùc?	0	0	0	0	0
+163	4	#Sö dông BÊt Tö d­îc sÏ håi phôc bao nhiªu sinh lùc?	0	0	0	0	0
+164	4	#Sö dông §Þa Hµnh Gi¸p M· sÏ sinh hiÖu qu¶ g×?	0	0	0	0	0
+165	4	#Mua V« cÊp Quy Ch©n KÝnh, ngoµi tiÒn cßn cÇn bao nhiªu ®iÓm S­ ®å?	0	0	0	0	0
+166	4	#Lóc th¨ng cÊp V« cÊp Quy Ch©n KÝnh, ngoµi Béc Ph¸c Th¹ch vµ Lß tinh luyÖn, cßn cÇn vËt phÈm nµo?	0	0	0	0	0
+167	4	#TiÕp dÉn cho Ma giíi lµ NPC nµo?	0	0	0	0	0
+168	4	#TiÕp dÉn cho Tiªn giíi lµ NPC nµo?	0	0	0	0	0
+169	4	#Ma giíi cã x­ng hiÖu thÊp nhÊt lµ g×?	0	0	0	0	0
+170	4	#Tiªn giíi cã x­ng hiÖu thÊp nhÊt lµ g×?	0	0	0	0	0
+171	4	#§µo kho¸ng Thanh §ång S¬n sÏ kh«ng lÊy ®­îc vËt phÈm nµo d­íi ®©y?	0	0	0	0	0

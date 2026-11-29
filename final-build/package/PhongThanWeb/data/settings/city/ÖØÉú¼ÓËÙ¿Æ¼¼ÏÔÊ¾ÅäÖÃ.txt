@@ -1,0 +1,5 @@
+科技等级	图标	提示信息
+1	\Spr\Ui4\科技树图标\20.spr	#T鑓  h錳 sinh r髏 ng緉10 gi﹜
+2	\Spr\Ui4\科技树图标\21.spr	#T鑓  h錳 sinh r髏 ng緉20 gi﹜
+3	\Spr\Ui4\科技树图标\22.spr	#T鑓  h錳 sinh r髏 ng緉 30 gi﹜
+4	\Spr\Ui4\科技树图标\23.spr	#T鑓  h錳 sinh r髏 ng緉 40 gi﹜

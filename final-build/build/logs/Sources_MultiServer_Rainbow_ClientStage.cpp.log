@@ -1,0 +1,35 @@
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/ClientStage.cpp:2:
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/ClientStage.h:16:
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketClient.h:23:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/EventSelect.h:91:18: error: no member named 'WSAWaitForMultipleEvents' in the global namespace; did you mean 'WaitForMultipleObjects'?
+   91 |         DWORD dwRet = ::WSAWaitForMultipleEvents(
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+      |                         WaitForMultipleObjects
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:406:15: note: 'WaitForMultipleObjects' declared here
+  406 | unsigned long WaitForMultipleObjects(unsigned long n, const unsigned long *hs, int waitAll, unsigned long ms);
+      |               ^
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/ClientStage.cpp:2:
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/ClientStage.h:16:
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketClient.h:23:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/EventSelect.h:96:7: error: too many arguments to function call, expected 4, have 5
+   91 |         DWORD dwRet = ::WSAWaitForMultipleEvents(
+      |                       ~~~~~~~~~~~~~~~~~~~~~~~~~~
+   92 |                                                 1,
+   93 |                                                 &m_event,
+   94 |                                                 FALSE,
+   95 |                                                 dwTimeout,
+   96 |                                                 FALSE );
+      |                                                 ^~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Engine/Src/KWin32.h:55:23: note: expanded from macro 'FALSE'
+   55 |         #define FALSE 0
+      |                       ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:406:15: note: 'WaitForMultipleObjects' declared here
+  406 | unsigned long WaitForMultipleObjects(unsigned long n, const unsigned long *hs, int waitAll, unsigned long ms);
+      |               ^                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/ClientStage.cpp:2:
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Rainbow/ClientStage.h:16:
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/SocketClient.h:23:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/EventSelect.h:103:4: error: no member named 'WSAEnumNetworkEvents' in the global namespace
+  103 |         ::WSAEnumNetworkEvents(
+      |           ^~~~~~~~~~~~~~~~~~~~
+3 errors generated.

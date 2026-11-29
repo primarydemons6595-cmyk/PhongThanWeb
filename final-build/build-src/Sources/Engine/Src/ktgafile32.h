@@ -1,0 +1,1 @@
+KTgaFile32.h

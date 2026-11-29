@@ -1,0 +1,4 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Event.cpp:109:10: error: no member named 'PulseEvent' in the global namespace
+  109 |         if ( !::PulseEvent( m_hEvent ) )
+      |                 ^~~~~~~~~~
+1 error generated.

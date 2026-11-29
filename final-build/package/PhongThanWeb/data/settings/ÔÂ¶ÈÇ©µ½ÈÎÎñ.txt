@@ -1,0 +1,4 @@
+Task	TaskID	PicPath	IsOpen	Active
+任务名称	任务ID	图标路径	是否开启	活跃值
+天庭神树	60	\spr\Ui4\签到\任务3.spr	1	1
+通天教主	-1	\spr\Ui4\签到\任务2.spr	1	1

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>HARNESS-DONE</title></head>
+<body>
+<iframe id="game" src="/client.html" width="1100" height="850"></iframe>
+<pre id="out">__ptwFrames=undefined
+__ptwLastPresent=undefined
+__ptwAccessLog tail:
+settings/instance/Ìì¾øÕó_npc_load.txt
+settings/item/HorsePal_1.txt
+settings/item/HorsePal_2.txt
+settings/item/HorsePal_3.txt
+settings/item/HorsePal_4.txt
+settings/item/HorsePal_5.txt
+settings/item/HorsePal_6.txt
+settings/item/HorsePal_7.txt
+settings/item/ItemList.ini
+settings/item/MeleePal_1.txt
+settings/item/MeleePal_2.txt
+settings/item/MeleePal_3.txt
+settings/item/MeleePal_4.txt
+settings/item/MeleePal_5.txt
+settings/item/MeleePal_6.txt
+settings/item/MeleePal_7.txt
+settings/item/PhongThanHorseVisual.txt
+settings/item/PhongThanHorseVisual.txt.daily-before
+settings/item/PhongThanSetAttributes.txt
+settings/item/PhongThanStarterBag.ini
+settings/item/VNG_ArmorPart.txt
+settings/item/VNG_HorsePart.txt
+settings/item/VNG_WeaponPart.txt
+settings/item/abraderate.ini
+settings/item/armydroprate.ini
+settings/item/chuan_cheng_gui_ze_biao_sc.txt
+settings/item/formula.txt
+settings/item/horsepal_0.txt
+settings/item/itemversion.ini
+settings/item/meleepal_0.txt
+settings/item/merge_orange_equip.txt
+settings/item/pin_zhi_sheng_ji_gui_ze_biao_sc.txt
+settings/item/´«³Ð¹æÔò±í_sc.txt
+settings/item/»½»êÐèÇó±í_sc.txt
+settings/item/Æ·ÖÊÉý¼¶¹æÔò±í_sc.txt
+settings/item/Æ·ÖÊÊôÐÔ±í_sc.txt
+settings/item/×°±¸²ÛÉý¼¶±í.txt
+settings/item/×°±¸²ÛÌØÊâ×°±¸¶ÔÓ¦±í.txt
+settings/item/000/magicattrib£±.txt
+settings/item/000/±íÇé´óÈ«.ini
+MEMFS /: ., .., tmp, home, dev, proc, config.ini, package.ini, settings, \UI\ErrorMsg.ini</pre>
+<script>
+setTimeout(function () {
+  var out = [];
+  try {
+    var w = document.getElementById('game').contentWindow;
+    out.push('__ptwFrames=' + w.__ptwFrames);
+    out.push('__ptwLastPresent=' + JSON.stringify(w.__ptwLastPresent));
+    out.push('__ptwAccessLog tail:\n' + (w.__ptwAccessLog || []).slice(-40).join('\n'));
+    var FS = w.Module && w.Module.FS;
+    if (FS) {
+      var root = FS.readdir('/');
+      out.push('MEMFS /: ' + root.join(', '));
+      root.forEach(function (name) {
+        if (/\.(log|txt)$/i.test(name)) {
+          try {
+            var data = FS.readFile('/' + name);
+            var text = new TextDecoder('utf-8', { fatal: false }).decode(data);
+            out.push('--- /' + name + ' (' + data.length + ' bytes) ---\n' + text.slice(-3000));
+          } catch (e) { out.push('read /' + name + ' failed: ' + e); }
+        }
+      });
+    } else {
+      out.push('Module.FS not available');
+    }
+  } catch (e) {
+    out.push('harness error: ' + (e && e.stack || e));
+  }
+  document.getElementById('out').textContent = out.join('\n');
+  document.title = 'HARNESS-DONE';
+}, 45000);
+</script>
+
+</body></html>

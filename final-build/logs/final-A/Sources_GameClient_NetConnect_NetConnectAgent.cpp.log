@@ -1,0 +1,24 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/NetConnectAgent.cpp:14:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/NetConnectAgent.h:12:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/KProtocol.h:17:
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/PhongThanStatusPages.h:5:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/PhongThanPet.h:36:6: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |      ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/PhongThanPet.h:36:10: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |          ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/PhongThanPet.h:36:27: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |                           ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/PhongThanPet.h:36:32: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |                                ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/../../../Headers/PhongThanPet.h:36:77: error: use of undeclared identifier 'i'
+   36 |  for(i=0;i<63&&p.PickName[i];++i){unsigned char c=(unsigned char)p.PickName[i];if(c<32||c==127||c=='<'||c=='>')return false;}
+      |                                                                             ^
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/NetConnectAgent.cpp:14:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/NetConnectAgent.h:13:10: fatal error: '../../../Headers/iClient.h' file not found
+   13 | #include "../../../Headers/iClient.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+6 errors generated.

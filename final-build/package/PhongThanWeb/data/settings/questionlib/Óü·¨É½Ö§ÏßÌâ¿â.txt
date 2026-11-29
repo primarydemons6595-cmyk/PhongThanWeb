@@ -1,0 +1,16 @@
+ÐòºÅ	Ñ¡Ïî¸öÊý	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	´ð°¸ÐòºÅ
+1	4	#YÓn Phong dïng nguyªn liÖu g× ®iÒu chÕ ra thuèc gi¶i ®éc?	#§éc Lan Th¶o vµ Long ThiÖt Lan	#M¹n §µ La Hoa vµ M¹n Ch©u Sa hoa	#§éc Lan Th¶o vµ M¹n §µ La Hoa	#§éc Lan Th¶o vµ Long Xµ Th¶o	1
+2	4	#Thó c­ìi ®Çu tiªn cã thÓ mua ë ®©u?	#T¹p hãa Th­¬ng	#XÝch Tinh Tö	#Cao gi¸c	#Cao Gi¸c vµ XÝch Tinh Tö ®Òu cã	4
+3	4	#D­íi ®©y tªn nµo lµ cña Thiªn Nh¹c Tr­ëng l·o trong Ph¸p trËn ë BÊt Chu Thiªn Quan?	#HuyÒn Tö*TrÊn Hµnh Sø	#XÝch Ngä*TrÊn Hµnh Sø	#HuyÒn Ngä*Phong Tøc Sø	#XÝch Tö*Phong Tøc Sø	1
+4	4	#BÊt Chu Thiªn Quan cã tÊt c¶ mÊy ngän Liªn ®¨ng?	#4	#6	#8	#10	2
+5	4	#K×nh Thiªn Th¸p nµo d­íi ®©y kh«ng ë BÊt Chu S¬n?	#K×nh Thiªn §«ng th¸p	#K×nh Thiªn Nam Th¸p	#K×nh Thiªn T©y th¸p	#K×nh Thiªn B¾c th¸p	2
+6	4	#VÞ thÇn nµo ®· lµm cho BÊt Chu S¬n bÞ t¸ch lì ra?	#Chóc Dung vµ N÷ Oa	#Chóc Dung vµ Bµn Cæ	#Chóc Dung vµ Céng C«ng	#Chóc Dung vµ Hoµng §Õ	3
+7	4	#DiÖp Tö tiªu cã thÓ h« ho¸n qu¸i nµo?	#Linh Xµ	#Linh HÇu	#Linh Miªu	#Linh §iªu	1
+8	4	#Ph¸p trËn trong BÊt Chu S¬n tªn lµ g×?	#Tö Ngä Qu¸n	#Tam Hîp Côc	#B¸t M«n Kim Táa	#Canh Quý Lôc Kú Phong	4
+9	4	#Qu¸i nhËn nãi thæi ng÷ kú qu¸i trªn BÊt Chu S¬n lµ ai?	#D­¬ng S©m	#Hoµng C©n Lùc SÜ	#Kim Tra	#S¬n ThÇn Hång B¸c	2
+10	4	#TÇng thiªn giíi cao cÊp nhÊt ë BÊt Chu S¬n tªn lµ g×?	#BÊt Chu Thiªn quan	#Nam Thiªn m«n	#Ngôc Ph¸p s¬n	#C«n L«n S¬n	3
+11	4	#Qu¸i vËt nµo d­íi ®©y kh«ng cã ë BÊt Chu S¬n?	#Sãi	#HuyÕt Yªu	#Phong thó s¬n hån	#ThiÕt Tinh	4
+12	4	#VÞ nµo d­íi ®©y kh«ng cã ë BÊt Chu Thiªn Quan?	#V©n Trung Tö	#XÝch Tinh Tö	#Ma Lý Thä	#Thî ®ång	1
+13	4	#ë BÊt Chu S¬n cã mÊy tßa cao ®µi?	#6	#7	#8	#9	3
+14	4	#NhÊt song ph­îng nh·n quan tiÒn hËu, v¹n ph¸p thu lai t¹i néi tµng lµ th¬ cña ai?	#V« ¦¬ng Tö	#Ly Nhùu T«n Gi¶	#ThiÕt Qu¸n §¹o Nh©n	#BÇn Minh T«n gi¶	3
+15	4	#Hoµng ®¹i v­¬ng hay mang lo¹i d­îc th¶o nµo trong ng­êi?	#Long H×nh Th¶o	#Ng­ H×nh th¶o	#Xµ H×nh Th¶o	#Hµ H×nh Th¶o	2

@@ -1,0 +1,4 @@
+che do         : seed tu cay /home/hatch/workspace/phong-than-offline/src/PhongThan-main/PhongThanRuntime-Loose/Client
+file hat giong : 1309
+muc hotlist    : 1309 (nguyen file: 1309, pak theo trang: 0, tong so trang pak: 0)
+hotlist        : sample-output/hotlist-seed.json (71234 byte)

@@ -1,0 +1,192 @@
+ÐòºÅ	Ñ¡Ïî¸öÊý	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	Ñ¡Ïî5	Ñ¡Ïî6	´ð°¸ÐòºÅ
+1	4	#N÷ Gi¸p sÜ ®¹i diÖn trong trß ch¬i tªn g×?	#Thanh Nghiªn	#V¨n TiÕu TiÕu	#ThiÓn	#Th¸ng			2
+2	4	#V©n Trung Tö chÕ t¹o ra 1 B¶o KiÕm tªn g×?	#V©n Thñy kiÕm	#Tö D­¬ng kiÕm	#DiÖt DiÖm kiÕm	#Th¸i Cùc kiÕm			1
+3	4	#'TuyÕt Qu¸i' kh«ng xuÊt hiÖn ë khu vùc nµo d­íi ®©y?	#Ch©n nói C«n L«n	#Thñ D­¬ng s¬n	#T©y C«n L«n	#B¾c H¶i			4
+4	4	#Di Long th­êng xuÊt hiÖn ë ®©u?	#Bång Lai	#Ph­¬ng Tr­îng	#§«ng Doanh	#TuyÖt Long lÜnh			1
+5	4	#Ph¸p b¶o nµo d­íi ®©y cã ®­îc qua viÖc hîp thµnh?	#Êm V¹n Nha	#Linh Lung Th¸p	#§Þnh Phong Ch©u	#Kim Cang Ph¸ch			3
+6	4	#Th¸i D­¬ng ch©m + Cµn Kh«n XÝch + Hång thñy tinh cã thÓ hîp thµnh ra ph¸p b¶o g×?	#KÝnh ChiÕu Yªu	#Cµn Kh«n Khuyªn	#H¹nh Hoµng Kú	#Ph­¬ng ph¸p hîp thµnh sai			2
+7	4	#Hçn Thiªn L¨ng + vò khÝ + Lam b¶o th¹ch khi tiÕn hµnh n©ng cÊp vò khÝ cho ra hiÖu qu¶ g×?	#T¨ng Thæ S¸t	#T¨ng Háa s¸t	#T¨ng B¨ng s¸t	#T¨ng L«i S¸t			1
+8	4	#BÊt NghÜa HÇu cã s¸ch ch­ hÇu ®Ó x©y dùng Thµnh thÞ, «ng ta giÊu ë ®©u?	#Ngäc H­ Cung 10 n¨m tr­íc	#Ngäc H­ Cung 10 n¨m sau	#TriÒu Ca 10 n¨m tr­íc	#TriÒu Ca 10 n¨m sau			2
+9	4	#Lo¹i h×nh nµo kh«ng ph¶i vËt tæ Thµnh thÞ?	#B¹ch Hæ	#Th­¬ng lang	#Thanh Ng­u	#Phi Hïng			1
+10	4	#VËt nµo khi Bµo Th­¬ng ®­îc T©y Kú t¹p th­¬ng Hå mua l¹i?	#Tróc	#TrÇm	#QuÕ	#Ch©u			3
+11	4	#Nh÷ng ng­êi s¸t sinh nhiÒu ®Òu bÞ l­u ®µy ®Õn h¶i ®¶o xa x«i, ®¶o ®ã tªn g×?	#Khai T©m ®¶o	#Khai Phãng ®¶o	#Quang Minh ®¶o	#Khai Minh ®¶o			4
+12	4	#V¹n Tiªn trËn (Háa) ph¶i cÊp bao nhiªu míi vµo ®­îc?	#71-90	#51-70	#trªn 90	#31-50			1
+13	4	#Hoa ThÇn Cöu Di kh«ng xuÊt hiÖn ë ®©u?	#Tam S¬n	#Diªu Tr×	#Du Hån	#Hoang m¹c			4
+14	4	#Trong tµng B¶o §å Trung 'Phong DiÖp Thô L©m' lµ chØ ë ®©u?	#Tam S¬n	#§ång Quan	#Sïng thµnh	#TrÇn §­êng			2
+15	4	#Trung Hång ®¬n håi phôc ®­îc bao nhiªu sinh lùc? §õng nãi ng­¬i kh«ng biÕt, ng­¬i ®· dïng qua råi mµ?	#200	#250	#300	#500			3
+16	4	#Th¸i Th­îng L·o Qu©nL·o Tö c­ìi thó g×?	#M·	#Ng­u	#Léc	#Lõa			2
+17	4	#L«i ChÊn Tö ®· ¨n qu¶ g× mµ mäc ra c¸nh?	#Hång H¹nh	#Hång t¸o	#S¬n lª	#DÎ			1
+18	4	#Th­¬ng qu©n 'TrÊn quèc Vâ Thµnh V­¬ng' lµ ai?	#Lý TÞnh	#V¨n Träng	#Hoµng Phi Hæ	#T« Hé			3
+19	4	#Linh Thó 'Ngò S¾c ThÇn Ng­u' lµ cña ai?	#V¨n Träng	#Hoµng Phi Hæ	#Sïng H¾c Hæ	#Sïng HÇu Hæ			2
+20	4	#Hå Hû MÞ vèn lµ yªu qu¸i g×?	#Cöu VÜ Hå Ly tinh	#Thiªn niªn Ngäc Thè tinh	#Ngäc Th¹ch Tú Bµ tinh	#Cöu §Çu TrÜ Kª tinh			4
+21	4	#'Phi Hïng nhËp méng liÖp kú ®iÒn' lµ chØ ai?	#Kh­¬ng Tö Nha	#V¨n th¸i s­	#L«i ChÊn Tö	#Vâ V­¬ng			1
+22	4	#Na Tra n¨m x­a tay cÇm Cµn Kh«n khuyªn ®Çu thai chuyÓn thÕ, vËy Na Tra hãa th©n tõ ®©u?	#Gi¸ng Ch©u Th¶o	#Kim ThiÒn Tö	#Linh Ch©u Tö	#Háa Linh Ch©u			3
+23	4	#B¸ Êp Kh¶o thÝch nhÊt m«n nghÖ thuËt nµo?	#CÇm	#Kú	#Thi	#Häa			1
+24	4	#Ai cã Linh Lung ThÊt KhiÕu T©m'?	#B¸ Êp Kh¶o	#Th­¬ng Dung	#Tû Can	#V¨n Träng			3
+25	4	# 'Cöu Cöu Khóc Trung Tµng t¹o hãa, Tam Tam vÞnh néi Èn Phong L«i' lµ chØ trËn nµo?	#V¹n Tiªn	#ThËp TuyÖt trËn	#¤n Hoµng trËn	#Cöu Khóc Hoµng Hµ trËn			4
+26	4	#S­ phô cña NhÞ Lang thÇn D­¬ng TiÔn lµ ai?	#Ngäc §Ønh	#Th¸i CùcTiªn ¤ng	#Linh B¶o	#V©n Trung Tö			1
+27	4	# TrËn nµo d­íi ®©y thuéc 'ThËp TuyÖt trËn'?	#Thiªn TuyÖt trËn	#§Þa LiÖt trËn	#Phong Hèng trËn	#Tru Tiªn trËn			4
+28	4	#Viªn Hång trong 'Mai S¬n ThÊt Qu¸i' vèn lµ yªu tinh g×?	#B¹ch Xµ	#B¹ch Hæ	#B¹ch Léc	#B¹ch Viªn			4
+29	4	#Lôc ¸p ®¹o tr­ëng tÆng Hång hå l« cho Kh­¬ng Tö Nha, bªn trong chøa nhiÒu ¸m khÝ, c©u thÇn chó nµo ®Ó më?	#Mêi b¶o bèi xuÊt hiÖn	#Mêi b¶o bèi chuyÓn th©n	#Mêi b¶o bèi giÕt ng­êi	#Mêi b¶o bèi hiÖn th©n			2
+30	4	#Na Tra lµ ®Ö tö cña ai?	#V©n Trung Tö	#Th¸i Êt Ch©n Nh©n	#XÝch Tïng Tö	#Phæ Nhµn Ch©n Nh©n			2
+31	4	#Ph¸p b¶o 'Tøc Nh­ìng trÞ thñy lµ cña ai?	#Lý B¨ng	#§¹i Vò	#Cæn	#ThuÊn			3
+32	4	#Theo truyÒn thuyÕt Phôc Hy vµ N÷ Oa n­¬ng n­¬ng cã mèi quan hÖ nh­ thÕ nµo?	#MÉu tö	#thï ®Þch	#huynh muéi	#Kh«ng cã quan hÖ			3
+33	4	#'ThÇn N«ng thÞ' lµ chØ ai?	#Hoµng §Õ	#Viªm §Õ	#§¹i Vò	#H÷u Sµo			2
+34	4	#'Kh¸ng Long H÷u Hèi' vèn lµ?	#PhËt KÖ	#QuÎ trong 'Kinh dÞch'	#ThÇn tho¹i	#Chiªu thøc vâ c«ng			2
+35	4	#Ngµy nµo trong n¨m Ng­u Lang vµ Chøc N÷ gÆp nhau t¹i cÇu ¤ Th­íc?	#¢m lÞch th¸ng 7-15	#¢m lÞch th¸ng 7 -20	#¢m lÞch th¸ng 7 -10	#¢m lÞch th¸ng 7 - ®Çu			4
+36	4	#L­¬ng S¬n B¸ vµ Chóc Anh §µi sau khi chÕt ®· biÕn thµnh con g×?	#Hå §iÖp	#Phông hoµng	#Thanh Loan	#Uyªn ¦¬ng			1
+37	4	#'Phß M·' lóc ®Çu vèn chØ ai?	#tªn ngùa	#quan vÞ	#ng­êi ch¨n ngùa cho vua	#ng­êi dÉn ngùa			2
+38	4	#Tõ 'Cam' trong tiÕng H¸n nghÜa lµ g×?	#02:00	#20	#12	#®Òu sai			2
+39	4	#nhÊt hå chi dÞch' lµ chØ ai?	#viÖc bÐ xÝu	#ViÖc quan träng	#ViÖc thó vÞ	#®Òu sai			2
+40	4	#Kú trong CÇm Kú th­ häa lµ chØ:	#Cê t­íng	#Cê vua	#Cê cæ ®¹i	#Cê v©y			2
+41	4	#Hµ §å lµ chØ?	#Ngò Hµnh §å	#Quy §å	#Long M· §å	#B¸t Qu¸i §å			4
+42	4	#ch÷ Tú vµ ch÷ Bµ ngµy x­a vèn chØ g×?	#2 Ph­¬ng ph¸p ®µn	#Hai lo¹i nh¹c cô	#2 ng­êi	#2 ®Þa danh			1
+43	4	#QuÎ Ly trong B¸t Qu¸i lµ chØ?	#Háa	#Thñy	#Thæ	#Phong			1
+44	4	#Trung Quèc cã bao nhiªu tõ liªn quan Thiªn Can?	#10	#12	#8	#6			1
+45	4	#Tr­êng Sinh qu¶ lµ chØ?	#L¹c	#H¹ch §µo	#§iÒu	#Qu¶ nh©n s©m			1
+46	4	#Ch÷ tông trong Phong Nha tông lµ chØ?	#D©n ca	#V­¬ng triÒu	#Nh¹c chïa miÕu	# thi ca			3
+47	4	#Tinh vÖ §iÓu lµ con g¸i cña ai?	#Hoµng §Õ	#Viªm §Õ	#§¹i Vò	#H÷u Sµo			2
+48	4	#ch÷ ký trong ¸n §å S¸ch ký lµ chØ?	#C¸nh	#§iÓu	#M·	#Ng­u			3
+49	4	#NhiÖm vô ChuyÓn hµng lµ ngµy nµo trong chuçi nhiÖm vô chñ ®Ò?	#Mçi thø hai	#Mçi thø ba	#Mçi thø s¸u	#Mçi thø b¶y			4
+50	4	#NPC Hoµng Phi Hæ ®øng ë maps nµo trong trß ch¬i?	#TriÒu Ca	#T©y Kú	#Diªu Tr×	#Phong ThÇn ®µi			1
+51	4	#§Õn thµnh nµo ®Ó nhËn nhiÖm vô VËn L­¬ng?	#TriÒu Ca	#M¹nh T©n	#T©y Kú	#Tam S¬n			2
+52	4	#NPC nµo phô tr¸ch nhiÖm vô Thiªn Thô?	#Cao gi¸c	#Sïng øng B­u	#Linh B¶o	#Cao Minh			2
+53	4	#§é ¸ch Ch©n Nh©n trªn tay cÇm vËt g×?	#KiÕm	#Qu¹t	#C¸i g× còng kh«ng cã	#Qu©n cê			2
+54	4	#Trong trß ch¬i, TiÓu Tam T­êng lµ chØ g×?	#§Çu kh«i	#Yªu §¸i	#Giµy	#TÊt c¶ ®Òu ®óng			4
+55	4	#Qu¸i nµo r¬i ra §o¶n KiÕm?	#X¹ Nh©n	#KiÕm Nh©n	#TuyÕt qu¸i	#Háa DiÖn			2
+56	4	#Qu¸i nµo r¬i ra Ngäc Cèt?	#TuyÕt qu¸i	#B¨ng Lang	#KiÕm Nh©n	#Cuång §iªu			2
+57	4	#§Þa T©m cã h×nh d¹ng g×?	#vu«ng	#tr¸i tim	#trßn	#tam gi¸c			3
+58	4	#Qu¸i nµo r¬i ra M¶nh Gi¸p?	#X¹ Nh©n	#B¨ng Lang	#KiÕm Nh©n	#Cuång §iªu			1
+59	4	#Qu¸i nµo r¬i ra B¨ng c¬?	#TuyÕt qu¸i	#B¨ng Lang	#KiÕm Nh©n	#Cuång §iªu			1
+60	4	#Qu¸i nµo r¬i ra Háa vò?	#TuyÕt qu¸i	#B¨ng Lang	#KiÕm Nh©n	#Cuång §iªu			4
+61	4	#Bªn c¹nh Thñ Khè cã mÊy c¸i r­¬ng?	#1	#2	#3	#4			2
+62	4	#Ngäc H­ Cung cã mÊy §¹i phu?	#1	#2	#3	#4			3
+63	4	#NPC nµo trong thµnh b¸n Håi thµnh phï?	#§¹i phu	#Vâ s­	#T¹p hãa Th­¬ng	#LÔ Quan			3
+64	4	#§iÓm truyÒn tèng tornt thµnh cã thÓ chuyÓn ®i mÊy khu vùc?	#6	#7	#8	#9			4
+65	4	#VËt phÈm cña nhiÖm vô Siªu ®é lµ g×?	#Chiªu Hån ph­ín	#Chiªu hån kú	#Linh Hån Kú	#Linh hån ph­ín			1
+66	4	#NPC nµo phô tr¸ch bãn ph©n trong nhiÖm vô Thiªn Thô?	#Cao gi¸c	#Sïng øng B­u	#Linh B¶o	#Cao Minh			1
+67	4	#NPC nµo phô tr¸ch t­íi n­íc trong nhiÖm vô Thiªn Thô?	#Cao gi¸c	#Sïng øng B­u	#Linh B¶o	#Cao Minh			3
+68	4	#NhÊp phÝm nµo ®Ó më b¶n ®å nhá?	#M	#Tab	#F1	#®Òu sai			2
+69	4	#NhÊp phÝm nµo ®Ó xem nhiÖm vô?	#F1	#F2	#F10	#F11			4
+70	4	#Tam S¬n quan 1 cã mÊy lo¹i qu¸i?	#1	#2	#3	#4			3
+71	4	#§Æng ThiÒn Ngäc ë t¹i maps nµo?	#M¹nh T©n	#Kú S¬n	#TuyÖt Long lÜnh	#Tam S¬n			4
+72	4	#TrÇn Quý Trinh lµ ®øng hay ngåi?	#Ngåi	#§øng	#Kh«ng cã ng­êi nµy	#Quú			1
+73	4	#T¹p Th­¬ng Lý ë thµnh nµo?	#Ngäc H­ cung	#TriÒu Ca	#T©y Kú	#Sïng Thµnh doanh			4
+74	4	#T¹p Th­¬ng ë Sa M¹c Phong Than kh«ng cã mãn g×?	#TiÔn	#La Phï Méc	#Linh	#ThiÖt			4
+75	4	#Qu¸i nµo xuÊt hiÖn ë B¨ng Xuyªn TuyÕt Cèc?	#L¹c C¬	#Hµ Cèt	#Lam qu¸i	#B¨ng Linh			2
+76	4	#Gi¸p SÜ kh«ng cã kü n¨ng nµo d­íi ®©y?	#Khai s¬n tr¶m	#L¹c §Þa Tr¶m	#HuyÒn B¨ng tr¶m	#Háa Quang Tr¶m			3
+77	4	#§¹o SÜ torng trß ch¬i cã thÓ häc ®­îc bao nhiªu kü n¨ng?	#18	#24	#26	#30			2
+78	4	#DÞ Nh©n cÊp 20 dïng c¸nh nµo d­íi ®©y?	#Hoµng V©n Hå ®iÖp	#Hång V©n hå ®iÖp	#Lôc Ngäc hå ®iÖp	#Phong V©n hå ®iÖp			2
+79	4	#V¹n Tiªn trËn (Thñy) më ë thµnh nµo?	#Xi V­u Mé	#Sïng Thµnh doanh	#Ngäc H­ cung	#Phong ThÇn ®µi			1
+80	4	#V¹n Tiªn trËn (Thæ) më ë thµnh nµo?	#Xi V­u Mé	#Sïng Thµnh doanh	#Ngäc H­ cung	#Phong ThÇn ®µi			2
+81	4	#V¹n Tiªn trËn (Háa) më ë thµnh nµo?	#Xi V­u Mé	#Sïng Thµnh doanh	#Ngäc H­ cung	#Phong ThÇn ®µi			3
+82	4	#V¹n Tiªn trËn (Phong) më ë thµnh nµo?	#Xi V­u Mé	#Sïng Thµnh doanh	#Ngäc H­ cung	#Phong ThÇn ®µi			4
+83	4	#VËt nµo d­íi ®©y kh«ng thuéc Lôc ®aÞo Tinh hoa?	#B¨ng c¬	#Ngäc cèt	#Thñy hån	#Háa vò			3
+84	4	#Cöu Linh tring truyÒn thuyÕt th­êng xuÊt hiÖn ë ®©u?	#Tam S¬n	#§ång Quan	#M¹nh T©n	#TrÇn §­êng			1
+85	4	#Xi V­u Mé cã mÊy Thiªn Qu©n?	#4	#6	#8	#10			3
+86	4	#T¹p Th­¬ng V­¬ng ë thµnh thÞ nµo?	#Sïng Thµnh doanh	#Ngäc H­ cung	#Xi V­u Mé	#TriÒu Ca			3
+87	4	#DÞ Nh©n kh«ng cã kü n¨ng nµo d­íi ®©y?	#Kim Cang chó	#Ph¸ Gi¸p chó	#Ph¸ T©m Chó	#Tr¶m T©m Chó			3
+88	4	#VËt phÈm nµo d­íi kh«ng liªn quan ®Õn hîp thµnh ®å Cam?	#KhÝ	#Thñy	#Lùc	#®Òu sai			1
+89	4	#VËt phÈm nµo d­íi kh«ng liªn quan ®Õn hîp thµnh Ph¸p b¶o song thuéc tÝnh?	#Kim Quang Táa	#¢m D­¬ng KÝnh	#Hång thñy tinh	#Êm V¹n Nha			1
+90	4	#VËt phÈm nµo d­íi kh«ng liªn quan ®Õn hîp thµnh kh¶i gi¸p Cam?	#KhÝ	#Thñy	#Lùc	#®Òu sai			2
+91	4	#Ph­¬ng Tr­îng ®¶o cã mÊy lo¹i qu¸i?	#2	#3	#4	#5 lo¹i			4
+92	4	#Khæn Tiªn Cung ®i lèi nµo vµo?	#TriÒu Ca	#T©y Kú	#Trong Diªu Tr×	#Phong ThÇn ®µi			3
+93	4	#NhiÖm vô nµo d­íi ®©y kh«ng ph¶i tuÇn hoµn?	#VËn chuyÓn	#KÕ Tôc	#Tr÷ hµng	#Th¸m qu©n			3
+94	4	#NhiÖm vô nµo d­íi ®©y chØ nhËn mét lÇn?	#NhËp hån	#§¹o cô	#Linh lùc	#Minh Ch©u			3
+95	4	#Th¸c Th¸p Lý Thiªn V­¬ng ë thµnh nµo?	#Diªu Tr×	#Phong ThÇn ®µi	#TriÒu Ca	#T©y Kú			2
+96	4	#NhÞ Lang ThÇn  D­¬ng TiÔn kh«ng cã trong maps nµo d­íi ®©y?	#TriÒu Ca	#T©y Kú	#Diªu Tr×	#TrÇn §­êng			1
+97	4	#nhiÖm vô §¹o cô nhËn ë NPC nµo?	#T©n Gi¸p	#T©n MiÔn	#¢n Hång	#¢n Giao			2
+98	4	#§ång Quan cã thÓ ®i qua mÊy khu vùc?	#2	#3	#4	#5			3
+99	4	#Khu vùa nµo d­íi ®©y cã Nguyªn S©m?	#§ång Quan	#Tam S¬n	#M¹nh T©n	#B¾c H¶i			2
+100	4	#Lµm nhiÖm vô  nµo d­íi ®©y nhËn ®­îc Linh Long nguyÖn?	#Th¸m qu©n	#§¹o cô	#Siªu ®é	#Tø T­îng			4
+101	4	#vÞ trÝ gi÷a 2 vµ 3 giê trªn Cµn Kh«n Lu©n lµ cung g×?	#Ngò Quû	#B¹ch Hæ	#§¹i Hao	#Thiªn CÈu			2
+102	4	#Cung Tö Vi trªn Cµn Kh«n Lu©n ë vÞ trÝ mÊy giê?	#12-1h	#1-2h	#5-6h	#6-7h			3
+103	4	#Giao Long xuÊt hiÖn lóc mÊy giê?	#18h: 30 phót	#19h	#19h: 30 phót	#20 ®iÓm			3
+104	4	#T©y m«n TriÒu Ca th«ng víi khu vùc nµo?	#M¹nh T©n	#Môc D·	#TrÇn §­êng	#§ång Quan			1
+105	4	#Cæng nµo ë TriÒu Ca th«ng víi 2 khu vùc?	#T©y m«n	#§«ng m«n	#B¾c m«n	#Nam m«n			2
+106	4	#Trong Bµo th­¬ng, vËt nµo d­íi ®©y kh«ng ph¶i lµ hµng hãa ë Sa M¹c Phong Than?	#Quû Vò TiÔn	#Linh	#La Phï Méc	#Bå			4
+107	4	#Trong Bµo th­¬ng, vËt nµo d­íi ®©y kh«ng ph¶i lµ hµng hãa ë §¹i Phong B¨ng	#Cèt	#Cao	#B¸ch	#Liªn			3
+108	4	#Trong Bµo th­¬ng, vËt nµo d­íi ®©y kh«ng ph¶i lµ hµng hãa ë Hiªn Viªn ®éng tÇng 3?	#B¸ch	#Gi¸c	#Hû	#Quû Vò TiÔn			4
+109	4	#Trong Bµo th­¬ng, vËt nµo d­íi ®©y kh«ng ph¶i lµ hµng hãa ë §«ng H¶i H¶i C©u?	#La Phï Méc	#ThiÖt	#Bå	#Ngò ChØ			1
+110	4	#Hå Hû MÞ ë maps nµo?	#T©y Kú	#TriÒu Ca	#Diªu Tr×	#Phong ThÇn ®µi			2
+111	4	#Tèng DÞ Nh©n ë maps nµo?	#T©y Kú	#Diªu Tr×	#TriÒu Ca	#Phong ThÇn ®µi			3
+112	4	#B¾c m«n T©y Kú th«ng víi khu vùc nµo?	#Hoang m¹c	#Ngäc TuyÒn	#Kú S¬n	#§ång Quan			1
+113	4	#T©y Kú cã cæng nµo th«ng ®­îc víi 2 khu vùc?	#T©y m«n	#§«ng m«n	#B¾c m«n	#Nam m«n			2
+114	4	#nhiÖm vô B¸t Qu¸i tÇm b¶o, Th¹ch L©m TiÔu BÝch lµ ë ®©u?	#M¹nh T©n	#§ång Quan	#Tam S¬n	#Du Hån			3
+115	4	#nhiÖm vô B¸t Qu¸i tÇm b¶o, mang mang tuyÕt nguyªn lµ ë ®©u?	#Tam S¬n	#M¹nh T©n	#Ch©n nói C«n L«n	#§ång Quan			3
+116	4	#nhiÖm vô B¸t Qu¸i tÇm b¶o, Th¹ch kiÒu TiÓu kÝnh lµ ë ®©u?	#Tam S¬n	#M¹nh T©n	#Ch©n nói C«n L«n	#Hoang m¹c			2
+117	4	#nhiÖm vô B¸t Qu¸i tÇm b¶o,vïng ®Êt Èm ­ít lµ ë ®©u?	#TrÇn §­êng	#M¹nh T©n	#Ch©n nói C«n L«n	#§ång Quan			1
+118	4	#Nguyªn liÖu nµo bªn d­íi kh«ng hîp thµnhNghÜa KhÝ*Hæ ®Çu Hé Gi¸p?	#Hæ §Çu Hé Gi¸p	#Thu thËp	#M¶nh Hång thñy tinh	#Tø Tinh			2
+119	4	#Nguyªn liÖu nµo bªn d­íi kh«ng hîp thµnh Quy Nguyªn*ChuÈn §Ò lÖnh?	#ChuÈn §Ò lÖnh	#§¹i ®Þa nh·n	#Hoµn Quan nh·n	#Hång b¶o th¹ch			2
+120	4	#Nguyªn liÖu nµo bªn d­íi hîp thµnh Thñy Linh phï?	# 2 Thæ Linh phï	#3 Thæ Linh phï	#4 Thæ Linh phï	#5 Thæ Linh phï			2
+121	4	#Cµn Kh«n XÝch +Lam B¶o Th¹ch sÏ hîp thµnh vò khÝ cã thuuéc tÝnh s¸t th­¬ng g×?	#Thñy s¸t	#Háa s¸t	#Thæ s¸t	#L«i s¸t			4
+122	4	#B×nh L­u Ly+BÝch Tú Bµ cã thÓ hîp thµnh Ph¸p b¶o g×?	#Hång Hå L«	#L¹c Ph¸ch Chung	#Ngäc H­ Phï	#Toµn T©m §inh			3
+123	4	#ChiÕu Yªu KÝnh ®­îc hîp thµnh tõ 2 Ph¸p b¶o nµo?	#Êm V¹n Nha, Kim Cang Ph¸ch	#Th¸i D­¬ng Ch©m, Cµn Kh«n XÝch	#B×nh L­u Ly, ¢m D­¬ng KÝnh	#¢m D­¬ng KÝnh, Th¸i D­¬ng Ch©m			4
+124	4	#Vò khÝ nµo cÊp 50 kh«ng thÓ sö dông?	#L¹c Hån phñ	#§én Long kiÕm	#S¸ng ThÕ kÝch	#Hµng Ma ®ao			2
+125	4	#Phñ ®Ó chØ 1 lo¹i bóa, vËy 'Can' lµ chØ g×?	#§ao	#Th­¬ng	#KiÕm	#ThuÉn			4
+126	4	#Theo truyÒn thuyÕt Vu S¬n thÇn n÷ cßn ®­îc gäi lµ g×?	#Nga Hoµng	#N÷ Anh	#Dao C¬	#H»ng Nga			3
+127	4	#Ma LÔ Thä ®­îc phong mét trong Tø ®¹i thiªn v­¬ng trªn thiªn ®×nh, «ng ta nhËn ®­îc x­ng hiÖu g×?	#T¨ng Tr­êng Thiªn V­¬ng	#Qu¶ng Môc Thiªn V­¬ng	#§a V¨n Thiªn V­¬ng	#§Æc Quèc Thiªn V­¬ng			4
+128	4	#Ma LÔ H¶i  ®­îc phong mét trong Tø ®¹i thiªn v­¬ng trªn thiªn ®×nh, «ng ta nhËn ®­îc x­ng hiÖu g×?	#T¨ng Tr­êng Thiªn V­¬ng	#Qu¶ng Môc Thiªn V­¬ng	#§a V¨n Thiªn V­¬ng	#§Æc Quèc Thiªn V­¬ng			3
+129	4	#Ma LÔ Hång ®­îc phong mét trong Tø ®¹i thiªn v­¬ng trªn thiªn ®×nh, «ng ta nhËn ®­îc x­ng hiÖu g×?	#T¨ng Tr­êng Thiªn V­¬ng	#Qu¶ng Môc Thiªn V­¬ng	#§a V¨n Thiªn V­¬ng	#§Æc Quèc Thiªn V­¬ng			2
+130	4	#Ma LÔ Thanh ®­îc phong mét trong tø ®¹i thiªn v­¬ng trªn thiªn ®×nh, x­ng hiÖu lµ g×?	#T¨ng Tr­êng Thiªn V­¬ng	#Qu¶ng Môc Thiªn V­¬ng	#§a V¨n Thiªn V­¬ng	#§Æc Quèc Thiªn V­¬ng			1
+131	4	#Ên Hång ®­îc phong lµm vÞ thÇn nµo trªn b¶ng Phong ThÇn?	#Háa Bé ChÝnh ThÇn	#Trùc Niªn Th¸i TuÕ	#Ngò Cèc ThÇn	#Tµi ThÇn			3
+132	4	#Ên Giao ®­îc phong lµm vÞ thÇn nµo trªn b¶ng Phong ThÇn?	#Háa Bé ChÝnh ThÇn	#Trùc Niªn Th¸i TuÕ	#Ngò Cèc ThÇn	#Tµi ThÇn			2
+133	4	#Trô V­¬ng sau khi chÕt ®­îc phong lµm tinh tó nµo trªn b¶ng Phong ThÇn?	#Thanh Long Tinh	#Thiªn Hû Tinh	#Phôc Long Tinh	#Thiªn M· Tinh			1
+134	4	#Ai ®­îc phong lµ «n bé ch¸nh ThÇn «n Hoµng h¹o Thiªn ®¹i §Õ V­¬ng?	#L÷ Nh¹c	#V¨n Träng	#Hoµng Phi Hæ	#L«i ChÊn Tö			1
+135	4	#Ai ®­îc phong lµ Háa bé chÝnh ThÇn Nam Ph­¬ng Ta khÝ  Háa ®øc Tinh Qu©n?	#V¨n Träng	#Hoµng Phi Hæ	#La Tuyªn	#Sïng H¾c Hæ			3
+136	4	#Trong Phong ThÇn DiÔn NghÜa, B¸ Êp Kh¶o v× muèn chuéc téi cho cha nªn tÆng cho Trô V­¬ng chiÕc xe thÇn kú tªn g×?	#ThÊt H­¬ng Xa	#Ty Nam Xa	#Håi Phong Xa	#Tam Lu©n Xa			1
+137	4	#Khæng Tuyªn lµ ng­êi ®· ng¨n c¶n ®¹i qu©n cña Kh­¬ng Tö Nha ë Kim Kª LÜnh. VÞo ®¹i tiªn nµo ®· hµng phôc Khæng Tuyªn?	#Nhiªn §¨ng	#Ngäc §Ønh	#Nam Cùc Tiªn ¤ng	#ChuÈn §Ò			4
+138	4	#Th¸i Êt Ch©n Nh©n kh«ng tÆng cho Na Tra mãn g× sau ®©y?	#Cµn Kh«n Khuyªn	#ChÊn Thiªn TiÔn	#Phong Háa Lu©n	#Hçn Thiªn L¨ng			2
+139	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ Háa vÉn cã thÓ hîp thµnh?	#Toµn T©m §inh	#Phong Háa Lu©n	#Hång Hå L«	#B¹ch Cèt Ph­ín			1
+140	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ Thæ vÉn cã thÓ hîp thµnh?	#Toµn T©m §inh	#H¹nh Hoµng Kú	#Cµn Kh«n Khuyªn	#Cäc §én Long			3
+141	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ B¨ng vÉn cã thÓ hîp thµnh?	#Toµn T©m §inh	#Ngäc H­ Phï	#KÝnh ChiÕu Yªu	#Cäc §én Long			4
+142	4	#Ph¸p b¶o nµo d­íi ®©y kh«ng cÇn Ph¸p b¶o hÖ L«i vÉn cã thÓ hîp thµnh?	#L¹c Hån Chung	#Cµn Kh«n Khuyªn	#Hång Hå L«	#Cäc §én Long			3
+143	4	#Chiªu yªu ph­ín lµ Ph¸p b¶o cña ai#¿	#N÷ Oa N­¬ng N­¬ng	#Hång Qu©n§¹o Nh©n	#Tr­¬ng QuÕ Ph­¬ng	#Lôc ¸p			1
+144	4	#V¨n V­¬ng §Ö B¸ch Tö lµ ai?	#B¸ Êp Kh¶o	#L«i ChÊn Tö	#Na Tra	#D­¬ng NhËm			2
+145	4	#V¨n V­¬ng n«n ra vËt g×?	#MÌo	#Hå Ly	#Thá	#Sãi			3
+146	4	#Trô V­¬ng viÕt 'D¶n ®¾c yªu nhiÔu n¨ng cö ®éng, thñ håi tr­êng l¹c thÞ qu©n v­¬ng' lµ chØ ai?	#§¾c Kû	#Hå Hû MÞ	#N÷ Oa N­¬ng N­¬ng	#Th¹ch C¬ N­¬ng N­¬ng			3
+147	4	#ThÇn Thó nµo d­íi ®©y lµ cña V¨n Th¸i S­?	#MÆc Kú L©n	#Tø BÊt T­íng	#Ngäc Kú L©n	#Ngò s¾c ThÇn Ng­u			1
+148	4	#XÝch Tinh Tö ®· dïng ph¸p b¶o nµo ®Ó b¾t ¢n Hång?	#Ly §Þa DiÖm Quang Kú	#Thanh Liªn B¶o S¾c Kú	#L¹c Hån Chung	#Th¸i Cùc §å			4
+149	4	#'Phong ThÇn DiÔn nghÜa' bµo d­íi ®©y kh«ng ph¶i tôc truyÒn?	#'Th­¬ng Chu LiÖt quèc toµn truyÖn'	#'Vâ V­¬ng ph¹t trô ngo¹i sö'	#'Phong ThÇn truyÖn'	#'Phong ThÇn ký'			4
+150	4	#Trong 'Phong ThÇn DiÔn NghÜa' ai thi triÓn NhÊt KhÝ Hãa Tam Thanh ?	#L·o Tö	#Th¸i Th­îng L·o Qu©n	#Th«ng Thiªn §¹o Nh©n	#Thiªn T«n			1
+151	4	#Trong 'Phong ThÇn DiÔn NghÜa' vÞ ThÇn Tiªn nµo dïng Phiªn Thiªn Ên?	#Dung Thµnh Tö	#§a B¶o §¹o Nh©n	#Qu¶ng Thµnh Tö	#Th¸i Êt Ch©n Nh©n			3
+152	4	#TriÖu C«ng Minh bÞ mÊt Ph¸p b¶o §Þnh H¶i Ch©u vµo tay ai?	#Dung Thµnh Tö	#Nhiªn §¨ng	#Qu¶ng Thµnh Tö	#TriÖu C«ng Minh			2
+153	4	#t¸c gi¶ 'Phong ThÇn DiÔn NghÜa'-sinh vµo triÒu ®¹i nµo?	#Minh	#H¸n	#ChiÕn Quèc	#Tèng			1
+154	4	#Tö Nha Háa thiªu Tú Bµ tinh lµ håi thø mÊy trong 'Phong ThÇn DiÔn NghÜa'?	#60 håi	#24 håi	#34 håi	#16 håi			4
+155	4	#VÞ Thñy V¨n V­¬ng SÝnh Tö Nha' lµ håi thø mÊy cña 'Phong ThÇn DiÔn NghÜa'?	#60 håi	#24 håi	#34 håi	#16 håi			2
+156	4	#TrÇn §­êng Na Tra xuÊt thÕ lµ håi thø mÊy cña 'Phong ThÇn DiÔn NghÜa'?	#60 håi	#24 håi	#12	#16 håi			3
+157	4	#Ai ®· ®­a Ph¸p b¶o ¢m D­¬ng KÝnh cho ¢n Hång?	#Dung Thµnh Tö	#XÝch Tinh Tö	#Qu¶ng Thµnh Tö	#Ngäc §Ønh Ch©n Nh©n			2
+158	4	#Khæn Tiªn Th»ng lµ Ph¸p b¶o cña ai#¿	#Cï L­u T«n	#V©n Trung Tö	#§a B¶o §¹o Nh©n	#Qu¶ng Thµnh Tö			3
+159	4	#Ai sau nµy trë thµnh Quan ¢m Bå t¸t?	#V¨n Thï	#Phæ HiÒn Bå t¸t	#Tõ Hµng	#§¹o Hµnh Thiªn T«n			3
+160	4	#Cöu Cung S¬n B¹ch H¹c ®éng lµ n¬i c­ tró cña ai?	#Phæ HiÒn	#Qu¶ng Thµnh Tö	#V¨n Thï	#Ngäc §Ønh			1
+161	4	#Ngò Long S¬n V©n Tiªu ®éng lµ n¬i c­ tró cña ai?	#Phæ HiÒn	#Qu¶ng Thµnh Tö	#V¨n Thï	#Ngäc §Ønh			3
+162	4	#Cöu Tiªn S¬n §µo viªn ®éng lµ n¬i c­ tró cña ai?	#Phæ HiÒn	#Qu¶ng Thµnh Tö	#V¨n Thï	#Ngäc §Ønh			2
+163	4	#trong Phong ThÇn DiÔn NghÜa, ai ®­îc phong lµ Hång Loan Tinh?	#§Æng ThiÒn Ngäc	#Th¹ch C¬ N­¬ng N­¬ng	#Long C¸t	#TriÖt §Þa phu nh©n			3
+164	4	#trong Phong ThÇn DiÔn NghÜa, ai ®­îc phong lµ Thiªn §øc Tinh?	#D­ Hóy Nguyªn	#Mai Hóy B¸	#Háa Linh Th¸nh MÉu	#§inh Hóy S¸ch			2
+165	4	#trong Phong ThÇn DiÔn NghÜa, ai ®­îc phong lµ T¶o Tröu Tinh?	#M· ThÞ	#D­¬ng thÞ	#§oµn thÞ	#§µo thÞ			1
+166	4	#hai vÞ tiªn trong 'Phong ThÇn DiÔn NghÜa' th­êng ®­îc treo ë cöa lµ ai?	#Th¸i Êt Ch©n Nh©n vµ Na Tra	#XÝch Tinh Tö vµ ¢n Hång	#TriÖu C«ng Minh vµ Nhiªn §¨ng §¹o Nh©n	#TriÖu C«ng Minh vµ Qu¶ng Thµnh Tö			3
+167	4	#Trong 'Phong ThÇn DiÔn NghÜa' ai c­ìi Mai Hoa Léc?	#Dung Thµnh Tö	#Nhiªn §¨ng	#Qu¶ng Thµnh Tö	#TriÖu C«ng Minh			2
+168	4	#Trong 'Phong ThÇn DiÔn NghÜa' ai c­ìi Hæ vµ cã §Þnh H¶i ThÇn Ch©u?	#Dung Thµnh Tö	#Nhiªn §¨ng	#Qu¶ng Thµnh Tö	#TriÖu C«ng Minh			4
+169	4	#BOSS nµo sau ®©y kh«ng n»m trong 3 BOSS lín ë Tr­ Lung thµnh tr¹i?	#ThiÕt §iÓm thÇn	#Háa Tµ ThÇn	#Cöu Linh	#Tr­ Lung			3
+170	4	#BOSS NhÞ Lang ThÇn kh«ng sö dông kü n¨ng nµo sau ®©y?	#B¨ng Phong V¹n Lý	#L«i §éng Cöu thiªn	#ThËp Ph­¬ng LiÖt Háa	#Phong V©n L«i §éng			3
+171	4	#'Phong ThÇn DiÔn NghÜa' ai lµ t¸c gi¶?	#La Qu¸n Trung	#Tµo TuyÕt CÈn	#Thi N¹i Am	#Høa Trung L©m			4
+172	4	#S­ phô cña L«i ChÊn Tö lµ ai?	#V©n Trung Tö	#Thiªn T«n	#Kh­¬ng Tö Nha	#V¨n th¸i s­			1
+173	4	#Tõ Hµng ®¹o nh©n dïng Ph¸p b¶o nµo ph¸ Phong Hèng trËn cña §æng Thiªn Qu©n?	#Ba Tiªu PhiÕn	#Thanh TÜnh B×nh L­u Ly	#§Þnh Phong Ch©u	#kim giao tiÔn			3
+174	4	#TrËn nµo d­íi ®©y thuéc ThËp TuyÖt trËn?	#§Þa LiÖt trËn	#Thiªn M«n trËn	#Thiªn C­¬ng B¾c ®Èu trËn	#Cöu Khóc Hoµng Hµ trËn			1
+175	4	#Ai ®· hiÕn kÕ lÊy Du Hån quan?	#Kim Tra	#Méc Tra	#Na Tra	#S¬n Tra			1
+176	4	#Linh Tiªu §iÖn ai lµ ng­êi nãng tÝnh nhÊt?	#V­¬ng Ma	#D­¬ng S©m	#Cao H÷u Cµn	#Lý H­ng B¸			2
+177	4	#Linh Tiªu ®iÖn ai cã 'DiÖn nh­ m·n nguyÖt'?	#V­¬ng Ma	#D­¬ng S©m	#Cao H÷u Cµn	#Lý H­ng B¸			1
+178	4	#Linh Tiªu ®iÖn ai cã 'Th­îng h¹ Liªu Nha'?	#V­¬ng Ma	#D­¬ng S©m	#Cao H÷u Cµn	#Lý H­ng B¸			3
+179	4	#Linh Tiªu ®iÖn ai cã 'NhÊt bé Tr­êng nhiªm'?	#V­¬ng Ma	#D­¬ng S©m	#Cao H÷u Cµn	#Lý H­ng B¸			4
+180	4	#B¹n thÝch ®ao thuËt cña ai nhÊt?	#Long Tu Hæ	#D­¬ng TiÔn	#Th«ng Thiªn	#Kim Linh Th¸nh MÉu			1
+181	4	#Quúnh Tiªu N­¬ng N­¬ng bá m¹ng d­íi ph¸p b¶o nµo?	#hçn nguyªn kim ®Êu	#3 B¶o Ngäc Nh­ ý	#§¶ ThÇn tiªn	#Linh Lung B¶o Th¸p			2
+182	4	#BÝch Tiªu N­¬ng N­¬ng bÞ ai thu phôc?	#Kh­¬ng Tö Nha	#L·o Tö	#Thiªn T«n	#Nam Cùc Tiªn ¤ng			3
+183	4	#Thæ Hµnh T«n kÕt h«n víi ai?	#§¾c Kû	#§Æng ThiÒn Ngäc	#Hç Tam N­¬ng	#Cao Lan Anh			2
+184	4	#Hoµng Cæn trÊn gi÷ ¶i nµo?	#Giíi Bµi quan	#Tam S¬n	#Gia dôc quan	#TrÇn §­êng			1
+185	4	#V¨n Th¸i S­ bá m¹ng ë ®©u?	#M¹nh T©n	#Môc D·	#Kú S¬n	#TuyÖt Long lÜnh			4
+186	4	#V¨n Th¸i S­ bá m¹ng d­íi tay ai?	#V©n Trung Tö	#Nhiªn §¨ng	#Kh­¬ng Tö Nha	#Hoµng Phi Hæ			1
+187	4	#Hån V¨n Th¸i S­ tr­íc khi lªn Phong ThÇn ®µi ®· ghÐ ®©u?	#Diªu Tr×	#TriÒu Ca	#T©y Kú	#Kh«ng ®i ®©u c¶?			2
+188	4	#Thæ Hµnh T«n ®· ®¸nh c¾p ph¸p b¶o nµo cña Cï L­u T«n?	#D©y Khæn Tiªn	#Phong Háa Lu©n	#§Þnh H¶i ThÇn Ch©m	#Ngäc H­ H¹nh Hoµng kú			1
+189	4	#Ai lµ ng­êi ®Çu tiªn chÕt d­íi Bµo L¹c §ång trô?	#Tû Can	#Th­¬ng Dung	#Mai B¸	#Vi tö kh¶i			2
+190	4	#Ai ®· chÐm thó c­ìi cña V¨n Th¸i S­ thµnh 2 ®o¹n?	#Hoµng Thiªn Hãa	#Na Tra	#L«i ChÊn Tö	#D­¬ng TiÔn			3
+191	4	#Thæ Hµnh T«n ®­îc ai tiÕn cö ®Õn Tam S¬n quan ®Çu qu©n §Æng Cöu  C«ng?	#Th©n C«ng B¸o	#Kh­¬ng Tö Nha	#Hoµng Phi Hæ	#V¨n th¸i s­			1

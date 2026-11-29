@@ -1,0 +1,14 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDrawDotFont.cpp:10:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.h:54:2: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   54 |         LPDIRECTDRAWSURFACE     m_pSurface;
+      |         ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.h:94:19: error: unknown type name 'LPDIRECTDRAWSURFACE'
+   94 |         void            BltSurface(LPDIRECTDRAWSURFACE pSurface, RECT* pDestRect);
+      |                                    ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDrawDotFont.cpp:107:28: error: no member named 'm_pCanvas' in 'KCanvas'
+  107 |         void* lpBuffer = pCanvas->m_pCanvas;// canvas buffer
+      |                          ~~~~~~~  ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDrawDotFont.cpp:108:25: error: no member named 'm_nPitch' in 'KCanvas'
+  108 |         long nPitch = pCanvas->m_nPitch;// canvas pitch
+      |                       ~~~~~~~  ^
+4 errors generated.

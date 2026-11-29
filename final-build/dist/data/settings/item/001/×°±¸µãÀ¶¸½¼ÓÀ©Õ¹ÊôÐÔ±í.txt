@@ -1,0 +1,13 @@
+ExpandID	Count	AttrType_0	AttrValue_0	AttrProbability_0	AttrType_1	AttrValue_1	AttrProbability_1	AttrType_2	AttrValue_2	AttrProbability_2	AttrType_3	AttrValue_3	AttrProbability_3	AttrType_4	AttrValue_4	AttrProbability_4	AttrType_5	AttrValue_5	AttrProbability_5	AttrType_6	AttrValue_6	AttrProbability_6	AttrType_7	AttrValue_7	AttrProbability_7	AttrType_8	AttrValue_8	AttrProbability_8	AttrType_9	AttrValue_9	AttrProbability_9	AttrType_10	AttrValue_10	AttrProbability_10	AttrType_11	AttrValue_11	AttrProbability_11	AttrType_12	AttrValue_12	AttrProbability_12	AttrType_13	AttrValue_13	AttrProbability_13
+1	9	118	5	5	120	5	5	104	5	9	113	10	9	66	5	9	67	5	9	134	5	9	126	2	9	188	5	36															
+2	9	118	6	5	120	6	5	104	6	9	113	12	9	66	6	9	67	6	9	134	6	9	126	4	9	188	6	36															
+3	9	118	7	5	120	7	5	104	7	9	113	14	9	66	7	9	67	7	9	134	7	9	126	6	9	188	7	36															
+4	11	118	5	4	120	5	4	104	5	8	113	10	8	66	5	8	67	5	8	134	5	8	126	2	8	188	5	36	322	5	4	323	5	4									
+5	11	118	6	4	120	6	4	104	6	8	113	12	8	66	6	8	67	6	8	134	6	8	126	4	8	188	6	36	322	6	4	323	6	4									
+6	11	118	7	4	120	7	4	104	7	8	113	14	8	66	7	8	67	7	8	134	7	8	126	6	8	188	7	36	322	7	4	323	7	4									
+7	13	118	5	4	120	5	4	104	5	8	113	10	8	66	5	6	67	5	6	134	5	8	126	2	8	188	5	32	322	5	4	323	5	4	320	5	4	319	5	4			
+8	13	118	6	4	120	6	4	104	6	8	113	12	8	66	6	6	67	6	6	134	6	8	126	4	8	188	6	32	322	6	4	323	6	4	320	6	4	319	6	4			
+9	13	118	7	4	120	7	4	104	7	8	113	14	8	66	7	6	67	7	6	134	7	8	126	6	8	188	7	32	322	7	4	323	7	4	320	7	4	319	7	4			
+10	14	118	5	4	120	5	4	104	5	8	113	10	8	66	5	4	67	5	4	134	5	8	126	2	8	188	5	32	322	5	4	323	5	4	320	5	4	319	5	4	321	10	4
+11	14	118	6	4	120	6	4	104	6	8	113	12	8	66	6	4	67	6	4	134	6	8	126	4	8	188	6	32	322	6	4	323	6	4	320	6	4	319	6	4	321	20	4
+12	14	118	7	4	120	7	4	104	7	8	113	14	8	66	7	4	67	7	4	134	7	8	126	6	8	188	7	32	322	7	4	323	7	4	320	7	4	319	7	4	321	30	4

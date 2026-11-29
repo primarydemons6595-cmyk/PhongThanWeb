@@ -1,0 +1,1 @@
+fixed-copy (excl lua.c): PASS=25 FAIL=0

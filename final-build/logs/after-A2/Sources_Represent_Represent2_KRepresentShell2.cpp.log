@@ -1,0 +1,4 @@
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Represent/Represent2/KRepresentShell2.cpp:25:10: fatal error: '../../Engine/src/KColors.h' file not found
+   25 | #include "../../Engine/src/KColors.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1 error generated.

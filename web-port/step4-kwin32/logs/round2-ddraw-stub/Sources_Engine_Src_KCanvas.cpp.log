@@ -1,0 +1,61 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:22:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:41:5: error: unknown type name 'BITMAPINFO'
+   41 |     BITMAPINFO info;ZeroMemory(&info,sizeof(info));
+      |     ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:42:34: error: use of undeclared identifier 'BITMAPINFOHEADER'
+   42 |     info.bmiHeader.biSize=sizeof(BITMAPINFOHEADER);
+      |                                  ^~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:45:34: error: use of undeclared identifier 'BI_RGB'
+   45 |     info.bmiHeader.biCompression=BI_RGB;
+      |                                  ^~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:46:15: error: use of undeclared identifier 'SaveDC'
+   46 |     int saved=SaveDC(dc);if(!saved)return false;
+      |               ^~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:49:67: error: use of undeclared identifier 'COLORONCOLOR'
+   49 |     SetStretchBltMode(dc,(destWidth==width && destHeight==height)?COLORONCOLOR:HALFTONE);
+      |                                                                   ^~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:49:80: error: use of undeclared identifier 'HALFTONE'
+   49 |     SetStretchBltMode(dc,(destWidth==width && destHeight==height)?COLORONCOLOR:HALFTONE);
+      |                                                                                ^~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:50:5: error: use of undeclared identifier 'SetBrushOrgEx'
+   50 |     SetBrushOrgEx(dc,0,0,NULL);
+      |     ^~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:52:23: error: use of undeclared identifier 'DIB_RGB_COLORS'
+   52 |         staging,&info,DIB_RGB_COLORS,SRCCOPY);
+      |                       ^~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:52:38: error: use of undeclared identifier 'SRCCOPY'
+   52 |         staging,&info,DIB_RGB_COLORS,SRCCOPY);
+      |                                      ^~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:53:5: error: use of undeclared identifier 'RestoreDC'
+   53 |     RestoreDC(dc,saved);
+      |     ^~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/PhongThanWindowPresent.h:54:33: error: use of undeclared identifier 'GDI_ERROR'
+   54 |     return result!=0 && result!=GDI_ERROR;
+      |                                 ^~~~~~~~~
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:30:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KSpriteDrawValidation.h:13:5: error: use of undeclared identifier '__try'
+   13 |     __try
+      |     ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:37:50: error: use of undeclared identifier 'IsBadReadPtr'
+   37 |         return !bNeedsPalette || (lpPalette != NULL && !IsBadReadPtr(lpPalette, 256 * sizeof(WORD)));
+      |                                                         ^~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:53:2: error: use of undeclared identifier '__try'
+   53 |         __try
+      |         ^~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:399:3: error: unknown type name 'DDBLTFX'
+  399 |                 DDBLTFX ddbltfx;
+      |                 ^
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:402:37: error: use of undeclared identifier 'DDBLT_COLORFILL'
+  402 |                 m_pSurface->Blt(NULL, NULL, NULL, DDBLT_COLORFILL, &ddbltfx);
+      |                                                   ^~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:506:39: error: use of undeclared identifier 'IsIconic'
+  506 |         if (!m_pSurface || !window || IsIconic(window) ||
+      |                                       ^~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:507:14: error: use of undeclared identifier 'GetClientRect'
+  507 |             !GetClientRect(window,&client) || client.right<=0 || client.bottom<=0) return;
+      |              ^~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KCanvas.cpp:511:16: error: use of undeclared identifier 'GetDC'
+  511 |         HDC dc=GetDC(window);
+      |                ^~~~~
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.

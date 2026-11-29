@@ -1,0 +1,10 @@
+ÉÌµê±àºÅ	ÉÌµêÃû³Æ	Ë¢ÐÂÊ±¼ä£¨second£©	ÉÌÆ·ÊýÁ¿
+1	#T¹p th­¬ng Lý	1180	100
+2	#T¹p th­¬ng Tr­¬ng	1180	100
+3	#T¹p th­¬ng V­¬ng	1180	100
+4	#T¹p th­¬ng Chu	1180	100
+5	#T¹p th­¬ng Hå	1180	100
+6	#T¹p th­¬ng TriÖu	1180	100
+7	#T¹p th­¬ng L­u	1180	100
+8	#T¹p th­¬ng Gi¶	1180	100
+9	#T¹p th­¬ng Ng«	1180	100

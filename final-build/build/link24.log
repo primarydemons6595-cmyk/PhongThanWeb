@@ -1,0 +1,11 @@
+wasm-ld: warning: function signature mismatch: SetCurrentDirectoryA
+>>> defined as (i32) -> void in obj/Sources_Engine_Src_KScanDir.cpp.o
+>>> defined as (i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: warning: function signature mismatch: mp3_decode_init
+>>> defined as (i32, i32, i32, i32, i32, i32) -> i32 in obj/Sources_Engine_Src_KMp3Music.cpp.o
+>>> defined as (i32, i32, i32, i32, i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: warning: function signature mismatch: mp3_decode_frame
+>>> defined as (i32, i32, i32) -> void in obj/Sources_Engine_Src_KMp3Music.cpp.o
+>>> defined as (i32, i32) -> i32 in obj/ptweb_compat.cpp.o

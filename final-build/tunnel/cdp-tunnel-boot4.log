@@ -1,0 +1,45 @@
+navigated, waiting 600000ms of real time...
+[log:error] Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+[log:error] Failed to load resource: the server responded with a status of 404 (Not Found)
+=== PAGE STATE ===
+{
+ "frames": 0,
+ "lastPresent": null,
+ "accessCount": 1896,
+ "accessTail": [
+  "script/bossË¢ÐÂ/»ìãç.lua",
+  "script/bossË¢ÐÂ/¾ÅÓ¤.lua",
+  "script/bossË¢ÐÂ/ÅÌ¹Å.lua",
+  "script/bossË¢ÐÂ/ÇîÆæ.lua",
+  "script/bossË¢ÐÂ/Ñîê¯.lua",
+  "script/bossË¢ÐÂ/ò°Áú.lua",
+  "script/bossË¢ÐÂ/òÔÁú.lua",
+  "script/bossË¢ÐÂ/ó¤Áú.lua",
+  "script/bossË¢ÐÂ/÷Ò÷Ñ.lua",
+  "script/bossË¢ÐÂ/—ƒè».lua",
+  "script/common/common.luax",
+  "script/common/common_beast.luax",
+  "script/common/king/award_types/award_base.luax",
+  "script/common/king/award_types/award_bindcoin.luax",
+  "script/common/king/award_types/award_bindmoney.luax",
+  "script/common/king/award_types/award_copper_cash.luax",
+  "script/common/king/award_types/award_dopho.luax",
+  "script/common/king/award_types/award_exp.luax",
+  "script/common/king/award_types/award_exp_tienma.luax",
+  "script/common/king/award_types/award_func.luax",
+  "script/common/king/award_types/award_green_item.luax",
+  "script/common/king/award_types/award_item.luax",
+  "script/common/king/award_types/award_max_weight.luax",
+  "script/common/king/award_types/award_money.luax",
+  "script/common/king/award_types/award_orange_item.luax"
+ ],
+ "logTail": "dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n[err] still waiting on run dependencies:\n[err] dependency: ptw-preload\n[err] (end of list)\n"
+}
+=== console lines seen: 9 ===

@@ -1,0 +1,5 @@
+¿Æ¼¼µÈ¼¶	Í¼±ê	ÌáÊ¾ÐÅÏ¢
+1	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\4.spr	#TiÔn th¸p ®· th¨ng cÊp (phßng thñ vËt lý)
+2	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\5.spr	#TiÔn th¸p ®· th¨ng cÊp (phßng thñ trung cÊp)
+3	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\6.spr	#TiÔn th¸p ®· th¨ng cÊp (phßng thñ cao cÊp)
+4	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\7.spr	#TiÔn th¸p ®· th¨ng cÊp (phßng thñ tèi ®a)

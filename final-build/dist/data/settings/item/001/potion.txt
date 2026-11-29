@@ -1,0 +1,30 @@
+Ãû³Æ	µÀ¾ßÖÖÀà	¾ßÌåÀà±ğ	ÏêÏ¸Àà±ğ	¶¯»­ÎÄ¼şÃû	¶ÔÓ¦Îï¼şË÷Òı	¿í¶È	¸ß¶È	ËµÃ÷ÎÄ×Ö	ÎåĞĞÊôĞÔ	¼Û¸ñ	µÈ¼¶	ÊÇ·ñµş·Å	¸ºÖØ	Ò©Æ·ÊôĞÔ1	ÊôĞÔ1ÊıÖµ	ÊôĞÔ1Ê±¼ä(ÓÎÏ·Ñ­»·Êı£©	Ò©Æ·ÊôĞÔ2	ÊôĞÔ2ÊıÖµ	ÊôĞÔ2Ê±¼ä	Ò©Æ·ÊôĞÔ3	ÊôĞÔ3ÊıÖµ	ÊôĞÔ3Ê±¼ä	Ò©Æ·ÊôĞÔ4	ÊôĞÔ4ÊıÖµ	ÊôĞÔ4Ê±¼ä	Ò©Æ·ÊôĞÔ5	ÊôĞÔ5ÊıÖµ	ÊôĞÔ5Ê±¼ä	Í­Ç®¼Û¸ñ	ÊÇ·ñÓĞÌØÊâÍ¼Æ¬	ÊÇ·ñÓĞÌØÊâĞÔ±ğ	ÊÇ·ñ¿ÉÒÔ¶ªÆú	ÊÇ·ñ¿ÉÒÔ½»»»	ÊÇ·ñ¿ÉÒÔ¶Ä²©	ÊÇ·ñ°ÚÌ¯	PKµôÂä±ê¼Ç	´æÔÚÊ±¼ä	ÊÇ·ñ¿ÉÂôÉÌµê	µØÍ¼±ê¼Ç
+#TiÓu Hång ®¬n	1	0	0	\spr\item\medecine\Ğ¡ºì.spr	38	1	1	#Sinh lùc + 100		100	1	100	1	153	10	100													0	0	0	1	1	1	1	0		0	0
+#Trung Hång ®¬n	1	1	0	\spr\item\medecine\ÖĞºì.spr	38	1	1	#Sinh lùc + 300		600	1	100	3	153	50	60													0	0	0	1	1	1	1	0		0	0
+#§¹i Hång ®¬n	1	2	0	\spr\item\medecine\´óºì.spr	38	1	1	#Sinh lùc + 1000		5000	1	100	5	153	150	70													0	0	0	1	1	1	1	0		0	0
+#TiÓu Hoµn ®¬n	1	3	0	\spr\item\medecine\Ğ¡À¶.spr	38	1	1	#Néi lùc + 100		100	1	100	1	154	10	100													0	0	0	1	1	1	1	0		0	0
+#Trung Hoµn ®¬n	1	4	0	\spr\item\medecine\ÖĞÀ¶.spr	38	1	1	#Néi lùc + 300		600	1	100	3	154	50	60													0	0	0	1	1	1	1	0		0	0
+#§¹i Hoµn ®¬n	1	5	0	\spr\item\medecine\´óÀ¶.spr	38	1	1	#Néi lùc + 1000		5000	1	100	5	154	150	70													0	0	0	1	1	1	1	0		0	0
+#S« C« La	1	6	0	\spr\item\other\ÇÉ¿ËÁ¦.spr	38	1	1	#T­îng tr­ng cho t×nh yªu, phôc håi c¶ sinh lùc vµ néi lùc		4	1	100	10	153	9999	10	154	9999	10										0	0	0	1	1	1	1	0		0	0
+#hång 1	1	7	0	\spr\item\medecine\Ğ¡ºì.spr	38	1	1	#Sinh lùc + 100		100	1	100	1	153	10	100													0	0	0	1	1	1	1	0		0	0
+#hång 2	1	8	0	\spr\item\medecine\Ğ¡ºì.spr	38	1	1	#Sinh lùc + 100		100	1	100	1	153	12	80													0	0	0	1	1	1	1	0		0	0
+#hång 3	1	9	0	\spr\item\medecine\Ğ¡ºì.spr	38	1	1	#Sinh lùc + 100		100	1	100	1	153	15	70													0	0	0	1	1	1	1	0		0	0
+#hång 4	1	10	0	\spr\item\medecine\Ğ¡ºì.spr	38	1	1	#Sinh lùc + 100		100	1	100	1	153	20	50													0	0	0	1	1	1	1	0		0	0
+#lam 1	1	11	0	\spr\item\medecine\Ğ¡À¶.spr	38	1	1	#Néi lùc + 100		100	1	100	1	154	10	100													0	0	0	1	1	1	1	0		0	0
+#lam 2	1	12	0	\spr\item\medecine\Ğ¡À¶.spr	38	1	1	#Néi lùc + 100		100	1	100	1	154	12	80													0	0	0	1	1	1	1	0		0	0
+#lam 3	1	13	0	\spr\item\medecine\Ğ¡À¶.spr	38	1	1	#Néi lùc + 100		100	1	100	1	154	15	60													0	0	0	1	1	1	1	0		0	0
+#lam 4	1	14	0	\spr\item\medecine\Ğ¡À¶.spr	38	1	1	#Néi lùc + 100		100	1	100	1	154	20	50													0	0	0	1	1	1	1	0		0	0
+#hång 5	1	15	0	\spr\item\medecine\Ğ¡ºì.spr	38	1	1	#Sinh lùc + 100		100	1	100	1	153	17	50													0	0	0	1	1	1	1	0		0	0
+#lam 5	1	16	0	\spr\item\medecine\Ğ¡À¶.spr	38	1	1	#Néi lùc + 100		100	1	100	1	154	17	50													0	0	0	1	1	1	1	0		0	0
+#BÊt Tö d­îc	1	17	0	\spr\item\medecine\´óºì_0.spr	38	1	1	#T¨ng 1000 Sinh lùc. <c=cyan>(khãa)		3000	1	100	5	153	150	70													0	0	0	0	0	0	0	2		0	0
+#Väng Duyªn ®¬n	1	18	0	\spr\item\medecine\´óÀ¶_0.spr	38	1	1	#T¨ng 1000 Néi lùc. <c=cyan>(khãa)		3000	1	100	5	154	150	70													0	0	0	0	0	0	0	2		0	0
+#Bæ T©m ®¬n	1	19	0	\spr\item\medecine\²¹ĞÄµ¤.spr	38	1	1	#T¨ng 500 Sinh lùc (ChØ sö dông ë Tiªn Ma giíi)		1500	1	100	5	153	100	50													0	0	0	1	1	1	1	0		0	1
+#Bæ T©m ®¬n (trung)	1	20	0	\spr\item\medecine\ÖĞ²¹ĞÄµ¤.spr	38	1	1	#T¨ng 1200 Sinh lùc (ChØ sö dông ë Tiªn Ma giíi)		6000	1	100	10	153	150	80													0	0	0	1	1	1	1	0		0	1
+#Bæ T©m ®¬n (®¹i)	1	21	0	\spr\item\medecine\´ó²¹ĞÄµ¤.spr	38	1	1	#T¨ng 3000 Sinh lùc (ChØ sö dông ë Tiªn Ma giíi)		20000	1	100	15	153	300	100													0	0	0	1	1	1	1	0		0	1
+#Håi Nguyªn ®¬n	1	22	0	\spr\item\medecine\»ØÔªµ¤.spr	38	1	1	#T¨ng 500 Néi lùc (ChØ sö dông ë Tiªn Ma giíi)		1500	1	100	5	154	100	50													0	0	0	1	1	1	1	0		0	1
+#Håi Nguyªn ®¬n (trung)	1	23	0	\spr\item\medecine\ÖĞ»ØÔªµ¤.spr	38	1	1	#T¨ng 1200 Néi lùc (ChØ sö dông ë Tiªn Ma giíi)		6000	1	100	10	154	150	80													0	0	0	1	1	1	1	0		0	1
+#Håi Nguyªn ®¬n (®¹i)	1	24	0	\spr\item\medecine\´ó»ØÔªµ¤.spr	38	1	1	#T¨ng 3000 Néi lùc (ChØ sö dông ë Tiªn Ma giíi)		20000	1	100	15	154	300	100													0	0	0	1	1	1	1	0		0	1
+#Bæ HuyÕt §¬n	1	25	0	\spr\item\¿ç·ş¹úÕ½\other\Õ½³¡´óºì.spr	38	1	1	#Linh d­îc cøu sinh n¬i sa tr­êng, mçi nöa gi©y håi phôc Sinh lùc 150 ®iÓm, tèi ®a bæ sung 4500 ®iÓm Sinh lùc.		100000	1	100	15	153	150	300													0	0	0	1	0	0	0	2		0	2
+#Bæ ThÇn §¬n	1	26	0	\spr\item\¿ç·ş¹úÕ½\other\Õ½³¡´óÀ¶.spr	38	1	1	#Linh d­îc cøu sinh n¬i sa tr­êng, mçi nöa gi©y håi phôc Néi lùc 150 ®iÓm, tèi ®a bæ sung 4500 ®iÓm Néi lùc.		100000	1	100	15	154	150	300													0	0	0	1	0	0	0	2		0	2
+#Tr©m H÷u Thanh Lé	1	27	0	\spr\item\¿ç·ş¹úÕ½\other\Õ½³¡±£ÓÓ.spr	38	1	1	#ThÇn d­îc trªn thÕ gian, mçi nöa gi©y t¨ng 200 ®iÓm, tèi ®a bæ sung 10000 ®iÓm Sinh lùc.		250000	1	100	15	153	200	500													0	0	0	1	0	0	0	2		0	2
+#Tinh V©n Ch©n Khİ	1	28	0	\spr\item\¿ç·ş¹úÕ½\other\Õ½³¡É½Ë®.spr	38	1	1	#ThÇn d­îc trªn thÕ gian, mçi nöa gi©y t¨ng 200 ®iÓm, tèi ®a bæ sung 10000 ®iÓm Néi lùc		250000	1	100	15	154	200	500													0	0	0	1	0	0	0	2		0	2

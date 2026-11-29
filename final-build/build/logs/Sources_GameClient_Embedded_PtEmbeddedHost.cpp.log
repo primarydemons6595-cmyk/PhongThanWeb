@@ -1,0 +1,5 @@
+In file included from /home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/GameClient/Embedded/PtEmbeddedHost.cpp:18:
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/GameServer/KSOServer.h:60:2: error: unknown type name 'ZBuffer'
+   60 |         ZBuffer *net_buffer;
+      |         ^
+1 error generated.

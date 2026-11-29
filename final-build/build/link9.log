@@ -1,0 +1,27 @@
+wasm-ld: warning: function signature mismatch: SetCurrentDirectoryA
+>>> defined as (i32) -> void in obj/Sources_Engine_Src_KScanDir.cpp.o
+>>> defined as (i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_throw
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_throw
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: std::logic_error::logic_error(char const*)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: typeinfo for iCoreShell
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::push_back(char)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::push_back(char)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__init_copy_ctor_external(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::push_back(char)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__assign_external(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::append(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::append(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::append(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__init_copy_ctor_external(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__assign_external(char const*)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__assign_external(char const*)
+wasm-ld: error: obj/Sources_Core_Src_KItem.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__init_copy_ctor_external(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KProtocolProcess.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::resize(unsigned long, char)
+wasm-ld: error: obj/Sources_Core_Src_KProtocolProcess.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>& std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__assign_no_alias<false>(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_KProtocolProcess.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>& std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__assign_no_alias<true>(char const*, unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_ScriptFuns.cpp.o: undefined symbol: std::__2::basic_string<char, std::__2::char_traits<char>, std::__2::allocator<char>>::__init_copy_ctor_external(char const*, unsigned long)
+wasm-ld: error: too many errors emitted, stopping now (use -error-limit=0 to see all errors)
+emcc: warning: link failed with undefined C++ symbols. Try linking with 'em++' or passing '-sDEFAULT_TO_CXX'
+emcc: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_pf9x1okn.rsp.utf-8' failed (returned 1)

@@ -1,0 +1,1 @@
+KGifFile.h

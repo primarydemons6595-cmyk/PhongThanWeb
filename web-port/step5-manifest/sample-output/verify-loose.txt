@@ -1,0 +1,3 @@
+manifest       : sample-output/game-manifest.json (92666 muc)
+cay du lieu    : /home/hatch/workspace/phong-than-offline/src/PhongThan-main/PhongThanRuntime-Loose/Client (92666 muc mong doi)
+KET QUA: KHOP HOAN TOAN — 92666/92666 muc dung (size + version).

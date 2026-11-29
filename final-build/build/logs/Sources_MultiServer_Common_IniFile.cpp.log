@@ -1,0 +1,35 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IniFile.cpp:59:2: error: use of undeclared identifier 'wsprintf'; did you mean 'vsprintf'?
+   59 |         wsprintf( szStrOut, "%d", nValue );
+      |         ^~~~~~~~
+      |         vsprintf
+/home/hatch/workspace/tools/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h:126:5: note: 'vsprintf' declared here
+  126 | int vsprintf(char *__restrict, const char *__restrict, __isoc_va_list);
+      |     ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IniFile.cpp:59:28: error: cannot initialize a parameter of type '__isoc_va_list' (aka 'void *') with an lvalue of type 'int'
+   59 |         wsprintf( szStrOut, "%d", nValue );
+      |                                   ^~~~~~
+/home/hatch/workspace/tools/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h:126:70: note: passing argument to parameter here
+  126 | int vsprintf(char *__restrict, const char *__restrict, __isoc_va_list);
+      |                                                                      ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IniFile.cpp:61:11: error: no member named 'WritePrivateProfileString' in the global namespace; did you mean 'GetPrivateProfileStringA'?
+   61 |         return ::WritePrivateProfileString( lpSectionName, lpKeyName, szStrOut, m_szFileName );
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~
+      |                  GetPrivateProfileStringA
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:222:15: note: 'GetPrivateProfileStringA' declared here
+  222 | unsigned long GetPrivateProfileStringA(const char *app, const char *key, const char *def, char *out, unsigned long size, const char *file);
+      |               ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IniFile.cpp:61:87: error: too few arguments to function call, expected 6, have 4
+   61 |         return ::WritePrivateProfileString( lpSectionName, lpKeyName, szStrOut, m_szFileName );
+      |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~                                                   ^
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:222:15: note: 'GetPrivateProfileStringA' declared here
+  222 | unsigned long GetPrivateProfileStringA(const char *app, const char *key, const char *def, char *out, unsigned long size, const char *file);
+      |               ^                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/IniFile.cpp:83:2: error: use of undeclared identifier 'wsprintf'; did you mean 'vsprintf'?
+   83 |         wsprintf( szStrOut, "%8.8X", dwValue );
+      |         ^~~~~~~~
+      |         vsprintf
+/home/hatch/workspace/tools/emsdk/upstream/emscripten/cache/sysroot/include/stdio.h:126:5: note: 'vsprintf' declared here
+  126 | int vsprintf(char *__restrict, const char *__restrict, __isoc_va_list);
+      |     ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+6 errors generated.

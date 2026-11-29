@@ -1,0 +1,23 @@
+wasm-ld: error: obj/Sources_Core_Src_CoreDrawGameObj.cpp.o: undefined symbol: GetTickCount
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: GetTickCount
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: operator delete(void*)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: operator delete(void*)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: operator delete(void*)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: operator delete(void*)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: lstrcpyn
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: lstrcpyn
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: lstrcpyn
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: GetTickCount
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_acquire
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_release
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_acquire
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_release
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: operator delete(void*)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: operator new(unsigned long)
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_acquire
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_release
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_acquire
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: __cxa_guard_release
+wasm-ld: error: too many errors emitted, stopping now (use -error-limit=0 to see all errors)
+emcc: warning: link failed with undefined C++ symbols. Try linking with 'em++' or passing '-sDEFAULT_TO_CXX'
+emcc: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_urbagh1r.rsp.utf-8' failed (returned 1)

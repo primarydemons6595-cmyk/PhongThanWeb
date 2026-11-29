@@ -1,0 +1,4 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Exception.cpp:32:64: error: use of undeclared identifier 'MB_ICONSTOP'
+   32 |         ::MessageBox( hWnd, GetMessage().c_str(), GetWhere().c_str(), MB_ICONSTOP );
+      |                                                                       ^~~~~~~~~~~
+1 error generated.

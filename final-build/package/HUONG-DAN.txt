@@ -1,0 +1,39 @@
+PHONG THAN - BAN WEB (TEST) — HUONG DAN
+========================================
+
+GOI NAY LA GI
+- Ban client Phong Than (source C++ goc) da duoc bien dich sang WebAssembly,
+  chay trong trinh duyet. Server game GIU NGUYEN (khong dung vao cluster).
+- Trang web noi toi server qua mot relay WebSocket->TCP nam trong server.js.
+
+CACH CHAY ( tren may Windows cua anh )
+1. Cai Node.js LTS (neu chua co): https://nodejs.org
+2. Giai nen goi nay ra mot thu muc.
+3. Chay file CHAY-BAN-WEB.bat  -> trinh duyet tu mo http://127.0.0.1:8931/client.html
+   (hoac tu chay: node server.js  roi mo dia chi tren)
+4. Lan tai dau tien se nap du lieu khoang 1-3 phut (tien nap ~7.900 file cau
+   hinh/script/art dang nhap). Cac lan sau nhanh hon nho cache trinh duyet o muc do.
+
+DANG NHAP
+- [DINH CHINH 2026-11-29, ap dung trong goi ban giao nay] serverlist.ini
+  tro ve 127.0.0.1 (server game LOCAL chay tren may cua anh), cong 5622/6666.
+  Relay trong server.js CHI cho phep dich 127.0.0.1. Hai dia chi
+  160.30.200.169 va 125.253.114.252 la server cua NGUOI KHAC, da go khoi
+  whitelist va serverlist — muon doi dich thi sua RELAY_WHITELIST trong
+  server.js va data/serverlist.ini.
+- Dung tai khoan game binh thuong cua anh tren server do de dang nhap.
+
+GIOI HAN DA BIET (ban test dau)
+- Moi toi duoc man hinh dang nhap (da kiem chung: ve dung mau, go chu/click
+  duoc, gateway ket noi thanh cong toi Bishop). Chua kiem chung het luong
+  vao game (chon nhan vat -> vao the gioi) trong ban web.
+- Chua co am thanh (DirectSound dang la stub im lang).
+- Mot so file ten chua ky tu GBK chua nap duoc; 88 file .spr trong update.pak
+  (nen flag 17) chua trich duoc — chi anh huong khi vao the gioi, khong chan
+  dang nhap.
+- Tren may cham, khung hinh co the giat o man hinh dang nhap; may binh thuong
+  chay muot hon ban kiem chung tren may ao nay.
+
+NEU LOI
+- Mo trang kem ?debug de xem log trong trang, hoac xem cua so server (server.js
+  ghi lai cac ket noi relay va file 404).

@@ -1,0 +1,26 @@
+wasm-ld: warning: function signature mismatch: SetCurrentDirectoryA
+>>> defined as (i32) -> void in obj/Sources_Engine_Src_KScanDir.cpp.o
+>>> defined as (i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: error: obj/Sources_Core_Src_CoreShell.cpp.o: undefined symbol: typeinfo for iCoreShell
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IDirectDrawSurface::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IDirectDrawSurface::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IDirectDrawSurface::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IsBadReadPtr(void const*, unsigned int)
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IsBadReadPtr(void const*, unsigned int)
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IsBadReadPtr(void const*, unsigned int)
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDraw::RestoreDisplayMode()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawSurface::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawSurface::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawClipper::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDraw::Release()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDraw::CreateSurface(_DDSURFACEDESC*, IDirectDrawSurface**, void*)
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawSurface::IsLost()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawSurface::Restore()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawSurface::IsLost()
+wasm-ld: error: obj/Sources_Engine_Src_KDDraw.cpp.o: undefined symbol: IDirectDrawSurface::Restore()
+wasm-ld: error: obj/Sources_Engine_Src_KDebug.cpp.o: undefined symbol: FindWindowA
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: too many errors emitted, stopping now (use -error-limit=0 to see all errors)
+em++: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_upgsxxli.rsp.utf-8' failed (returned 1)

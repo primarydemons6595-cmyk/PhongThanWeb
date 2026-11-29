@@ -1,0 +1,8 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/MultiServer/Common/Mutex.cpp:18:20: error: no member named 'CreateMutex' in the global namespace; did you mean 'CreateMutexA'?
+   18 |         HANDLE hMutex = ::CreateMutex( lpMutexAttributes, bInitialOwner, lpName );
+      |                           ^~~~~~~~~~~
+      |                           CreateMutexA
+/home/hatch/workspace/phong-than-offline/web-port/final-build/stubs/ptweb_compat.h:733:15: note: 'CreateMutexA' declared here
+  733 | unsigned long CreateMutexA(void *attr, int initial, const char *name);
+      |               ^
+1 error generated.

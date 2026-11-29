@@ -1,0 +1,6 @@
+国战地形编号	MusicFile1	Volume1	StartTime1	EndTime1	CycleRandom1	MusicFile2	Volume2	StartTime2	EndTime2	CycleRandom2	MusicFile3	Volume3	StartTime3	EndTime3	CycleRandom3	MusicFile4	Volume4	StartTime4	EndTime4	CycleRandom4
+0	\Music\02.mp3	93	0	155519																
+1	\Music\03.mp3	93	0	155519																
+2	\Music\04.mp3	93	0	155519																
+3	\Music\05.mp3	93	0	155519																
+4	\Music\06.mp3	93	0	155519																

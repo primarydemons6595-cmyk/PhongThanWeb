@@ -1,0 +1,9 @@
+root           : /home/hatch/workspace/phong-than-offline/src/PhongThan-main/PhongThanRuntime-Loose/Client
+manifest       : sample-output/game-manifest.json
+so muc (entries): 92666  (file: 89203, thu muc: 3463)
+tong dung luong: 5235538435 byte (5235.5 MB)
+dung luong manifest: 5795268 byte (5.80 MB)
+bi loai (exclude): 53 file, 0 thu muc
+ten khong UTF-8 (da thay U+FFFD): 0
+loi doc stat   : 0
+thoi gian chay : 2.14 s

@@ -1,0 +1,1 @@
+/home/hatch/workspace/phong-than-offline/web-port/final-build/build-src/Sources/Core/Src/KWeatherMgr.h

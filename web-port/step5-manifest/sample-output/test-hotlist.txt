@@ -1,0 +1,14 @@
+ok   1 trang tron
+ok   giua trang
+ok   bac 2 trang
+ok   length 0
+ok   offset trang 6, dai 50000
+ok   gop lien tuc
+ok   rong
+ok   trung lap + lon xon
+ok   hotlist tu log mau
+ok   stats lines
+ok   stats extended
+ok   stats bad
+
+ALL TESTS PASSED

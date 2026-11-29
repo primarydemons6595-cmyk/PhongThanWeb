@@ -1,0 +1,36 @@
+id	name	icon	desc	tips	type	illum_condition	illum_node_count	pre_nodes	illume_consume_energy	illume_consume_coin	illume_consume_item	illume_consume_item_count	illume_consume_name	position_x	position_y	base_attributes_id	base_attributes_value	rare_attribute_id	rare_attribute_value	rare_attribute_consume	rare_attribute_consume_count	channel_attribute_value	channel_consume_material_kind	channel_consume_material_count	attachAttriId	power	rare_power
+Î¨Ò»id	½ÚµãÃû×Ö	½ÚµãÍ¼±ê	½ÚµãÃèÊö	½ÚµãÌáÊ¾	½ÚµãÀàĞÍ£º1ÆÕÍ¨½Úµã  2Ï¡ÓĞ½Úµã  3°²×°½Úµã  4Í¨µÀ½Úµã	µãÁÁÌõ¼ş£º1µãÁÁÇ°ÖÃ½Úµã  2Í³¼Æµ±Ç°ÆäËûµãÁÁµÄ½ÚµãÊı	µãÁÁ¸öÊı	Ç°ÖÃ½ÚµãÌõ¼ş	µãÁÁÏûºÄ·âÉñÖ®ÊéÄÜÁ¿	µãÁÁÏûºÄ·âÉñ±Ò	µãÁÁÏûºÄµÀ¾ß	µãÁÁÏûºÄµÀ¾ßÊıÁ¿	µãÁÁÏûºÄµÀ¾ßÃû³Æ	×óÏÂ½ÇÎªÔ­µã:x	×óÏÂ½ÇÎªÔ­µã:y	»ù´¡ÊôĞÔ£ºÊôĞÔ1,ÊôĞÔ2£¨¶à¸öÊôĞÔÖ®¼äÓÃ¶ººÅ·Ö¸ô£©	»ù´¡ÊôĞÔ£ºÊôĞÔÖµ1£¬ÊôĞÔÖµ2£¨¶à¸öÊôĞÔÖµÖ®¼äÓÃ¶ººÅ·Ö¸ô£©	Ï¡ÓĞÊôĞÔ£ºÊôĞÔ1£¬ÊôĞÔ2£¨¶à¸öÊôĞÔÖ®¼äÓÃ¶ººÅ·Ö¸ô£©	Ï¡ÓĞÊôĞÔ£ºÊôĞÔÖµ1£¬ÊôĞÔÖµ2£¨¶à¸öÊôĞÔÖ®¼äÓÃ¶ººÅ·Ö¸ô£©	¼¤»îÏ¡ÓĞÊôĞÔÏûºÄ²ÄÁÏÀàĞÍ£ºÊôĞÔ1ÏûºÄ,ÊôĞÔ2ÏûºÄ£¨¶à¸öÊôĞÔÖ®¼äÓÃ¶ººÅ·Ö¸ô£©	¼¤»îÏ¡ÓĞÊôĞÔÏûºÄ²ÄÁÏÊıÁ¿£ºÊôĞÔ1ÏûºÄ,ÊôĞÔ2ÏûºÄ£¨¶à¸öÊôĞÔÖ®¼äÓÃ¶ººÅ·Ö¸ô£©	Í¨µÀÊôĞÔ£ºÊôĞÔÖµ1	Í¨µÀ½Úµã¼¤»îÏûºÄµÄ²ÄÁÏÀàĞÍ£¨gdpl£ºgdpl£©	Í¨µÀ½Úµã¼¤»îÏûºÄµÄ²ÄÁÏÊıÁ¿	°²×°½Úµã¸½¼ÓÊôĞÔid	µãÁÁ¹¦Á¦	Ï¡ÓĞ¹¦Á¦
+1	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1				14000	4000000		1		0	0	85	50									20	
+2	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1				14000	4000000		1		2	0	295	1									20	
+3	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1				14000	4000000		1		6	0	300	1									20	
+4	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		1	14000	4000000		1		0	1	85	50									20	
+5	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		2	14000	4000000		1		2	1	295	1									20	
+6	# Ch÷ HuyÒn DiÖu	\spr\ui4\fsbook\rare_node_green.spr		# Sau khi kİch ho¹t sÏ nhËn thuéc tİnh c¬ b¶n, cã thÓ kİch ho¹t thªm c¸c thuéc tİnh ®Æc biÖt	2	3		5	14000	12000000		1		3	1	300	1	344	10	3,100,0,0	150					20	100
+7	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		8	14000	4000000		1		5	1	85	50									20	
+8	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		3	14000	4000000		1		6	1	295	1									20	
+9	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		4	14000	4000000		1		0	2	300	1									20	
+10	# Ch÷ HuyÒn DiÖu	\spr\ui4\fsbook\rare_node_blue.spr		# Sau khi kİch ho¹t sÏ nhËn thuéc tİnh c¬ b¶n, cã thÓ kİch ho¹t thªm c¸c thuéc tİnh ®Æc biÖt	2	3		9,11	14000	12000000		1		1	2	85	50	85	500	3,100,0,0	150					20	100
+11	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		5	14000	4000000		1		2	2	295	1									20	
+12	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		6	14000	4000000		1		3	2	300	1									20	
+13	# Ch÷ HuyÒn DiÖu	\spr\ui4\fsbook\rare_node_blue.spr		# Sau khi kİch ho¹t sÏ nhËn thuéc tİnh c¬ b¶n, cã thÓ kİch ho¹t thªm c¸c thuéc tİnh ®Æc biÖt	2	3		14	14000	12000000		1		4	2	85	50	342	7	3,100,0,0	150					20	100
+14	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		7	14000	4000000		1		5	2	295	1									20	
+15	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		14	14000	4000000		1		6	2	300	1									20	
+16	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		10	14000	4000000		1		1	3	85	50									20	
+17	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		18	14000	4000000		1		2	3	295	1									20	
+18	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		12	14000	4000000		1		3	3	300	1									20	
+19	# Ch÷ H­ V«			# Sau khi kİch ho¹t, cã thÓ l¾p "Chó Ên", tïy thuéc vµo phÈm chÊt "Chó Ên" ®Ó kİch ho¹t tõ 1 ®Õn 4 thuéc tİnh phô	3	3		14	42000	40000000		3		5	3										203	0	
+20	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		21	14000	4000000		1		0	4	85	50									20	
+21	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_pink.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		16	14000	4000000		1		1	4	295	1									20	
+22	# Ch÷ H­ V«			# Sau khi kİch ho¹t, cã thÓ l¾p "Chó Ên", tïy thuéc vµo phÈm chÊt "Chó Ên" ®Ó kİch ho¹t tõ 1 ®Õn 4 thuéc tİnh phô	3	3		17	42000	40000000		3		2	4										203	0	
+23	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		24	14000	4000000		1		4	4	300	1									20	
+24	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		19	14000	4000000		1		5	4	85	50									20	
+25	# Ch÷ HuyÒn DiÖu	\spr\ui4\fsbook\rare_node_pink.spr		# Sau khi kİch ho¹t sÏ nhËn thuéc tİnh c¬ b¶n, cã thÓ kİch ho¹t thªm c¸c thuéc tİnh ®Æc biÖt	2	3		24	14000	12000000		1		6	4	295	1	113	10	3,100,0,0	150					20	100
+26	# Ch÷ H­ V«			# Sau khi kİch ho¹t, cã thÓ l¾p "Chó Ên", tïy thuéc vµo phÈm chÊt "Chó Ên" ®Ó kİch ho¹t tõ 1 ®Õn 4 thuéc tİnh phô	3	3		21	42000	40000000		3		1	5										203	0	
+27	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		26	14000	4000000		1		2	5	300	1									20	
+28	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		23	14000	4000000		1		3	5	85	50									20	
+29	# Ch÷ HuyÒn DiÖu	\spr\ui4\fsbook\rare_node_pink.spr		# Sau khi kİch ho¹t sÏ nhËn thuéc tİnh c¬ b¶n, cã thÓ kİch ho¹t thªm c¸c thuéc tİnh ®Æc biÖt	2	3		28	14000	12000000		1		4	5	295	1	126	7	3,100,0,0	150					20	100
+30	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		24	14000	4000000		1		5	5	300	1									20	
+31	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		26	14000	4000000		1		1	6	85	50									20	
+32	# Ch÷ HuyÒn DiÖu	\spr\ui4\fsbook\rare_node_pink.spr		# Sau khi kİch ho¹t sÏ nhËn thuéc tİnh c¬ b¶n, cã thÓ kİch ho¹t thªm c¸c thuéc tİnh ®Æc biÖt	2	3		31,33	14000	12000000		1		3	6	295	1	340	10	3,100,0,0	150					20	100
+33	# Ch÷ ThiÓn DŞch	\spr\ui4\fsbook\normal_node_green.spr		# Khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n	1	3		30	14000	4000000		1		5	6	300	1									20	
+34	# Phong ThÇn ThÇn Xu			# Sau khi kİch ho¹t, nhËn thuéc tİnh c¬ b¶n, cã thÓ më Phong ThÇn Chi Th­ trang tiÕp theo	4	3		32	72000	150000000		5		3	7	182,333	10,3						3,1784,0,0	10		40	

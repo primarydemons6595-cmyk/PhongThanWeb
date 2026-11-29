@@ -1,0 +1,26 @@
+wasm-ld: warning: function signature mismatch: SetCurrentDirectoryA
+>>> defined as (i32) -> void in obj/Sources_Engine_Src_KScanDir.cpp.o
+>>> defined as (i32) -> i32 in obj/ptweb_compat.cpp.o
+
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IsBadReadPtr(void const*, unsigned int)
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IsBadReadPtr(void const*, unsigned int)
+wasm-ld: error: obj/Sources_Engine_Src_KCanvas.cpp.o: undefined symbol: IsBadReadPtr(void const*, unsigned int)
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KLuaScript.cpp.o: undefined symbol: lua_outerrmsg
+wasm-ld: error: obj/Sources_Engine_Src_KMp3Music.cpp.o: undefined symbol: mp3_decode_head
+wasm-ld: error: obj/Sources_Engine_Src_KMp3Music.cpp.o: undefined symbol: mp3_decode_init
+wasm-ld: error: obj/Sources_Engine_Src_KMp3Music.cpp.o: undefined symbol: mp3_decode_info
+wasm-ld: error: obj/Sources_Engine_Src_KMp3Music.cpp.o: undefined symbol: mp3_decode_frame
+wasm-ld: error: obj/Sources_Engine_Src_KPakFile.cpp.o: undefined symbol: jpeg_decode_init
+wasm-ld: error: obj/Sources_Engine_Src_KPakFile.cpp.o: undefined symbol: jpeg_decode_info
+wasm-ld: error: obj/Sources_Engine_Src_KPakFile.cpp.o: undefined symbol: jpeg_decode_data
+wasm-ld: error: too many errors emitted, stopping now (use -error-limit=0 to see all errors)
+em++: error: '/home/hatch/workspace/tools/emsdk/upstream/bin/wasm-ld @/tmp/emscripten_fntmbm8o.rsp.utf-8' failed (returned 1)

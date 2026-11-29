@@ -1,0 +1,38 @@
+--- files mentioning DirectSound ---
+Engine/Src/KWin32.h
+Engine/Src/KWavSound.h
+Engine/Src/KWavSound.cpp
+Engine/Src/KMusic.h
+Engine/Src/KMusic.cpp
+Core/Src/KCore.cpp
+Engine/Src/KEngine.cpp
+Engine/Src/KDSound.h
+Engine/Src/KDSound.cpp
+Engine/Src/KDError.cpp
+GameClient/PhongThanClient.h
+GameClient/PhongThanClient.cpp
+--- sound classes ---
+KDSound.cpp
+KDSound.h
+KMp3Music.cpp
+KMp3Music.h
+KMp4Audio.cpp
+KMp4Audio.h
+KMpgMusic.cpp
+KMpgMusic.h
+KMusic.cpp
+KMusic.h
+KSoundCache.cpp
+KSoundCache.h
+KWavMusic.cpp
+KWavMusic.h
+KWavSound.cpp
+KWavSound.dsp
+KWavSound.h
+KMapMusic.cpp
+KMapMusic.h
+--- KWin32 step4 dsound stub ---
+267:typedef struct IDirectSound IDirectSound;
+268:typedef IDirectSound* LPDIRECTSOUND;
+269:typedef struct IDirectSoundBuffer IDirectSoundBuffer;
+270:typedef IDirectSoundBuffer* LPDIRECTSOUNDBUFFER;

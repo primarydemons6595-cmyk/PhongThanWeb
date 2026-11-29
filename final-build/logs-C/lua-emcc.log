@@ -1,0 +1,134 @@
+In file included from ./LuaExtend.c:9:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./baselib/lauxlib.c:17:
+./baselib/../lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./baselib/lbaselib.c:14:
+./baselib/../lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./baselib/ldblib.c:12:
+./baselib/../lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./baselib/liolib.c:14:
+./baselib/../lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./baselib/lmathlib.c:11:
+./baselib/../lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./baselib/lstrlib.c:14:
+./baselib/../lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lapi.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lcode.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./ldebug.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./ldo.c:11:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+./ldo.c:392:10: warning: format string is not a string literal (potentially insecure) [-Wformat-security]
+  392 |                 printf(szStr);
+      |                        ^~~~~
+./ldo.c:392:10: note: treat the string as an argument to avoid this
+  392 |                 printf(szStr);
+      |                        ^
+      |                        "%s", 
+2 warnings generated.
+In file included from ./lfunc.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lgc.c:7:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./llex.c:12:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lmem.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lobject.c:13:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lparser.c:11:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lstate.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lstring.c:10:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./ltable.c:21:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./ltm.c:11:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lundump.c:10:
+In file included from ./lfunc.h:11:
+In file included from ./lobject.h:12:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lvm.c:12:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ./lzio.c:12:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.
+In file included from ltests.c:14:
+./lua.h:42:9: warning: Default extern [-W#pragma-messages]
+   42 | #pragma message("Default extern")
+      |         ^
+1 warning generated.

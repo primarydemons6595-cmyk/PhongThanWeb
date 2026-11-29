@@ -1,0 +1,5 @@
+¿Æ¼¼µÈ¼¶	Í¼±ê	ÌáÊ¾ĞÅÏ¢
+1	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\40.spr	#CËn tr×nh chiÕn xa ®· th¨ng cÊp (c«ng kİch vËt lı)
+2	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\41.spr	#CËn tr×nh chiÕn xa ®· th¨ng cÊp (c«ng kİch trung cÊp)
+3	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\42.spr	#CËn tr×nh chiÕn xa ®· th¨ng cÊp (c«ng kİch cao cÊp)
+4	\Spr\Ui4\¿Æ¼¼Ê÷Í¼±ê\43.spr	#CËn tr×nh chiÕn xa ®· th¨ng cÊp (c«ng kİch tèi ®a)

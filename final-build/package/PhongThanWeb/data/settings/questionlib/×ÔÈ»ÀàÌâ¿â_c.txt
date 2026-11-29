@@ -1,0 +1,507 @@
+ÐòºÅ	Ñ¡Ïî¸öÊý	ÌâÄ¿	Ñ¡Ïî1	Ñ¡Ïî2	Ñ¡Ïî3	Ñ¡Ïî4	Ñ¡Ïî5	Ñ¡Ïî6	´ð°¸ÐòºÅ
+1	4	#B­ím ph¸t hiÖn ra ®­îc mïi h­¬ng nhê vµo ®©u?	0	0	0	0	0	0	0
+2	4	#Hång Méc ®­îc xem lµ thÇn méc, nh÷ng kh¸i niÖm nµo d­íi ®©y kh«ng ®óng?	0	0	0	0	0	0	0
+3	4	#Ho¹t hãa th¹ch Ng©n h¹nh cßn gäi lµ C«ng tö thô bëi chóng cã nh÷ng ®Æc ®iÓm sau ®©y:	0	0	0	0	0	0	0
+4	4	#Mét lo¹i cá dÞa th­êng mäc chung víi lóa, cã thÓ lµm thuèc. §ã lµ:	0	0	0	0	0	0	0
+5	4	#§á lße loÑt th­êng ®Ó chØ nh÷ng vËt nµo d­íi ®©y?	0	0	0	0	0	0	0
+6	4	# Thñy hå l« th­êng ®Ó chØ loµi nµo d­íi ®©y:	0	0	0	0	0	0	0
+7	4	#Tø qu©n tö dïng ®Ó chØ:	0	0	0	0	0	0	0
+8	4	#Sinh tån vµ ph¸t triÓn liªn quan ®Õn ngµnh nµo d­íi ®©y?	0	0	0	0	0	0	0
+9	4	#T­¬ng nho dÜ muéi c©u nãi nµy dïng ®Ó chØ hµnh ®éng gióp ®ì nhau khi khã kh¨n, nghÜa gèc ban ®Çu cña nã lµ ®Ó chØ:	0	0	0	0	0	0	0
+10	4	#N¨m 1934 n­íc Mü bÞ mét trËn thiªn tai tµn ph¸, ®ã lµ:	0	0	0	0	0	0	0
+11	4	#AIDS lµ mét lo¹i:	0	0	0	0	0	0	0
+12	4	#DNA tªn tiÕng Hoa gäi lµ:	0	0	0	0	0	0	0
+13	4	#DNA chñ yÕu tån t¹i ë:	0	0	0	0	0	0	0
+14	4	#Virus SARS cã d¹ng:	0	0	0	0	0	0	0
+15	4	#Con ®­êng l©y nhiÔm HIV th«ng qua:	0	0	0	0	0	0	0
+16	4	#HIV cßn gäi lµ héi chøng suy gi¶m miÔn dÞch m¾c ph¶i, viÕt t¾t cña ch÷ tiÕng anh:	0	0	0	0	0	0	0
+17	4	#HuyÖt nµo d­íi ®©y kh«ng thÓ lµm gi¶m say tµu xe:	0	0	0	0	0	0	0
+18	4	#Thêi ®iÓm ®Ó nhç r¨ng tèt nhÊt lµ:	0	0	0	0	0	0	0
+19	4	#C¸ heo dùa vµo ph­¬ng thøc nµo ®Ó ph©n biÖt vËt thÓ#¿	0	0	0	0	0	0	0
+20	4	#C¸ heo tr¾ng Ýt xuÊt hiÖn ë vïng biÓn cña n­íc:	0	0	0	0	0	0	0
+21	4	#C¸ heo tr¾ng thuéc ®éng vËt nµo?	0	0	0	0	0	0	0
+22	4	#GÊu tr¾ng sinh tr­ëng ë ®©u?	0	0	0	0	0	0	0
+23	4	#Ng­êi da tr¾ng th­êng cã mµu m¾t xanh bëi v×:	0	0	0	0	0	0	0
+24	4	#Hoa loa kÌn tr­îng tr­ng cho:	0	0	0	0	0	0	0
+25	4	#Hoa b¸ch hîp kÕt hîp víi ng©n h¹nh cã t¸c dông:	0	0	0	0	0	0	0
+26	4	#B¸ch héi huyÖt ë:	0	0	0	0	0	0	0
+27	4	#Vua cña loµi hoa lµ:	0	0	0	0	0	0	0
+28	4	#§­îc x­ng ho¹t hãa th¹ch lµ:	0	0	0	0	0	0	0
+29	4	#§­îc gäi thùc vËt ho¹t hãa th¹ch lµ:	0	0	0	0	0	0	0
+30	4	#Lo¹i thùc vËt nµo d­íi ®©y ®­îc xem lµ vua cña c¸c loµi vËt?	0	0	0	0	0	0	0
+31	4	#Loµi c¸ nµo d­íi ®©y ®­îc xem lµ anh hóng qu¸n qu©n thî lÆn?	0	0	0	0	0	0	0
+32	4	#Vua cña c¸c loµi c©y lµ:	0	0	0	0	0	0	0
+33	4	#Loµi ®éng vËt ®­îc xem lµ dµn nh¹c d­íi n­íc, ®ã lµ:	0	0	0	0	0	0	0
+34	4	#D¬i cã thÓ ®Þnh vÞ vµo ban ®ªm lµ nhê:	0	0	0	0	0	0	0
+35	4	#Tim cña ®éng vËt cã vï n»m ë:	0	0	0	0	0	0	0
+36	4	#D©y thÇn kinh ®iÒu khiÓn nh·n cÇu gåm:	0	0	0	0	0	0	0
+37	4	#§Ëu t»m cßn cã tªn gäi kh¸c lµ:	0	0	0	0	0	0	0
+38	4	#D©u t©y lo¹i thùc vËt th©n:	0	0	0	0	0	0	0
+39	4	#Hoa cña c©y d©y t©y th­êng cã mµu:	0	0	0	0	0	0	0
+40	4	#Loµi c¸ ®Î nhiÒu trøng nhÊt lµ:	0	0	0	0	0	0	0
+41	4	#Cæ cña H­u cao cæ cã mÊy ®èt?	0	0	0	0	0	0	0
+42	4	#Cæ cña h­u dµi, cæ cña nhiÕm ng¾n lµ bëi v×:	0	0	0	0	0	0	0
+43	4	#§Ó ph©n biÖt nÊm vµ vi khuÈn dùa vµo:	0	0	0	0	0	0	0
+44	4	#H¹t cã thÓ gieo trång mäc thµnh c©y:	0	0	0	0	0	0	0
+45	4	#TrÇn b× ®­îc lµm tõ vá cña tr¸i c©y nµo?	0	0	0	0	0	0	0
+46	4	#Mét ng­êi lín trung b×nh mçi ngµy cÇn bao nhiªu kh«ng khÝ?	0	0	0	0	0	0	0
+47	4	# Tãc cña mét ng­êi tr­ëng thµnh kho¶ng bao nhiªu sîi?	0	0	0	0	0	0	0
+48	4	#Mét ng­êi lín mét lóc cã thÓ uèng bao nhiªu n­íc?	0	0	0	0	0	0	0
+49	4	#Hµm r¨ng cña ng­êi tr­ëng thµnh cã tÊt c¶ bao nhiªu c¸i?	0	0	0	0	0	0	0
+50	4	#Tªn tiÕng anh viÕt t¾t cña mét lo¹i bÖnh xuÊt hiÖn c¸ch ®©y kh«ng l©u	0	0	0	0	0	0	0
+51	4	#D¹ dµy cña mét ng­êi tr­ëng thµnh khi nhÞn ®ãi vµ ¨n no t¨ng lªn bao nhiªu lÇn?	0	0	0	0	0	0	0
+52	4	#Qu¶ nµo d­íi ®©y ¨n xong uèng n­íc l· dÔ bÞ ®au bông?	0	0	0	0	0	0	0
+53	4	#Nguyªn nh©n th­êng hay ®á mÆt lµ g×?	0	0	0	0	0	0	0
+54	4	#Ngoµi c¸ voi ra cßn ®éng vËt nµo to lín d­íi n­íc n÷a kh«ng?	0	0	0	0	0	0	0
+55	4	#Theo truyÒn thuyÕt, h×nh d¸ng ban ®Çu cña ph­îng hoµng lµ:	0	0	0	0	0	0	0
+56	4	#Theo truyÒn thuyÕt Hµm xa x¹ ¶nh lµ:	0	0	0	0	0	0	0
+57	4	#KÑo hå l« ®­îc lµm tõ nguyªn liÖu:	0	0	0	0	0	0	0
+58	4	#Mïa xu©n còng lµ mïa sinh s¶n cña:	0	0	0	0	0	0	0
+59	4	#Loµi ®éng vËt nµo d­íi ®©y ®­îc xem lµ to lín, dòng m·nh nhÊt?	0	0	0	0	0	0	0
+60	4	#Loµi ®éng vËt nµo d­íi ®©y dïng tiÕng kªu ®Ó quyÕn rñ b¹n t×nh?	0	0	0	0	0	0	0
+61	4	#C¸ voi #ã##H­¬ng K×nh###ó#¸#####ÄH­¬ng #####º	0	0	0	0	0	0	0
+62	4	#Dùa vµo ®©u ®Ó biÕt ®­îc tuæi cña ngùa?	0	0	0	0	0	0	0
+63	4	#ë ®é cao, bé phËn h« hÊp nµo cña con ng­êi cÇn thay ®æi?	0	0	0	0	0	0	0
+64	4	#YÕu tè m«i tr­êng nµo lµm cho khoai lang gi¶m tinh bét?	0	0	0	0	0	0	0
+65	4	#ë nhiÖt ®é nµo khoai t©y dÔ nÈy mÇm?	0	0	0	0	0	0	0
+66	4	#Trõ nh÷ng tr­êng hîp ngo¹i lÖ, tim cña ng­êi n»m ë ®©u?	0	0	0	0	0	0	0
+67	4	#TÇng « z«n gióp ng¨n:	0	0	0	0	0	0	0
+68	4	#Tuæi thä cña voi lµ bao nhiªu?	0	0	0	0	0	0	0
+69	4	#R¨ng cña voi b×nh th­êng mçi n¨m dµi bao nhiªu cm?	0	0	0	0	0	0	0
+70	4	#Mçi phót voi hÝt thë mÊy lÇn?	0	0	0	0	0	0	0
+71	4	#GÊu tróc con míi sinh nÆng bao nhiªu?	0	0	0	0	0	0	0
+72	4	#R¨ng thá th­êng ®Ó chØ:	0	0	0	0	0	0	0
+73	4	#Kangaroo cã thÓ nh¶y xa bao nhiªu?	0	0	0	0	0	0	0
+74	4	#SÕu ®Çu ®á di chuyÓn vÉn d÷ nguyªn ®éi h×nh, h·y cho biÕt ®ã lµ nh÷ng h×nh nµo?	0	0	0	0	0	0	0
+75	4	#MËt do c¬ quan nµo bµi tiÕt ra?	0	0	0	0	0	0	0
+76	4	#Protein sau khi tiªu hãa ®­îc ph©n gi¶i thµnh:	0	0	0	0	0	0	0
+77	4	#Khi gång lªn c¬ b¾p sÏ cã hiÖn t­îng nh­ thÕ nµo?	0	0	0	0	0	0	0
+78	4	#Khi khøu gi¸c cña b¹n kh«ng cßn c¶m gi¸c, rÊt cã thÓ:	0	0	0	0	0	0	0
+79	4	#Trªn tr¸i ®Êt cã kho¶ng bao nhiªu loµi thùc vËt?	0	0	0	0	0	0	0
+80	4	#Trªn tr¸i ®Êt loµi ®éng vËt nµo to nhÊt?	0	0	0	0	0	0	0
+81	4	#§éng vËt cã vó lín nhÊt hµnh tinh lµ:	0	0	0	0	0	0	0
+82	4	#§«ng trïng h¹ th¶o lµ:	0	0	0	0	0	0	0
+83	4	#Ph©n lo¹i ®éng vËt sÕp tõ lín ®Õn nhá lÇn l­ît nh­ sau:	0	0	0	0	0	0	0
+84	4	#Giíi ®éng vËt ®­îc ph©n thµnh mÊy m«n?	0	0	0	0	0	0	0
+85	4	#Loµi ®éng vËt nµo d­íi ®©y cã da dµy?	0	0	0	0	0	0	0
+86	4	#Rau gi¸ chñ yÕu do thµnh phÇn nµo sau ®©y?	0	0	0	0	0	0	0
+87	4	#Y häc gäi gi¸ ®Ëu lµ g×?	0	0	0	0	0	0	0
+88	4	#C¸ch tèt nhÊt cho søc kháe cña con ng­êi lµ:	0	0	0	0	0	0	0
+89	4	#ë nh÷ng vïng cã l­îng m­a nhiÒu, cã lîi g× cho l¸ c©y kh«ng?	0	0	0	0	0	0	0
+90	4	#C¸ sÊu hay ch¶y n­íc m¾t lµ do:	0	0	0	0	0	0	0
+91	4	#T¹i sao C¸ sÊu ch¶y n­íc m¾t?	0	0	0	0	0	0	0
+92	4	#C¸ sÊu ghÐt nhÊt mµu g×?	0	0	0	0	0	0	0
+93	4	#Tai do nh÷ng bé phËn nµo cÊu t¹o nªn?	0	0	0	0	0	0	0
+94	4	#Pháng cÊp 2 cã ®Æc ®iÓm lµ:	0	0	0	0	0	0	0
+95	4	#L¹nh run lËp cËp lµ biÓu hiÖn cña:	0	0	0	0	0	0	0
+96	4	#YÕu tè nµo sau ®©y lµm t¨ng ®é phÌn trong ®Êt?	0	0	0	0	0	0	0
+97	4	#Loµi chim nµo bay cao nhÊt?	0	0	0	0	0	0	0
+98	4	#Cã tÊt c¶ bao nhiªu loµi ong?	0	0	0	0	0	0	0
+99	4	#MËt ong ®­îc c¸c ong thî chiÕt xuÊt tõ:	0	0	0	0	0	0	0
+100	4	#Qu¸ trinh thô phÊn cña hoa mãng tay?	0	0	0	0	0	0	0
+101	4	#NÕu c¶ cha vµ mÑ ®Òu m¾c bÖnh mï mµu th×:	0	0	0	0	0	0	0
+102	4	#Vua cña c¸c lo¹i h¹t sÊy kh« lµ:	0	0	0	0	0	0	0
+103	4	#Qu¸ tr×nh quang hîp cña l¸ lµ:	0	0	0	0	0	0	0
+104	4	#L¸ c©y tai thá cã h×nh d¸ng nh­ mét b«ng hoa, kú thùc chóng chØ lµ:	0	0	0	0	0	0	0
+105	4	#Giíi tÝnh cña ong thî lµ:	0	0	0	0	0	0	0
+106	4	#KÎ thï cña gµ trèng lµ:	0	0	0	0	0	0	0
+107	4	#Quy ®Þnh an toµn cho mçi lÇn hiÕn m¸u lµ:	0	0	0	0	0	0	0
+108	4	#KÕt cÊu cña gen di truyÒn DNA lµ:	0	0	0	0	0	0	0
+109	4	#V× sao mòi cña chã lu«n lu«n ­ít?	0	0	0	0	0	0	0
+110	4	#Ph¹m vi thÝnh gi¸c cña chã:	0	0	0	0	0	0	0
+111	4	#Vµo nh÷ng ngµy trêi nãng, ®Ó lµm gi¶m nhiÖt ®é c¬ thÓ chã th­êng:	0	0	0	0	0	0	0
+112	4	#V× sao chã th­êng hay lÌ l­ìi?	0	0	0	0	0	0	0
+113	4	#Thµnh phÇn chñ yÕu ®Ó cÊu t¹o r¨ng vµ x­¬ng lµ:	0	0	0	0	0	0	0
+114	4	#Thµnh phÇn dÔ bÞ biÕn chÊt trong thøc ¨n lµ:	0	0	0	0	0	0	0
+115	4	#Tñy x­¬ng khi bÞ tia X lµm tæn h¹i th­êng dÉn ®Õn t×nh tr¹ng:	0	0	0	0	0	0	0
+116	4	#H¹t h­íng d­¬ng ®­îc lÊy tõ:	0	0	0	0	0	0	0
+117	4	#Sù bÊt tiÖn nhÊt cña rïa lµ:	0	0	0	0	0	0	0
+118	4	#C©y trong cïng mét v­ên cã thÓ bÞ lai gièng lµ do:	0	0	0	0	0	0	0
+119	4	#¡n nhiÒu rau ch©n vÞt dÔ bÞ:	0	0	0	0	0	0	0
+120	4	#H¶i s©m lµ lo¹i ®éng vËt:	0	0	0	0	0	0	0
+121	4	#Lóc nguy hiÓm, trèn tr¸nh kÎ thï, h¶i s©m th­êng bá l¹i:	0	0	0	0	0	0	0
+122	4	#C¸ heo cã tÊt c¶ bao nhiªu c¸i r¨ng?	0	0	0	0	0	0	0
+123	4	#Loµi sinh vËt nµo nhiÒu nhÊt d­íi biÓn?	0	0	0	0	0	0	0
+124	4	#Hµ m· cã thÓ ng©m m×nh d­íi n­íc bao l©u?	0	0	0	0	0	0	0
+125	4	#V× sao hµ m· thÝch ng©m m×nh d­íi n­íc?	0	0	0	0	0	0	0
+126	4	#KhØ th­êng hay b¾t g× cho nhau?	0	0	0	0	0	0	0
+127	4	#C¬ quan ®Çu tiªn cña hÖ h« hÊp lµ:	0	0	0	0	0	0	0
+128	4	#PhÊn trªn c¸nh cña b­¬m b­ím cã t¸c dông g×?	0	0	0	0	0	0	0
+129	4	#S¾c tè trªn c¸nh hoa quyÕt ®Þnh mµu s¾c cña hoa, vËy ®èi víi hoa cã mµu tr¾ng th×:	0	0	0	0	0	0	0
+130	4	#Bé phËn cã thÓ ¨n ®­îc cña sóp l¬ lµ:	0	0	0	0	0	0	0
+131	4	#Bé phËn cã thÓ ¨n ®­îc cña d­a leo lµ:	0	0	0	0	0	0	0
+132	4	#Tai cña ch©u chÊu n»m ë:	0	0	0	0	0	0	0
+133	4	#Bé phËn thÝnh gi¸c cña ch©u chÊu ë:	0	0	0	0	0	0	0
+134	4	#Loµi thùc vËt nµo sau ®©y biÕt ®i?	0	0	0	0	0	0	0
+135	4	#Mçi ch©n cña gµ cã bao nhiªu mãng vuèt?	0	0	0	0	0	0	0
+136	4	#Lo¹i d­îc th¶o nµo d­íi ®©y cã thÓ gi¶i ®éc?	0	0	0	0	0	0	0
+137	4	#Thuéc loµi ®éng vËt cã vó, nh­ng l¹i ®Î trrøng ®ã lµ:	0	0	0	0	0	0	0
+138	4	#Tai trong cña c¸ diÕc ngoµi chøc n¨ng nghe ra cßn cã t¸c dông g×?	0	0	0	0	0	0	0
+139	4	#§iÓm yÕu nhÊt trªn c¬ thÓ cña khñng long lµ:	0	0	0	0	0	0	0
+140	4	#TÕ bµo nµo d­íi ®©y cã h×nh thøc ph©n bµo?	0	0	0	0	0	0	0
+141	4	#L¨ng qu¨ng lµ Êu trïng cña ®éng vËt nµo?	0	0	0	0	0	0	0
+142	4	#Tæ cña chim Ðn vµng cßn ®­îc gäi:	0	0	0	0	0	0	0
+143	4	#Hµm l­îng tinh trïng cã trong tinh dÞch lµ bao nhiªu?	0	0	0	0	0	0	0
+144	4	#Dùa vµo s¸ch kû lôc guinness thÕ giíi ghi l¹i, chim h¶i yÕn cã thÓ bao ®­îc bao xa?	0	0	0	0	0	0	0
+145	4	#Nguyªn nh©n dÉn ®Õn bÖnh bß ®iªn lµ:	0	0	0	0	0	0	0
+146	4	#§¹i ®a sè c¸c loµi c¸ thë b»ng c¬ quan g×?	0	0	0	0	0	0	0
+147	4	#Thuèc kh¸ng sinh cã t¸c dông tiªu diÖt vi khuÈn g©y bÖnh nh­ng nÕu dïng kh«ng ®óng c¸ch sÏ g©y ra t¸c dông phô, nh÷ng lo¹i thuèc nµo sau ®©y nÕu uèng nhiÒu qu¸ sÏ dÉn ®Õn ®iÕc tai?	0	0	0	0	0	0	0
+148	4	#Nßng näc hÝt thë b»ng g×?	0	0	0	0	0	0	0
+149	4	#Chim c«ng xße c¸nh lµ ®Ó:	0	0	0	0	0	0	0
+150	4	#Tuæi thä cña c¸ heo lµ:	0	0	0	0	0	0	0
+151	4	#Loµi c«n trïng nµo võa sinh ra ®· chÕt?	0	0	0	0	0	0	0
+152	4	#T¸c dông cña ruét lµ:	0	0	0	0	0	0	0
+153	4	#Tªn gäi kh¸c cña chån lµ:	0	0	0	0	0	0	0
+154	4	#Mçi phót chuét hÝt thë mÊy lÇn?	0	0	0	0	0	0	0
+155	4	#C¸ chÐp th­êng du ngo¹n khi nµo?	0	0	0	0	0	0	0
+156	4	#Tæ tiªn cña loµi l­ìng c­ lµ:	0	0	0	0	0	0	0
+157	4	#Hai con hµ m· cã thÓ träng nh­ nhau, ®Êu víi nhau con nµo sÏ th¾ng?	0	0	0	0	0	0	0
+158	4	#Tèc ®é ch¹y cña b¸o lµ:	0	0	0	0	0	0	0
+159	4	#Trong s¸u con vËt ( Heo, tr©u, ngùa, dª, chã, gµ) con vËt nµo ®­îc con ng­êi thuÇn hãa sím nhÊt?	0	0	0	0	0	0	0
+160	4	#Long diªn h­¬ng ®­îc chÕ biÕn tõ ®©u?	0	0	0	0	0	0	0
+161	4	#§éng vËt cã vï lín nhÊt trªn c¹n lµ:	0	0	0	0	0	0	0
+162	4	#Bøu cña l¹c ®µ n»m ë ®©u?	0	0	0	0	0	0	0
+163	4	#Ngùa th­êng ngñ ë t­ thÕ nµo?	0	0	0	0	0	0	0
+164	4	#Cµ ®éc d­îc th­êng ra hoa vµo:	0	0	0	0	0	0	0
+165	4	#Ch©n tr­íc vµ ch©n sau cña mÌo, mçi ch©n cã mÊy mãng vuèt?	0	0	0	0	0	0	0
+166	4	#Ch©n tr­íc vµ ch©n sau cña mÌo, mçi ch©n cã mÊy mãng vuèt?	0	0	0	0	0	0	0
+167	4	#MÌo khi nh¶y tõ trªn cao xuèng sÏ:	0	0	0	0	0	0	0
+168	4	#Chu kú cña sèng cña l«ng mµy lµ:	0	0	0	0	0	0	0
+169	4	#Mü nh©n thô, tªn khoa häc cña nã lµ:	0	0	0	0	0	0	0
+170	4	#G¹o thuéc thµnh phÇn nµo cña thùc vËt?	0	0	0	0	0	0	0
+171	4	#Tæ ong th­êng cã h×nh d¹ng g×?	0	0	0	0	0	0	0
+172	4	#Thøc ¨n cña ong thî lµ g×?	0	0	0	0	0	0	0
+173	4	#Mùc th­êng b¬i theo h­íng:	0	0	0	0	0	0	0
+174	4	#Loµi r¾n ®éc nhÊt míi ®­îc ph¸t hiÖn gÇn ®©y lµ:	0	0	0	0	0	0	0
+175	4	#Bé phËn nµo d­íi ®©y kh«ng thuéc hÖ h« hÊp cña c¸?	0	0	0	0	0	0	0
+176	4	#Lo¹i vitamin nµo d­íi ®©y cã thÓ hßa tan?	0	0	0	0	0	0	0
+177	4	#§éng vËt nµo d­íi ®©y kh«ng ph¶i lµ ®éng vËt cã vó d­íi biÓn?	0	0	0	0	0	0	0
+178	4	#Sinh vËt nµo d­íi ®©y kh«ng thuéc loµi c¸?	0	0	0	0	0	0	0
+179	4	#Loµi thùc vËt nµo d­íi ®©y cã thÓ dïng ®Ó chÕ biÕn long n·o?	0	0	0	0	0	0	0
+180	4	#Loµi nµo d­íi ®©y kh«ng thuéc chim di tró?	0	0	0	0	0	0	0
+181	4	#Loµi ®éng nµo d­íi ®©y cã tiÕng kªu gièng chim?	0	0	0	0	0	0	0
+182	4	#Mïi h­¬ng cña loµi hoa nµo d­íi ®©y cã h¹i cho søc kháe cña con nguêi?	0	0	0	0	0	0	0
+183	4	#Loµi c©y nµo d­íi ®©y cho ra gç nhÑ nhÊt?	0	0	0	0	0	0	0
+184	4	#Sinh vËt nµo d­íi ®©y lµ sinh vËt ®¬n bµo?	0	0	0	0	0	0	0
+185	4	#Lo¹i Vitamin nµo d­íi ®©y hÊp thô canxi?	0	0	0	0	0	0	0
+186	4	#Loµi thùc vËt nµo d­íi ®©y ®­îc c¸c nhµ khoa häc nghiªn cøu nhiÒu nhÊt?	0	0	0	0	0	0	0
+187	4	#Loµi c©y nµo d­íi d©y ®­îc trång ®Ó lÊy h¹t?	0	0	0	0	0	0	0
+188	4	#Loµi ®éng vËtnµo d­íi ®©y lµ kÎ thï cña nhÝm?	0	0	0	0	0	0	0
+189	4	#N·o thïy ph¶i s¶n sinh ra:	0	0	0	0	0	0	0
+190	4	#Chøc n¨ng cña n·o:	0	0	0	0	0	0	0
+191	4	#Cã thÓ lµm thay ®æi vÞ gi¸c cña con ng­êi:	0	0	0	0	0	0	0
+192	4	#N¨ng l­îng cã thÓ phãng thÝch vµ tÝch lòy ë:	0	0	0	0	0	0	0
+193	4	#T¹i sao gµ vÉn th­êng hay ¨n ®Êt?	0	0	0	0	0	0	0
+194	4	#Chanh thuéc:	0	0	0	0	0	0	0
+195	4	#§Ó biÕt tuæi cña tr©u vµ ngùa ta xem:	0	0	0	0	0	0	0
+196	4	#Hµm l­îng chÊt bÐo trong s÷a nguyªn chÊt lµ bao nhiªu?	0	0	0	0	0	0	0
+197	4	#Tr©u, bß cã mÊy d¹ dµy?	0	0	0	0	0	0	0
+198	4	#YÕu tè nµo sau ®©y ¶nh h­ëng lín nhÊt ®Õn n«ng s¶n?	0	0	0	0	0	0	0
+199	4	#NhiÔm s¾c thÓ cña n÷ lµ:	0	0	0	0	0	0	0
+200	4	#Ngã sen thuéc bé phËn nµo cña sen?	0	0	0	0	0	0	0
+201	4	#DÊu hiÖu ®Ó nhËn biÕt rõng nhiÖt ®íi:	0	0	0	0	0	0	0
+202	4	#M¸u cña cua cã mµu:	0	0	0	0	0	0	0
+203	4	#N­íc bät tr¾ng cña cua cã t¸c dông g×?	0	0	0	0	0	0	0
+204	4	#Qu¶ t¸o, lª ®­îc bé phËn nµo cña hoa thô phÊn?	0	0	0	0	0	0	0
+205	4	#C©y t¸o gÇn gièng víi lo¹i nµo d­íi ®©y?	0	0	0	0	0	0	0
+206	4	#Trøng chim c¸nh côt ®­îc Êp bao nhiªu l©u th× në thµnh chim non?	0	0	0	0	0	0	0
+207	4	#Chim c¸nh côt th­êng ®Î trõng vµo mïa:	0	0	0	0	0	0	0
+208	4	#Qu¸ tr×nh Êp trøng cña chim c¸nh côt th­êng do:	0	0	0	0	0	0	0
+209	4	#Chim c¸nh côt mÊy th¸ng ®Î trøng mét lÇn?	0	0	0	0	0	0	0
+210	4	#Õch nh¸i ngoµi phæi ra cßn cã thªm c¬ quan nµo ®Ó thë?	0	0	0	0	0	0	0
+211	4	#Chuån chuån th­êng hay t¾m n­íc lµ v×:	0	0	0	0	0	0	0
+212	4	#Gµ th­êng t¾m b»ng c¸ch	0	0	0	0	0	0	0
+213	4	#Lo¹i thÞt nµo d­íi ®©y Ýt cholesterol?	0	0	0	0	0	0	0
+214	4	#Lo¹i ®éng vËt nµo d­íi ®©y kh«ng ph¶i c«n trïng?	0	0	0	0	0	0	0
+215	4	#Giun ¨n thøc ¨n trng ®Êt b»ng:	0	0	0	0	0	0	0
+216	4	#Trªn thÕ giíi cã tÊt c¶ bao nhiªu loµi ®om ®ãm?	0	0	0	0	0	0	0
+217	4	#Bé x­¬ng ng­êi cã tÊt c¶ bao nhiªu chiÕc?	0	0	0	0	0	0	0
+218	4	#TÕ bµo nµo cña con ng­êi kh«ng thÓ phôc håi?	0	0	0	0	0	0	0
+219	4	#Ng­êi mang thai bao nhiªu ngµy?	0	0	0	0	0	0	0
+220	4	#R¨ng s÷a gåm bao nhiªu c¸i?	0	0	0	0	0	0	0
+221	4	#ChiÒu cao cña trÎ do ¶nh h­ëng bao nhiªu phÇn tr¨m tõ gen di truyÒn cña bè mÑ?	0	0	0	0	0	0	0
+222	4	#L­ìi cã thÓ ph©n biÖt ®­îc c¸c vÞ:	0	0	0	0	0	0	0
+223	4	#Tim ng­êi cã mÊy v¸ch ng¨n?	0	0	0	0	0	0	0
+224	4	#M¸u cña cua cã mµu g×?	0	0	0	0	0	0	0
+225	4	#Hµm r¨ng ng­êi tr­ëng thµnh cã bao nhiªu c¸i?	0	0	0	0	0	0	0
+226	4	#ChØ tay cã t¸c dông g× kh«ng? Nh÷ng quan niÖm nµo d­íi ®©y kh«n ®óng?	0	0	0	0	0	0	0
+227	4	#Tai ng­êi cã thÓ nghe ®­îc ë tÇn sè	0	0	0	0	0	0	0
+228	4	#Tai ng­êi cã thÓ nghe ®­îc tÇn sè sãng ©m ë ph¹m vi bao nhiªu Hz?	0	0	0	0	0	0	0
+229	4	#§Ó lµn da lu«n t­¬i trÎ vµ mÒm m¹i, phô n÷ bao l©u nªn ch¨m sãc da mét lÇn?	0	0	0	0	0	0	0
+230	4	#§Ó x¸c ®Þnh mµu da ng­êi ta th­êng quan s¸t vïng:	0	0	0	0	0	0	0
+231	4	#Nhãm m¸u nµo d­íi ®©y thuéc nhãm m¸y nhËn?	0	0	0	0	0	0	0
+232	4	#Ba tiªu phiÕn ®­îclµm b»ng g×?	0	0	0	0	0	0	0
+233	4	# Con ng­êi ph¸t hiÖn ra t¸c dông cña cµ phª tõ loµi ®éng vËt nµo?	0	0	0	0	0	0	0
+234	4	#Bé phËn gi÷ c©n b»ng c¬ thÓ ë ng­êi lµ:	0	0	0	0	0	0	0
+235	4	#Bé phËn nµo cña l­ìi ®­îc cho lµ nh¹y c¶m nhÊt?	0	0	0	0	0	0	0
+236	4	#Bé x­¬ng s­ên cña ng­êi cã bao nhiªu chiÕc?	0	0	0	0	0	0	0
+237	4	#Tim cña ng­êi b¾t ®Çu ho¹t ®éng khi nµo?	0	0	0	0	0	0	0
+238	4	#DiÖn tÝch b×nh qu©n cña c¬ thÓ ng­êi lµ:	0	0	0	0	0	0	0
+239	4	#HuyÕt qu¶n cña ng­êi cã mÊy lo¹i?	0	0	0	0	0	0	0
+240	4	#Bé phËn nµo d­íi ®©y gióp gióp läc ®éc tè trong c¬ thÓ?	0	0	0	0	0	0	0
+241	4	#C¬ thÓ ng­êi cã bao nhiªu d©y thÇn kinh?	0	0	0	0	0	0	0
+242	4	#TuyÕn må h«i tËp trung nhiÒu nhÊt ë ®©u?	0	0	0	0	0	0	0
+243	4	#Bé phËn h« hÊp cña con ng­êi gåm:	0	0	0	0	0	0	0
+244	4	#C¬ thÓ ng­êi cã thÓ dÉn ®iÖn lµ v×:	0	0	0	0	0	0	0
+245	4	#Vïng da nµo ®­îc cho lµ mÉn c¶m nhÊt?	0	0	0	0	0	0	0
+246	4	#§¹i trµng dµi kho¶ng:	0	0	0	0	0	0	0
+247	4	#N­íc trong c¬ thÓ chiÕm träng l­îng kho¶ng:	0	0	0	0	0	0	0
+248	4	#Cã bao nhiªu cÆp nhiÔm s¾c thÓ ng­êi?	0	0	0	0	0	0	0
+249	4	#Hång tÕ bµo trong c¬ thÓ ng­êi cã thÓ sèng ®­îc:	0	0	0	0	0	0	0
+250	4	#Cã bao nhiªu b¾p thÞt trong c¬ thÓ ng­êi?	0	0	0	0	0	0	0
+251	4	#N­íc trong c¬ thÓ ng­êi chiÕm träng l­îng lµ:	0	0	0	0	0	0	0
+252	4	#Bèn bé phËn ®­îc xem lµ quan träng nhÊt trong c¬ thÓ ng­êi lµ: Tim, n·o, lµ l¸ch vµ:	0	0	0	0	0	0	0
+253	4	#Bé phËn dµi nhÊt cña c¬ quan tiªu hãa lµ:	0	0	0	0	0	0	0
+254	4	#Ruét non ë ng­êi dµi:	0	0	0	0	0	0	0
+255	4	#Bé x­¬ng ng­êi cã bao nhiªu ®èt?	0	0	0	0	0	0	0
+256	4	#Bé x­¬ng ng­êi cã bao nhiªu ®èt?	0	0	0	0	0	0	0
+257	4	#B« x­¬ng s­ên cã bao nhiªu chiÕc?	0	0	0	0	0	0	0
+258	4	#C¬ quan nµo d­íi ®©y dÔ bÞ l·o hãa?	0	0	0	0	0	0	0
+259	4	#Bé m¸y gi¶i ®éccña c¬ thÓ ng­êi lµ:	0	0	0	0	0	0	0
+260	4	#C¬ quan lín nhÊt cña c¬ thÓ ng­êi lµ:	0	0	0	0	0	0	0
+261	4	#Bé phËn dÔ bÞ l·o hãa nhÊt c¶u c¬ thÓ ng­êi lµ:	0	0	0	0	0	0	0
+262	4	#B¹ch nh·n cÇu vµ h¾c nh·n cÇu ë m¾t ng­êi thùc chÊt lµ:	0	0	0	0	0	0	0
+263	4	#Bé tãc cña ng­êi cã kho¶ng:	0	0	0	0	0	0	0
+264	4	#Bé phËn nµo d­íi ®©y gióp truyÒn ©m thanh ë ng­êi?	0	0	0	0	0	0	0
+265	4	#NÕu mang tÊt c¶ nhiÔm s¾c thÓ ë ng­êi sÕp l¹i th× sÏ gÊp bao nhiªu lÇn kho¶ng c¸ch tõ tr¸i ®Êt ®Õn mÆt trêi?	0	0	0	0	0	0	0
+266	4	#Hoa thñy tiªn thÝch hîp víi nhiÖt ®é nµo?	0	0	0	0	0	0	0
+267	4	#S©u ba l¸ cïng hä víi:	0	0	0	0	0	0	0
+268	4	#Gan cña c¸ mËp chiÕm bao nhiªu thÓ träng?	0	0	0	0	0	0	0
+269	4	#ThÞ lùc cña c¸ mËp:	0	0	0	0	0	0	0
+270	4	#Trong tr­êng hîp ph¶i thay gan nh­ng kh«ng t×m ra ng­êi hiÕn gan, ng­êi ta cã thÓ t×m ®Õn thµnh phÇn nµo sau ®©y ®Ó thay thÕ?	0	0	0	0	0	0	0
+271	4	#Nguyªn nh©n xuÊt huyÕt ®­êng tiªu hãa th­êng thÊy nhÊt lµ:	0	0	0	0	0	0	0
+272	4	#Giai ®o¹n thanh thiÕu niªn hÖ nµo d­íi ®©y ph¸t triÓn m¹nh?	0	0	0	0	0	0	0
+273	4	#Loµi chim nµo d­íi ®©y ®­îc sÕp vµo danh s¸ch loµi ®éng vËt quý hiÕm?	0	0	0	0	0	0	0
+274	4	#Bé bé phËn cña n·o sau nèi víi cÇu n·o vµ tñy sèng gióp ®iÒu tiÕt hÖ thèng h« hÊp ®ã lµ:	0	0	0	0	0	0	0
+275	4	#Mçi mét giê c©y xanh hÊp thô bao nhiªu khÝ carbon dioxide (CO2)?	0	0	0	0	0	0	0
+276	4	#Loµi c¸ TÇm sèng ë biÓn ®en cã tuæi thä bao nhiªu?	0	0	0	0	0	0	0
+277	4	#Sù duy tr× nßi gièng cña sinh vËt lµ nhê:	0	0	0	0	0	0	0
+278	4	#§Æc ®iÓm c¬ b¶n cña sinh vËt ®a bµo lµ:	0	0	0	0	0	0	0
+279	4	#Sinh vËttrong thêi kú ph¸t triÓn gäi lµ:	0	0	0	0	0	0	0
+280	4	#Sù trao ®æi chÊt cña hÖ thùc vËt lµ:	0	0	0	0	0	0	0
+281	4	#Sinh vËt tiÕn hãa theo h­íng:	0	0	0	0	0	0	0
+282	4	#§Æc tÝnh c¬ b¶n cña sinh vËt lµ:	0	0	0	0	0	0	0
+283	4	#Trong c¬ thÓ sinh vËt nhiÒu nhÊt lµ:	0	0	0	0	0	0	0
+284	4	#Loµi vËt hay sèng b¸m trªn t­êng lµ:	0	0	0	0	0	0	0
+285	4	#Loµi c«n trïng dïng l­ìi ®Ó nÕm lµ:	0	0	0	0	0	0	0
+286	4	#Loµi chim nµo cã thÓ ngñ khi bay?	0	0	0	0	0	0	0
+287	4	#Thêi gian nµo trong ngµy trÝ nhí con ng­êi ho¹t ®éng tèt nhÊt?	0	0	0	0	0	0	0
+288	4	#Loµi c¸ nµo d­íi ®©y trªn ®Çu ph¸t quang?	0	0	0	0	0	0	0
+289	4	#Loµi thùc vËt nµo d­íi ®©y ph¸t triÓn nhanh nhÊt?	0	0	0	0	0	0	0
+290	4	#¡n nhiÒu ®­êng sÏ lµm nguyªn tè nµo sau ®©y?	0	0	0	0	0	0	0
+291	4	# Loµi thó ¨n kiÕn mçi ngµy cã thÓ ¨n bao nhiªu kiÕn?	0	0	0	0	0	0	0
+292	4	#DÇu c¸ cã lîi cho m¾t, bëi v× trong dÇu c¸ cã chøa:	0	0	0	0	0	0	0
+293	4	#Theo b¹n n­íc hoa nªn dïng ë phÇn nµo trªn c¬ thÓ?	0	0	0	0	0	0	0
+294	4	#Bä hung tai sao th­êng ë nh÷ng n¬i d¬ bÈn?	0	0	0	0	0	0	0
+295	4	#SÜ ®a lÔ cßn ®­îc gäi lµ:	0	0	0	0	0	0	0
+296	4	#Loµi nµo d­íi ®©y ®­îc xem lµ ®éc nhÊt?	0	0	0	0	0	0	0
+297	4	#Loµi c¸ nµo d­íi ®©y b¬i nhanh nhÊt?	0	0	0	0	0	0	0
+298	4	#Loµi ®éng vËt di tró víi lé tr×nh xa nhÊt:	0	0	0	0	0	0	0
+299	4	#Loµi ®éng vËt cã s­¬ng sèng lín nhÊt?	0	0	0	0	0	0	0
+300	4	#Loµi c¸ voi lín nhÊt lµ:	0	0	0	0	0	0	0
+301	4	#Ng­êi cao nhÊt thÕ giíi kho¶ng:	0	0	0	0	0	0	0
+302	4	#Loµi thùc vËt cã tuæi thä ng¾n nhÊt:	0	0	0	0	0	0	0
+303	4	#§iÒu kiÖn nµo d­íi ®©y ¶nh h­ëng trùc tiÕp ®Õn sù ph¸t triÓn cña thùc vËt?	0	0	0	0	0	0	0
+304	4	#Sù tho¸t h¬i n­íc cña c©y qua:	0	0	0	0	0	0	0
+305	4	#Lan d¹ h­¬ng mäc nhiÒu nhÊt ë ®©u?	0	0	0	0	0	0	0
+306	4	#Th»n l»n thuéc loµi ®éng vËt nµo?	0	0	0	0	0	0	0
+307	4	#kÎ thï cña s©u rãm lµ:	0	0	0	0	0	0	0
+308	4	#TuÕ hµn tam h÷u lµ ®Ó chØ:	0	0	0	0	0	0	0
+309	4	#H¹t ®µo cøng lµ do:	0	0	0	0	0	0	0
+310	4	#Trung t©m n·o th­êng ®Ó chØ:	0	0	0	0	0	0	0
+311	4	#Lo¹i quýt nµo cã thÓ ¨n ®­îc h¹t?	0	0	0	0	0	0	0
+312	4	#Khoai t©y cã mÊy lo¹i?	0	0	0	0	0	0	0
+313	4	#Kh«ng nªn ®Ó khoai t©y ë:	0	0	0	0	0	0	0
+314	4	#V× sao m¾t thá cã mµu ®á?	0	0	0	0	0	0	0
+315	4	#PhÉu thuËt chia thµnh: TiÓu, trung, vµ ®¹i phÉu thuËt. C¾t da thuéc lo¹i nµo d­íi ®©y:	0	0	0	0	0	0	0
+316	4	#§Ó da kh«ng bÞ ®en, nªn Ýt dïng:	0	0	0	0	0	0	0
+317	4	#§Ó tr¸nh bÞ thiÕu m¸u kh«ng nªn ¨n nhiÒu:	0	0	0	0	0	0	0
+318	4	#V× sao c¸ th­êng hay b¬i thµnh tõng ®µn?	0	0	0	0	0	0	0
+319	4	#N¬i duy nhÊt cã 2 l¨ng mé cña hoµng ®Õ lµ:	0	0	0	0	0	0	0
+320	4	#Duy nhÊt loµi ®éng vËt cã vó nµo d­íi ®©y bay ®­îc?	0	0	0	0	0	0	0
+321	4	#Duy nhÊt cã mét loµi chim cã thÓ bay ®­îc tø phÝa lµ:	0	0	0	0	0	0	0
+322	4	#Bé phËn gióp c©n b»ng c¬ thÓ:	0	0	0	0	0	0	0
+323	4	#Muçi cã mÊy ®«i c¸nh?	0	0	0	0	0	0	0
+324	4	#Trong ®Õm tèi, muçi ph¸t hiÖn ra muc tiªu nhê:	0	0	0	0	0	0	0
+325	4	#CÆp sõng trªn ®Çu èc sªn cã t¸c dông:	0	0	0	0	0	0	0
+326	4	#ít thuéc lo¹i:	0	0	0	0	0	0	0
+327	4	#Ngò cèc gåm cã: Kª, t¾c, m¹ch, thôc, ®¹o, hay cßn gäi:	0	0	0	0	0	0	0
+328	4	#Khoai t©y vµ khoai lang thuéc lo¹i:	0	0	0	0	0	0	0
+329	4	#Mòi cña chóng ta cã bao nhiªu thÇn kinh khøu gi¸c?	0	0	0	0	0	0	0
+330	4	#PhÇn mµu tr¾ng cña c©y m· ®Ò lµ:	0	0	0	0	0	0	0
+331	4	#Lo¹i t¶o nµo d­íi ®©y cã thÓ ¨n ®­îc?	0	0	0	0	0	0	0
+332	4	#Bao nhiªu l©u tÕ bµo da cã thÓ thay mét lÇn?	0	0	0	0	0	0	0
+333	4	#G©n xanh cßn gäi:	0	0	0	0	0	0	0
+334	4	#D­a mµ chóng ta th­êng cßn gäi lµ:	0	0	0	0	0	0	0
+335	4	#Khi gÆp kÎ thï qu¹ th­êng dïng má ®Ó mæ, bë v×:	0	0	0	0	0	0	0
+336	4	#Mùc nan vµ b¹ch tuét ®Òu thuéc ®éng vËt nµo?	0	0	0	0	0	0	0
+337	4	#Thùc vËt cã tÝnh:	0	0	0	0	0	0	0
+338	4	#Mét tªn gäi kh¸c cña rÕt lµ:	0	0	0	0	0	0	0
+339	4	#Loµi hoa quý nhÊt ë Hi ThÕ S¬n Trµ lµ:	0	0	0	0	0	0	0
+340	4	#Bé phËn dµi nhÊt trªn c¬ thÓ dÕ mÌn lµ:	0	0	0	0	0	0	0
+341	4	#¢m thanh dÕ mÌn ph¸tra tõ:	0	0	0	0	0	0	0
+342	4	#Giai ®o¹n nµo d­íi ®©y tim ®Ëp nhanh nhÊt?	0	0	0	0	0	0	0
+343	4	#Loµi ®éng vËt nµo d­íi ®©y da dµy nhÊt?	0	0	0	0	0	0	0
+344	4	#Lo¹i nµo d­íi ®©y võa cã dinh d­ìng cao võa cã thÓ gi¶i ®éc?	0	0	0	0	0	0	0
+345	4	#Lo¹i bÖnh nµo d­íi ®©y dÔ l©y lan?	0	0	0	0	0	0	0
+346	4	#§iÒu kiÖn nµo d­íi ®©y gióp h¹t n¶y mÇm tèt nhÊt?	0	0	0	0	0	0	0
+347	4	#Chim gâ kiÕn th­¬ng hay gâ lªn c©y lµ ®Ó:	0	0	0	0	0	0	0
+348	4	#Loµi ®éng vËt nµo d­íi ®©y kh«ng thuéc ®éng vËt cã vó?	0	0	0	0	0	0	0
+349	4	#Loµi ®éng vËt nµo d­íi ®©y cã nÐt gièng ng­êi?	0	0	0	0	0	0	0
+350	4	#Loµi ®éng vËt nµo d­íi ®©y do con ®ùc ch¨m sãc con?	0	0	0	0	0	0	0
+351	4	#Loµi ®éng vËt nµo d­íi ®©y thuéc ®éng vËt cã vó?	0	0	0	0	0	0	0
+352	4	#Loµi thùc vËt nµo d­íi ®©y thuéc c©y l¸ kim?	0	0	0	0	0	0	0
+353	4	#Lo¹i kiÕn nµo d­íi ®©y kh«ng thuéc loµi c¸nh mµng?	0	0	0	0	0	0	0
+354	4	#Lo¹i cËy nµo d­íi ®©y kh«ng thÓ trång hai vô trªn cïng mét m¶nh ®Êt?	0	0	0	0	0	0	0
+355	4	#Loµi thùc vËt nµo d­íi ®©y cã thÓ tiÕt ra ®éc tè tiªu diÖt c«n trïng?	0	0	0	0	0	0	0
+356	4	#HÖ sinh th¸i nµo d­íi ®©y cã kh¶ n¨ng ®iÒu tiÕt kÐm nhÊt?	0	0	0	0	0	0	0
+357	4	#§éng thùc vËt nµo d­íi ®©y cã hµm l­îng canxi cao nhÊt?	0	0	0	0	0	0	0
+358	4	#Loµi c¸ nµo d­íi ®©y ®­îc mÖnh danh lµ  TÞnh H¶i Long?	0	0	0	0	0	0	0
+359	4	#ChÊt nµo d­íi ®©y cung cÊp nhiÖt l­îng cao nhÊt?	0	0	0	0	0	0	0
+360	4	#Loµi ®éng vËt cã tói nµo d­íi ®©y nu«i con b»ng s÷a?	0	0	0	0	0	0	0
+361	4	#Loµi c¸ nµo d­íi ®©y cÇn hµm l­îng «-xi cao nhÊt?	0	0	0	0	0	0	0
+362	4	#Loµi c¸ nµo d­íi ®©y thuéc loµi ®éng vËt cã vó?	0	0	0	0	0	0	0
+363	4	#Loµi ho nµo d­íi ®©y në vµo mïa hÌ?	0	0	0	0	0	0	0
+364	4	#Thø nµo d­íi ®©y thuéc nhãm t­ liÖu tù nhiªn:	0	0	0	0	0	0	0
+365	4	#Loµi ®éng vËt nµo d­íi ®©y thuéc ®éng vËt th©n cøng?	0	0	0	0	0	0	0
+366	4	#Liªn quan ®Õn ve c©u nµo d­íi ®©y kh«ng ®óng?	0	0	0	0	0	0	0
+367	4	#Loµi nµo d­íi ®©y kh«ng ph¶i c«n trïng?	0	0	0	0	0	0	0
+368	4	#Loµi hoa nµo d­íi ®©y cã ®éc?	0	0	0	0	0	0	0
+369	4	#Lo¹i rau nµo d­íi ®©y cã thÓ lµm gi¶m huyÕt ¸p?	0	0	0	0	0	0	0
+370	4	#Lo¹i bÖnh nµo d­íi ®©y cã liªn quan ®Õn cao huyÕt ¸p?	0	0	0	0	0	0	0
+371	4	#Loµi c«n trïng nµo d­íi ®©y cã sù biÕn hoa?	0	0	0	0	0	0	0
+372	4	#Khøu gi¸c cña ®éng vËt nµo d­íi ®©y thÝnh nhÊt?	0	0	0	0	0	0	0
+373	4	#4 lo¹i ngäc trai d­íi ®©y, lo¹i nµo quý nhÊt?	0	0	0	0	0	0	0
+374	4	#Liªn quan vÒ h­u cao cæ khi ngñ, kh¸i niÖm nµo d­íi ®©y kh«ng ®óng?	0	0	0	0	0	0	0
+375	4	#ChÊt nµo d­íi ®©y cã liªn quan ®Õn bÖnh cao huyÕt ¸p?	0	0	0	0	0	0	0
+376	4	#§éng vËt nµo d­íi ®©y kh«ng thuéc hä mÌo?	0	0	0	0	0	0	0
+377	4	#Vµo nh÷ng  ngµy hÌ voi kh«ng ngõng ve vÈy tai lµ v×:	0	0	0	0	0	0	0
+378	4	#Gai trªn th©n c©y lµ do:	0	0	0	0	0	0	0
+379	4	#Loµi chim lín nhÊt hiÖn nay lµ:	0	0	0	0	0	0	0
+380	4	#Loµi ®éng vËt to nhÊt hiÖn nay lµ:	0	0	0	0	0	0	0
+381	4	#§¸i dÇm lµ hiÖn t­îng:	0	0	0	0	0	0	0
+382	4	#C©y cao su ®­îc xem lµ loµi c©y cho gç tèt bëi v×:	0	0	0	0	0	0	0
+383	4	#Tim v¸ch nµo d­íi ®©y dµy nhÊt?	0	0	0	0	0	0	0
+384	4	#Tinh tinh cßn ®­îc gäi:	0	0	0	0	0	0	0
+385	4	#TÕ bµo b¹ch cÇu ph¸t triÓn m¹nh nhÊtë thêi ®iÓm nµo?	0	0	0	0	0	0	0
+386	4	#Muçi ®ùc hót g×?	0	0	0	0	0	0	0
+387	4	#Cua ®ùc cã lóc ph¸t ra ©m thanh lµ ®Ó:	0	0	0	0	0	0	0
+388	4	#GÊu tróc thuéc hä nµo?	0	0	0	0	0	0	0
+389	4	#Mét sè ®éng vËt cã kh¶ n¨ng ph¸t quang vµo ban ®ªm, hiÖn t­îng nµy lµ:	0	0	0	0	0	0	0
+390	4	#Hoa tuyÕt liªn cã mµu:	0	0	0	0	0	0	0
+391	4	#Thµnh phÇn nµo d­íi ®©y gióp m¸u ®«ng mçi khi bÞ th­¬ng?	0	0	0	0	0	0	0
+392	4	#HuyÕt dÞch chiÕm:	0	0	0	0	0	0	0
+393	4	#HuyÕt dÞch cã chøa thµnh phÇn nµo d­íi ®©y?	0	0	0	0	0	0	0
+394	4	#L«ng mi cã t¸c dông g×?	0	0	0	0	0	0	0
+395	4	#M¾t cña v­¬ng m·n xµ cã mµu g×?	0	0	0	0	0	0	0
+396	4	#N­íc m¾t cã c«ng dông g×? Chän ®¸p ¸n nµo ®óng nhÊt.	0	0	0	0	0	0	0
+397	4	#Nh·n cÇu cã h×nh g×?	0	0	0	0	0	0	0
+398	4	#Chim nh¹n v× sao hay bay thµnh h×nh ch÷ b¸t?	0	0	0	0	0	0	0
+399	4	#Hµnh t©y ®­îc trång nhiÒu ë ®©u?	0	0	0	0	0	0	0
+400	4	#KhÝ «xy chiÕm bao nhiªu phÇn tr¨m trong kh«ng khÝ?	0	0	0	0	0	0	0
+401	4	#Thá rõng mçi n¨m cã thÓ sinh bao nhiªu con?	0	0	0	0	0	0	0
+402	4	#Hai mÆt cña phiÕn l¸ cã mÊy mµu?	0	0	0	0	0	0	0
+403	4	#C©y m¾c cì bao nhiªu l©u th× trë l¹i b×nh th­êng?	0	0	0	0	0	0	0
+404	4	#Lo¹i l¸ cña c©y nµo d­íi ®©y l©u tµn nhÊt?	0	0	0	0	0	0	0
+405	4	#Mét tæ ong cã bao nhiªu ong chóa?	0	0	0	0	0	0	0
+406	4	#Vµo mïa thu t«m hïm th­êng hay di tró ®Ó kiÕm n¬i sinh s¶n, con tr­íc nèi ®u«i con sau, v× sao chóng l¹i ®i theo trËt tù nh­ vËy?	0	0	0	0	0	0	0
+407	4	#Mét ng­êi tr­ëng thµnh cã tÊt c¶ bao nhiªu tÕ bµo?	0	0	0	0	0	0	0
+408	4	#Mét b×nh 220ml s÷a cã bao nhiªu calo?	0	0	0	0	0	0	0
+409	4	#Insulin lµ mét lo¹i:	0	0	0	0	0	0	0
+410	4	#§éng vËt cã c¸nh kh«ng thuéc loµi chim:	0	0	0	0	0	0	0
+411	4	#Nh÷ng h¹ng môa nµo d­íi ®©y kh«ng thuéc hiÖn t­îng sinh vËt?	0	0	0	0	0	0	0
+412	4	#Lo¹i bÖnh kh«ng thuéc hÖ thèng miÔn dÞch lµ:	0	0	0	0	0	0	0
+413	4	#Lo¹i thùc phÈm nµo d­íi ®©y ¶nh h­ëng ®Õn søc kháe?	0	0	0	0	0	0	0
+414	4	#HiÖn t­îng nµo d­íi ®©y ph¶n ¸nh hiÖn t­îng vËt hËu häc?	0	0	0	0	0	0	0
+415	4	#Tæ hîp nµo d­íi ®©y kh«ng cã kÕt cÊu tÕ bµo?	0	0	0	0	0	0	0
+416	4	#Nh÷ng kh¸i niÖm nµo d­íi ®©y kh«ng ®óng vÒ chim anh vò?	0	0	0	0	0	0	0
+417	4	#Nh÷ng bÖnh nµo d­íi ®©y lµ bÖnh truyÒn nhiÔm?	0	0	0	0	0	0	0
+418	4	#Ph©n biÖt c¸ voi víi c¸c laßi c¸ kh¸c?	0	0	0	0	0	0	0
+419	4	#Loµi ®éng vËt nµo d­íi ®©y kh«ng cã sõng?	0	0	0	0	0	0	0
+420	4	#Lo¹i c«n trïng nµo d­íi ®©y cã h¹i cho rau?	0	0	0	0	0	0	0
+421	4	#D­íi ®©y loµi nµo kh«ng ph¶i lµ ®éng vËt m¸u l¹nh?	0	0	0	0	0	0	0
+422	4	#Lo¹i thùc phÈm nµo d­íi ®©y cã thÓ lµm Êm bông?	0	0	0	0	0	0	0
+423	4	#Loµi ®éng vËt nµo d­íi ®©y kh«ng thuéc loµi v­în?	0	0	0	0	0	0	0
+424	4	#Loµi ®éng vËt nµo d­íi ®©y thuéc th©n mÒm?	0	0	0	0	0	0	0
+425	4	#Loµi thùc vËt nµo d­íi ®©y thuéc th©n mÒm?	0	0	0	0	0	0	0
+426	4	#Loµi ®éng vËt cã v¶y nµo d­íi ®©y thuéc ®éng vËt cã vó?	0	0	0	0	0	0	0
+427	4	#T­ thÕ n»m ngñ nµo d­íi kh«ng tèt cho søc kháe?	0	0	0	0	0	0	0
+428	4	#ChÊt nµo d­íi ®©y nÕu gia t¨ng vÉn kh«ng ¶nh h­ëng ®Õn søc kháe ng­êi?	0	0	0	0	0	0	0
+429	4	#Loµi Dª nµo d­íi ®©y cho l­îng s÷a cao nhÊt?	0	0	0	0	0	0	0
+430	4	#Lo¹i thùc vËt nµo d­íi ®©y dïng ®Ó lÊy gç?	0	0	0	0	0	0	0
+431	4	#Loµi thùc vËt nµo d­íi ®©y cã thÓ lµm thuèc?	0	0	0	0	0	0	0
+432	4	#Qu¶ h¹nh nh©n ngoµi mµu vµng ra cßn cã mµu nµo kh¸c?	0	0	0	0	0	0	0
+433	4	#H¹nh nh©n thuéc lo¹i qu¶:	0	0	0	0	0	0	0
+434	4	#Nguªn nh©n dÉn ®Õn bÖnh m¾t hét lµ:	0	0	0	0	0	0	0
+435	4	#Loµi bä ngùa ë Indonesia cã ®é dµi bao nhiªu?	0	0	0	0	0	0	0
+436	4	#TrÎ em ®Õn mÊy th¸ng tuæi th× nªn cho ¨n dÆm?	0	0	0	0	0	0	0
+437	4	#TrÎ em thiÕu I-èt sÏ dÔ m¾c bÖnh:	0	0	0	0	0	0	0
+438	4	#§om ®ãm ®ùc vµ c¸i ph¸t s¸ng cã g× kh¸c nhau?	0	0	0	0	0	0	0
+439	4	#Dinh d­ìng thÊp thô qua c¬ quan nµo?	0	0	0	0	0	0	0
+440	4	#Trøng cña c¸ chµy cßn gäi lµ g×?	0	0	0	0	0	0	0
+441	4	#L¸ cña dÇu tïng lµ:	0	0	0	0	0	0	0
+442	4	#C©y tÕch mïa nµo cho gç tèt nhÊt?	0	0	0	0	0	0	0
+443	4	#Nguyªn nh©n cña say xe lµ do mÊt c©n b»ng cña:	0	0	0	0	0	0	0
+444	4	#Mét loµi ®éng vËt cã tèc ®é nhai rÊt nhanh kho¶ng 4000 lÇn/ phót ®ã lµ:	0	0	0	0	0	0	0
+445	4	#Mét loµi ®éng vÊt cã sõng gièng sõng nai, ®Çu gièng ngùa, th©n gièng lõa, ¨n cá ®ã lµ:	0	0	0	0	0	0	0
+446	4	#Mét loµi thùc vËt cã hoa gièng khÝ cÇu lµ:	0	0	0	0	0	0	0
+447	4	#HuyÕt dÞch cña bµo thai ®­îc h×nh thµnh tõ:	0	0	0	0	0	0	0
+448	4	#Tªn gèc cña ng­ mü hoa lµ:	0	0	0	0	0	0	0
+449	4	#Loµi vËt cã ®Æc ®iÓm gÇn gièng ng­êi nhÊt lµ:	0	0	0	0	0	0	0
+450	4	#Qu¸ tr×nh trao ®æi chÊt ë lóa diÔn ra ë:	0	0	0	0	0	0	0
+451	4	#§Ó kh«ng bÞ lÖnh cæ cÇn chó ý:	0	0	0	0	0	0	0
+452	4	#Khi gÆp kÎ thï c¸ sÊu th­êng dïng bé phËn nµo ®Ó tÊn c«ng?	0	0	0	0	0	0	0
+453	4	#Tæ cña chim uyªn ­¬ng th­êng ®Æt ë:	0	0	0	0	0	0	0
+454	4	#Hoa hång th­êng në hoa vµo mïa nµo?	0	0	0	0	0	0	0
+455	4	#Loµi thùc vËt nµo d­íi ®©y cã hµm l­îng I-èt cao nhÊt?	0	0	0	0	0	0	0
+456	4	#PCR lµ kÝ hiÖu viÕt t¾t cña ph¶n øng nµo d­íi ®©y?	0	0	0	0	0	0	0
+457	4	#TÕ bµo ph©n hãa ë:	0	0	0	0	0	0	0
+458	4	#Mµu l¸ c©y cã mµu ®Ëm nhÊt th­êng ë:	0	0	0	0	0	0	0
+459	4	#ë nhiÖt ®é cao ng­êi ta th­êng s­ëi Êm b»ng:	0	0	0	0	0	0	0
+460	4	#Bé phËn quan träng nhÊt trong hÖ h« hÊp lµ:	0	0	0	0	0	0	0
+461	4	#Thµnh phÇn nµo sau ®©y cã tÝnh axÝt cao nhÊt?	0	0	0	0	0	0	0
+462	4	#ë tuæi thanh thiÕu niªn hãc m«n nµo sau ®©y ph¸t triÓn m¹nh nhÊt?	0	0	0	0	0	0	0
+463	4	#D­íi ®©y lo¹i thùc phÈm mang l¹i dinh d­ìng cao nhÊt:	0	0	0	0	0	0	0
+464	4	#Thµnh phÇn nµo d­íi ®©y gãp phÇn vµo qu¸ tr×nh lµm tiªu hãa thøc ¨n?	0	0	0	0	0	0	0
+465	4	#ë tÊt c¶ nh÷ng loµi d· thó, loµi nµo d­íi ®©y cã tim nhá nhÊt?	0	0	0	0	0	0	0
+466	4	#Tr­íc ®ªm t©n h«n, chó rÔ bÞ lµm mãn ngon cho c« d©u ®ã lµ:	0	0	0	0	0	0	0
+467	4	#HuyÕt t­¬ng trong m¸u cã chøc n¨ng:	0	0	0	0	0	0	0
+468	4	#NÕu trong gia ®×nh cha bÞ bÖnh mï mµu th× sÏ di truyÒn ®Õn:	0	0	0	0	0	0	0
+469	4	#Ph©n lo¹i thùc vËt tr­íc tiªn cÇn ph©n lo¹i:	0	0	0	0	0	0	0
+470	4	#Nguyªn tè nguyªn chÊt tån t¹i trong thÕ giíi tù nhiªn:	0	0	0	0	0	0	0
+471	4	#M¾t b¹ch tuét ë:	0	0	0	0	0	0	0
+472	4	#B¹ch tuét cã mÊy vßi?	0	0	0	0	0	0	0
+473	4	#Êu trïng ong do ong phô tr¸ch?	0	0	0	0	0	0	0
+474	4	#C©y l¸ kim cßn gäi lµ:	0	0	0	0	0	0	0
+475	4	#Lo¹i v¾t xin lÊy tõ loµi ®éng vËt nµo d­íi ®©y cã thÓ phßng chèng ®­îc bÖnh ®Ëu mïa?	0	0	0	0	0	0	0
+476	4	#Lo¹i thùc vËt ¨n cñ, sèng d­íi n­íc cã thÓ lµm thuèc:	0	0	0	0	0	0	0
+477	4	#ThÓ träng huyÕt dÞch cña mét ng­êi lín:	0	0	0	0	0	0	0
+478	4	#NhiÖt ®é ë n¸ch trung b×nh:	0	0	0	0	0	0	0
+479	4	#Tim cña mét ng­êi kháe m¹nh ®Ëp bao nhiªu lÇn trong mét phót?	0	0	0	0	0	0	0
+480	4	#Hµm l­îng r­îu v­ît qu¸ møc cho phÐp nµo d­íi ®©y sÏ kh«ng ®­îc l¸i xe?	0	0	0	0	0	0	0
+481	4	#Ng­êi b×nh th­êng cã bao nhiªu nhiÔm s¾c thÓ?	0	0	0	0	0	0	0
+482	4	#§éHP cña mét ng­êi b×nh th­êng:	0	0	0	0	0	0	0
+483	4	#Thùc vËt hÝt khÝ g×?	0	0	0	0	0	0	0
+484	4	#C¬ quan sinh s¶n cña thùc vËt ë ®©u?	0	0	0	0	0	0	0
+485	4	#Sù quang hîp cña thùc vËt cã t¸c dông t¹o ra:	0	0	0	0	0	0	0
+486	4	#Tø qu©n tö bao gåm:	0	0	0	0	0	0	0
+487	4	#Mãng tay chuyÓn sang mµu xanh lµ dÊu hiÖu cña bÖnh:	0	0	0	0	0	0	0
+488	4	#Nguyªn liÖu lµm s¬n ®­îc lÊy tõ:	0	0	0	0	0	0	0
+489	4	#Cam th¶o cã vÞ:	0	0	0	0	0	0	0
+490	4	#Mét loµi th¶o méc th©n mÒm, m¸u tr¾ng, cã thÓ lµm thuèc ®ã lµ g×?	0	0	0	0	0	0	0
+491	4	#§ç träng trong ®«ng y th­êng ®Ó chØ:	0	0	0	0	0	0	0
+492	4	#Lo¹i th¶o mét cã thÓ ch÷a ®­îc bÖnh ®Ëu mïa lµ:	0	0	0	0	0	0	0
+493	4	#Trong ®«ng y ng­êi ta hay dïng: Kim, thñy, háa, thæ, méc ®Ó chØ ngò t¹ng, vËy phæi thuéc vÒ:	0	0	0	0	0	0	0
+494	4	#§éng vËt lóc t©m tr¹ng vui vÎ ®u«i cña chóng th­êng cã d¹ng:	0	0	0	0	0	0	0
+495	4	#Mét mãn ¨n chuyªn dµnh cho vua chóa ®ã lµ:	0	0	0	0	0	0	0
+496	4	#T¶o tÝa kÝ sinh ë:	0	0	0	0	0	0	0
+497	4	#Loµi chim bay nhanh nhÊt hiÖn nay lµ:	0	0	0	0	0	0	0
+498	4	#Loµi ®éng vËt cã thÓ tuyÖt thùc l©u nhÊt lµ:	0	0	0	0	0	0	0
+499	4	#§éng vËt th©n mÒm lín nhÊt lµ:	0	0	0	0	0	0	0
+500	4	#C¬ quan cã diÖn tÝch lín nhÊt:	0	0	0	0	0	0	0
+501	4	#Bé phËn cã c«ng dông nhiÒu nhÊt?	0	0	0	0	0	0	0
+502	4	#HÖ thùc vËt nµo d­íi ®©y thuéc hÖ thùc vËt cÊp cao?	0	0	0	0	0	0	0
+503	4	#§éng vËt leo trÌo cÊp cao lµ:	0	0	0	0	0	0	0
+504	4	#Loµi h¶i quy nhá nhÊt lµ:	0	0	0	0	0	0	0
+505	4	#HuyÕt ¸p kÕ ®Çu tiªn ®­îc dïng ®Ó do huyÕt ¸p ®éng vËt nµo?	0	0	0	0	0	0	0
+506	4	#C¸ chµy ®Î trøng vµo mïa nµo?	0	0	0	0	0	0	0

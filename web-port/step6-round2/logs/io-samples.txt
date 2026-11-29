@@ -1,0 +1,138 @@
+--- UiShell 125-145 ---
+extern int g_bRepresent3;
+#endif
+
+void UiCloseWndsOutGame(bool bAll);
+
+bool UiCloseWndsInGame(bool bAll);
+
+bool GetFileTimeVersionString(const char* pszFile, char* pszVersionString, int nSize)
+{
+    if (pszVersionString)
+        pszVersionString[0] = 0;
+    //---锟斤拷锟侥硷拷----
+    HANDLE	hFile = CreateFile(pszFile, GENERIC_READ, 0, NULL,
+                                 OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, NULL);
+    if (hFile == INVALID_HANDLE_VALUE)
+        return false;
+
+    FILETIME	time, FileTime;
+    SYSTEMTIME	SysTime;
+    if (::GetFileTime(hFile, NULL, NULL, &time) == FALSE)
+    {
+        CloseHandle(hFile);
+        return false;
+    }
+    CloseHandle(hFile);
+    hFile = NULL;
+--- CCR32C usage ---
+--- KIniFile backend ---
+KIniFile.cpp
+KIniFile.h
+13:#include "KFile.h"
+14:#include "KFilePath.h"
+272:	KFile		File;
+330:	KFile		File;
+--- KFilePath ---
+--- screenshot/save ---
+1298:	// accessor SaveScreenToFile() in this file already uses to read the
+1320:bool KRepresentShell2::SaveScreenToFile(const char* pszName)
+1379:bool KRepresentShell2::SaveScreenToFile(const char* pszName, ScreenFileType eType, unsigned int nQuality)
+--- KFile.h linux guard / API ---
+17:class KFile
+--- KPakList file access ---
+Engine/Src/KPakList.cpp:12:#include "KFilePath.h"
+Engine/Src/KPakList.cpp:196:				m_PakFilePtrList[m_nPakNumber] = new XPackFile;
+Engine/Src/KPakList.h:13:#include "XPackFile.h"
+Engine/Src/KPakList.h:38:	XPackFile*			m_PakFilePtrList[MAX_PAK];
+KPakData.cpp
+KPakData.h
+KPakFile.cpp
+KPakFile.h
+KPakList.cpp
+KPakList.h
+KPakMake.cpp
+KPakMake.h
+KPakTool.cpp
+KPakTool.h
+XPackFile.cpp
+XPackFile.h
+ZPackFile.cpp
+ZPackFile.h
+ZSPRPackFile.cpp
+ZSPRPackFile.h
+--- KFile data source: pak or disk? KFile.cpp 60-110 ---
+	if (m_hFile != NULL)
+		Close();
+
+	// get full path name
+	g_GetFullPath(PathName, FileName);
+/*#ifndef WIN32
+	char *name_ptr = PathName;
+	while(*name_ptr) {
+		if(*name_ptr == '\\') *name_ptr = '/';
+		name_ptr++;
+	}
+#endif
+	// Open the file for read
+	m_hFile = CreateFile(
+		PathName,		// pointer to name of the file with path
+		GENERIC_READ,	// access (read-write) mode
+		FILE_SHARE_READ,// share mode
+		NULL,			// pointer to security attributes
+		OPEN_EXISTING,	// how to create
+		FILE_ATTRIBUTE_NORMAL,// file attributes
+		NULL);			// template file*/
+#ifndef WIN32
+        char *ptr = PathName;
+        while(*ptr) {
+          if(*ptr == '\\') *ptr = '/';
+          ptr++;
+        }
+
+		//open lower case file for linux
+		char lcasePathName[MAXPATH];
+		char szRootPath[MAXPATH];
+		g_GetRootPath(szRootPath);
+		strcpy(lcasePathName, PathName);
+		if (memcmp(lcasePathName, szRootPath, strlen(szRootPath)) == 0)
+			strlwr(lcasePathName + strlen(szRootPath));
+		else
+			strlwr(lcasePathName);
+		if (NULL == (m_hFile = fopen(lcasePathName, "rb")))
+#endif
+	m_hFile = fopen(PathName, "rb");
+
+	// check file handle
+	//if (m_hFile == INVALID_HANDLE_VALUE)
+	//	return FALSE;
+
+	if (m_hFile == NULL)
+	{
+		return FALSE;
+	}
+	
+	return TRUE;
+--- who opens pak: XPackFile users ---
+Engine/Src/KPakFile.h
+Engine/Src/KPakList.cpp
+Engine/Src/KPakList.h
+Engine/Src/XPackFile.cpp
+Engine/Src/XPackFile.h
+--- ZPackFile/ZSPR users ---
+./Engine/Src/KImageRes.cpp
+./Engine/Src/KPakMake.cpp
+(none above = dead/legacy)
+--- KFile::Open pak-first? ---
+--- KPakFile role ---
+12:#include "KFile.h"
+14:#include "XPackFile.h"
+34:	KFile		m_File;			// 真实文件(不在包中)
+--- XPackFile CreateFile line ---
+95:	m_hFile = ::CreateFile(pszPackFileName, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+107:		if (::ReadFile(m_hFile, &Header, sizeof(Header), &dwReaded, NULL) == FALSE)
+126:			::SetFilePointer(m_hFile, Header.uIndexTableOffset, NULL, FILE_BEGIN) != Header.uIndexTableOffset)
+130:		if (::ReadFile(m_hFile, m_pIndexList, dwListSize, &dwReaded, NULL) == FALSE)
+222:		::SetFilePointer(m_hFile, uOffset, 0, FILE_BEGIN) == uOffset)
+224:		if (ReadFile(m_hFile, pBuffer, uSize, &dwReaded, NULL))
+--- KPakMake/KPakTool = tools? ---

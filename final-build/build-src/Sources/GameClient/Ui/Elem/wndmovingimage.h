@@ -1,0 +1,1 @@
+WndMovingImage.h

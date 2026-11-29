@@ -1,0 +1,21 @@
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:325:#define Lua_OpenBaseLib(L)				 lua_baselibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:326:#define Lua_OpenIOLib(L)				 lua_iolibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:327:#define Lua_OpenStrLib(L)				 lua_strlibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:328:#define Lua_OpenMathLib(L)				 lua_mathlibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:329:#define Lua_OpenDBLib(L)				 lua_dblibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:362:LUALIB_API void lua_baselibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:363:LUALIB_API void lua_iolibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:364:LUALIB_API void lua_strlibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:365:LUALIB_API void lua_mathlibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/LuaLib.h:366:LUALIB_API void lua_dblibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lua.h:326:#define Lua_OpenBaseLib(L)				 lua_baselibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lua.h:327:#define Lua_OpenIOLib(L)				 lua_iolibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lua.h:328:#define Lua_OpenStrLib(L)				 lua_strlibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lua.h:329:#define Lua_OpenMathLib(L)				 lua_mathlibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lua.h:330:#define Lua_OpenDBLib(L)				 lua_dblibopen(L)
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lualibDll.h:40:LUALIB_API void lua_baselibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lualibDll.h:41:LUALIB_API void lua_iolibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lualibDll.h:42:LUALIB_API void lua_strlibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lualibDll.h:43:LUALIB_API void lua_mathlibopen (lua_State *L);
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Include/lualibDll.h:44:LUALIB_API void lua_dblibopen (lua_State *L);
+--- setjmp note: emscripten default ---

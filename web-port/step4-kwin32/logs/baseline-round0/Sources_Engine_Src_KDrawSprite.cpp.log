@@ -1,0 +1,5 @@
+In file included from /home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KDrawSprite.cpp:9:
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/Engine/Src/KWin32.h:25:12: fatal error: 'winsock2.h' file not found
+   25 |                 #include <winsock2.h>
+      |                          ^~~~~~~~~~~~
+1 error generated.

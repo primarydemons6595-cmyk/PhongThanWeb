@@ -1,0 +1,6292 @@
+
+================================================================================
+FILE Sources/Engine/Src/KCanvas.cpp (1340 lines)
+
+--- Sources/Engine/Src/KCanvas.cpp:82 ---
+76: 			g_DrawSprite3LevelAlpha(pNode, pCanvas);
+77: 			break;
+78: 		}
+79: 	}
+80: 	__except(EXCEPTION_EXECUTE_HANDLER)
+81: 	{
+82: 		__asm emms
+83: 		pCanvas->UnlockCanvas();
+84: 	}
+85: }
+86: //---------------------------------------------------------------------------
+87: // 函数:	KCanvas
+88: // 功能:	购造函数
+89: // 参数:	void
+90: // 返回:	void
+91: //---------------------------------------------------------------------------
+92: KCanvas::KCanvas()
+93: {
+94: 	g_pCanvas = this;
+95: 	m_nWidth = 0;
+96: 	m_nHeight = 0;
+97: 	m_nMask16 = 0;
+98: 	m_nMask32 = 0;
+99: 	m_bChanged = TRUE;
+100: 	m_pSurface = NULL;
+101: //	m_nSubCols = 0;
+102: //	m_nSubRows = 0;
+103: }
+104: 
+105: KCanvas::~KCanvas()
+106: {
+107: 	Terminate();
+108: }
+109: //---------------------------------------------------------------------------
+110: // 函数:	Init canvas
+111: // 功能:	初始化canvas
+112: // 参数:	nWidth, nHeight
+113: // 返回:	void
+114: //---------------------------------------------------------------------------
+115: bool KCanvas::Init(int nWidth, int nHeight)
+116: {
+117: 	Terminate();
+118: 
+119: 	m_nWidth = nWidth;
+120: 	m_nHeight = nHeight;
+121: 	m_ClipRect.left = 0;
+122: 	m_ClipRect.top = 0;
+123: 	m_ClipRect.right = m_nWidth;
+124: 	m_ClipRect.bottom = m_nHeight;
+125: 
+126: 	if (g_pDirectDraw && (nWidth % 4 == 0))
+127: 	{
+128: 		m_nMask16 = g_pDirectDraw->GetRGBBitMask16();
+129: 		m_nMask32 = g_pDirectDraw->GetRGBBitMask32();
+130: 		m_nScreenWidth  = g_pDirectDraw->GetScreenWidth();
+131: 		m_nScreenHeight = g_pDirectDraw->GetScreenHeight();
+132: 		m_nScreenPitch = g_pDirectDraw->GetScreenPitch();
+133: 		m_dwScreenMode = g_pDirectDraw->GetScreenMode();
+134: 
+135: 		m_pSurface = g_pDirectDraw->CreateSurface(m_nWidth, m_nHeight);
+136: 	}
+137: //	m_pCanvasAlloc = m_Canvas.Alloc(m_nPitch * m_nHeight + 256);
+138: //  unsigned long ulAddress = (unsigned long)m_pCanvasAlloc;
+139: //	ulAddress = (ulAddress + 255) / 256 * 256;
+140: //	m_pCanvas = (PVOID)ulAddress;
+141: //	m_pCanvas = m_pCanvasAlloc;
+142: 
+143: //	m_nSubCols = m_nWidth / BLOCK_WIDTH;
+144: //	m_nSubRows = m_nHeight / BLOCK_HEIGHT;
+145: //	m_SubCanvas.Alloc(m_nSubCols * m_nSubRows * sizeof(KSubCanvas));
+146: //	m_SubCanvas.Zero();// clear sub canvas
+147: 	return (m_pSurface != NULL);
+148: }
+149: 
+150: void KCanvas::Terminate()
+151: {
+152: 	if (m_pSurface)
+153: 	{
+154: 		m_pSurface->Release();
+155: 		m_pSurface = NULL;
+156: 	}
+157: }
+158: 
+159: /*
+160: //---------------------------------------------------------------------------
+161: // 函数:	Sub Mark Changed
+162: // 功能:	
+163: // 参数:	void
+164: // 返回:	void
+165: //---------------------------------------------------------------------------
+166: void KCanvas::SubMarkChanged()
+167: {
+168: 	KSubCanvas* pSubCanvas = (KSubCanvas*)m_SubCanvas.GetMemPtr();
+169: 	int n, i;
+170: 	for (n = 0; n < m_nSubCols * m_nSubRows; n++)
+171: 	{
+
+--- Sources/Engine/Src/KCanvas.cpp:417 ---
+411: 			long nHeight = desc.dwHeight;
+412: 			WORD FillColor[4];
+413: 			FillColor[0] = wColor;
+414: 			FillColor[1] = wColor;
+415: 			FillColor[2] = wColor;
+416: 			FillColor[3] = wColor;
+417: 			__asm
+418: 			{
+419: 				lea		edi, FillColor
+420: 				movq	mm0, [edi]
+421: 				mov		esi, desc.lpSurface
+422: 				mov		eax, desc.dwWidth
+423: 				shr		eax, 3
+424: 				mov		ebx, desc.dwHeight
+425: 				mul		ebx
+426: 			loc_fill_loop:
+427: 				movq	[esi], mm0
+428: 				movq	[esi + 8], mm0
+429: 				add		esi, 16
+430: 
+431: 				dec     eax
+432: 				jnz		loc_fill_loop
+433: 				emms
+434: 			}
+435: 		}
+436: 	}*/
+437: }
+438: 
+439: //---------------------------------------------------------------------------
+440: // 函数:	Update canvas
+441: // 功能:	刷新画布
+442: // 参数:	void
+443: // 返回:	void
+444: //---------------------------------------------------------------------------
+445: void KCanvas::UpdateCanvas()
+446: {
+447: /*	SubMarkChanged();
+448: 	KDrawNode* pNode;
+449: 	while (pNode = (KDrawNode *)m_DrawList.GetHead())
+450: 	{
+451: 		if (TRUE)//pNode->m_bChanged)
+452: 			pNode->m_pDrawFunc(pNode, this);
+453: 		pNode->Remove();
+454: 		g_MemManager.Free(pNode);
+455: 	}*/
+456: }
+457: /*
+458: //---------------------------------------------------------------------------
+459: // 函数:	Update Screen Zoom
+460: // 功能:	刷新屏幕
+461: // 参数:	void
+462: // 返回:	void
+463: //---------------------------------------------------------------------------
+464: void KCanvas::UpdateScreen(LPRECT lpRect)
+465: {
+466: 	int cx = lpRect->left;
+467: 	int cy = lpRect->top;
+468: 	int width = lpRect->right - lpRect->left;
+469: 	int height = lpRect->bottom - lpRect->top;
+470: 	PWORD pScreenBuf = (PWORD)g_pDirectDraw->LockPrimaryBuffer();
+471: 	PWORD pCanvasBuf = (PWORD)m_pCanvas;
+472: 	int sx, sy;
+473: 	for (sy = 0; sy < m_nScreenHeight; sy++)
+474: 		for (sx = 0; sx < m_nScreenWidth; sx++)
+475: 			pScreenBuf[sx + sy * m_nScreenPitch / 2] = 
+476: 			pCanvasBuf[sx * width / m_nScreenWidth + cx +
+477: 			(sy * height / m_nScreenHeight + cy ) * m_nWidth];
+478: 	g_pDirectDraw->UnLockPrimaryBuffer();
+479: 	m_SubCanvas.Zero();// clear sub canvas
+480: }*/
+481: 
+482: //---------------------------------------------------------------------------
+483: // 函数: 把Surface整个Blt到画布上
+484: // 参数: pDest画布目标位置
+485: //---------------------------------------------------------------------------
+486: void KCanvas::BltSurface(LPDIRECTDRAWSURFACE pSurface, RECT* pDestRect)
+487: {
+488: 	if (m_pSurface && pSurface && pDestRect)
+489: 	{
+490: 		m_pSurface->Blt(pDestRect, pSurface, NULL, DDBLT_WAIT, NULL);
+491: 	}
+492: }
+493: 
+494: //---------------------------------------------------------------------------
+495: // 函数:	Blit canvas to back buffer
+496: // 功能:	把Canvas的内容Copy到显存的BackBuffer上
+497: // 参数:	LPRECT
+498: // 返回:	void
+499: //---------------------------------------------------------------------------
+500: inline void KCanvas::UpdateBackBuffer(LPRECT lpRect)
+501: {
+502:     if (m_dwScreenMode == WINDOWMODE) {
+503:         HWND window=g_GetDrawHWnd();RECT client;
+504:         if (!m_pSurface || !window || IsIconic(window) ||
+505:             !GetClientRect(window,&client) || client.right<=0 || client.bottom<=0) return;
+506:         if(g_pDirectDraw && g_pDirectDraw->PresentWindowCanvas(m_pSurface,window))return;
+
+--- Sources/Engine/Src/KCanvas.cpp:568 ---
+562: 	
+563: 	long line_esi = m_nPitch - width * 2;
+564: 	long line_edi = m_nScreenPitch - width * 2;
+565: 
+566: 
+567: 
+568: 	__asm
+569: 	{
+570: 		mov		esi, pCanvasBuf
+571: 		mov		edi, pScreenBuf
+572: 		mov		ebx, width
+573: 		mov		edx, height
+574: 
+575: loc_back_loop1:
+576: 		mov		ecx, ebx
+577: 		shr		ecx, 3
+578: 		jcxz	loc_back_loop3
+579: 
+580: loc_back_loop2:
+581: 		movq	mm0, [esi]
+582: 		movq    mm1, [esi + 8]
+583: 		add		esi, 16
+584:         
+585:         movq	[edi], mm0
+586:         movq	[edi + 8], mm1
+587:         add     edi, 16
+588: 
+589:         dec     ecx
+590: 		jnz		loc_back_loop2
+591: 
+592: loc_back_loop3:
+593: 		mov		ecx, ebx
+594: 		and		ecx, 7
+595: 		rep		movsw
+596: 
+597: 		add		esi, line_esi
+598: 		add		edi, line_edi
+599:         dec     edx
+600: 		jnz		loc_back_loop1
+601: 		emms
+602: 	}
+603: 
+604: 	
+605: //	__asm
+606: //	{
+607: //		mov		esi, pCanvasBuf
+608: //		mov		edi, pScreenBuf
+609: //		mov		ebx, width
+610: //		mov		edx, height
+611: //
+612: //loc_back_loop1:
+613: //		mov		ecx, ebx
+614: //		shr		ecx, 2
+615: //		jcxz	loc_back_loop3
+616: //
+617: //loc_back_loop2:
+618: //		movq	mm0, [esi]
+619: //		add		esi, 8
+620: //		movq	[edi], mm0
+621: //		add		edi, 8
+622: //		dec		ecx
+623: //		jnz		loc_back_loop2
+624: //
+625: //loc_back_loop3:
+626: //		mov		ecx, ebx
+627: //		and		ecx, 3
+628: //		rep		movsw
+629: //		add		esi, line_esi
+630: //		add		edi, line_edi
+631: //		dec		edx
+632: //		jnz		loc_back_loop1
+633: //		emms
+634: //	}
+635: 
+636: 	g_pDirectDraw->UnLockBackBuffer();
+637: 	g_pDirectDraw->UpdateScreen(&rc);*/
+638: }
+639: //---------------------------------------------------------------------------
+640: // 函数:	Blit Canvas to front buffer
+641: // 功能:	把Canvas的内容Copy到主显存上
+642: // 参数:	LPRECT
+643: // 返回:	void
+644: //---------------------------------------------------------------------------
+645: inline void KCanvas::UpdateFrontBuffer(LPRECT lpRect)
+646: {
+647: 	RECT	SrcRc, DestRc;
+648: 	if (lpRect == NULL)
+649: 	{
+650: 		SrcRc.left = 0;
+651: 		SrcRc.top = 0;
+652: 		SrcRc.right = m_nWidth;
+653: 		SrcRc.bottom = m_nHeight;
+654: 	}
+655: 	else
+656: 	{
+657: 		SrcRc = *lpRect;
+
+--- Sources/Engine/Src/KCanvas.cpp:605 ---
+599:         dec     edx
+600: 		jnz		loc_back_loop1
+601: 		emms
+602: 	}
+603: 
+604: 	
+605: //	__asm
+606: //	{
+607: //		mov		esi, pCanvasBuf
+608: //		mov		edi, pScreenBuf
+609: //		mov		ebx, width
+610: //		mov		edx, height
+611: //
+612: //loc_back_loop1:
+613: //		mov		ecx, ebx
+614: //		shr		ecx, 2
+615: //		jcxz	loc_back_loop3
+616: //
+617: //loc_back_loop2:
+618: //		movq	mm0, [esi]
+619: //		add		esi, 8
+620: //		movq	[edi], mm0
+621: //		add		edi, 8
+622: //		dec		ecx
+623: //		jnz		loc_back_loop2
+624: //
+625: //loc_back_loop3:
+626: //		mov		ecx, ebx
+627: //		and		ecx, 3
+628: //		rep		movsw
+629: //		add		esi, line_esi
+630: //		add		edi, line_edi
+631: //		dec		edx
+632: //		jnz		loc_back_loop1
+633: //		emms
+634: //	}
+635: 
+636: 	g_pDirectDraw->UnLockBackBuffer();
+637: 	g_pDirectDraw->UpdateScreen(&rc);*/
+638: }
+639: //---------------------------------------------------------------------------
+640: // 函数:	Blit Canvas to front buffer
+641: // 功能:	把Canvas的内容Copy到主显存上
+642: // 参数:	LPRECT
+643: // 返回:	void
+644: //---------------------------------------------------------------------------
+645: inline void KCanvas::UpdateFrontBuffer(LPRECT lpRect)
+646: {
+647: 	RECT	SrcRc, DestRc;
+648: 	if (lpRect == NULL)
+649: 	{
+650: 		SrcRc.left = 0;
+651: 		SrcRc.top = 0;
+652: 		SrcRc.right = m_nWidth;
+653: 		SrcRc.bottom = m_nHeight;
+654: 	}
+655: 	else
+656: 	{
+657: 		SrcRc = *lpRect;
+658: 	}
+659: 
+660: 	if (GetUpdateRect(&SrcRc, &DestRc))
+661: 	{
+662: 		g_pDirectDraw->BltToFrontBuffer(m_pSurface, &DestRc, &SrcRc);
+663: 		g_pDirectDraw->UpdateScreen(&DestRc);
+664: 	}
+665: 
+666: /*
+667: 	RECT rc = *lpRect;
+668: 	
+669: 	g_ClientToScreen(&rc);
+670: 	int cx = (rc.left < 0)?(lpRect->left - rc.left):lpRect->left;
+671: 	int cy = (rc.top < 0)?(lpRect->top - rc.top):lpRect->top;
+672: 	if (!RectClip(&rc))
+673: 		return;
+674: 	
+675: 	int x = rc.left;
+676: 	int y = rc.top;
+677: 	int width = rc.right - rc.left;
+678: 	int height = rc.bottom - rc.top;
+679: 
+680:     //g_pDirectDraw->WaitForVerticalBlankBegin();
+681:     //g_pDirectDraw->WaitForVerticalBlankEnd();
+682: 
+683: 	
+684: 	char* pScreenBuf = (char*)g_pDirectDraw->LockPrimaryBuffer();
+685: 	if (pScreenBuf == NULL)
+686: 		return;
+687: 	pScreenBuf = pScreenBuf + y * m_nScreenPitch + x * 2;
+688: 	
+689: 	char* pCanvasBuf = (char*)m_pCanvas;
+690: 	pCanvasBuf = pCanvasBuf + cy * m_nPitch + cx * 2;
+691: 	
+692: 	long line_esi = m_nPitch - width * 2;
+693: 	long line_edi = m_nScreenPitch - width * 2;
+694: 
+
+--- Sources/Engine/Src/KCanvas.cpp:695 ---
+689: 	char* pCanvasBuf = (char*)m_pCanvas;
+690: 	pCanvasBuf = pCanvasBuf + cy * m_nPitch + cx * 2;
+691: 	
+692: 	long line_esi = m_nPitch - width * 2;
+693: 	long line_edi = m_nScreenPitch - width * 2;
+694: 
+695: 	__asm
+696: 	{
+697: 		mov		esi, pCanvasBuf
+698: 		mov		edi, pScreenBuf
+699: 		mov		ebx, width
+700: 		mov		edx, height
+701: 
+702: loc_front_loop1:
+703: 		mov		ecx, ebx
+704: 		shr		ecx, 3
+705: 		jcxz	loc_front_loop3
+706: 
+707: loc_front_loop2:
+708: 		movq	mm0, [esi]
+709: 		movq    mm1, [esi + 8]
+710: 		add		esi, 16
+711:         
+712:         movq	[edi], mm0
+713:         movq	[edi + 8], mm1
+714:         add     edi, 16
+715: 
+716: 		dec		ecx
+717: 		jnz		loc_front_loop2
+718: 
+719: loc_front_loop3:
+720: 		mov		ecx, ebx
+721: 		and		ecx, 7
+722: 		rep		movsw
+723: 
+724: 		add		esi, line_esi
+725: 		add		edi, line_edi
+726: 		dec		edx
+727: 		jnz		loc_front_loop1
+728: 		emms
+729: 	}
+730: 	
+731: //	__asm
+732: //	{
+733: //		mov		esi, pCanvasBuf
+734: //		mov		edi, pScreenBuf
+735: //		mov		ebx, width
+736: //		mov		edx, height
+737: //
+738: //loc_front_loop1:
+739: //		mov		ecx, ebx
+740: //		shr		ecx, 2
+741: //		jcxz	loc_front_loop3
+742: //
+743: //loc_front_loop2:
+744: //		movq	mm0, [esi]
+745: //		add		esi, 8
+746: //		movq	[edi], mm0
+747: //		add		edi, 8
+748: //		dec		ecx
+749: //		jnz		loc_front_loop2
+750: //
+751: //loc_front_loop3:
+752: //		mov		ecx, ebx
+753: //		and		ecx, 3
+754: //		rep		movsw
+755: //		add		esi, line_esi
+756: //		add		edi, line_edi
+757: //		dec		edx
+758: //		jnz		loc_front_loop1
+759: //		emms
+760: //	}
+761: 
+762: 	g_pDirectDraw->UnLockPrimaryBuffer();*/
+763: }
+764: 
+765: //---------------------------------------------------------------------------
+766: // 函数:	Update Screen
+767: // 功能:	刷新屏幕
+768: // 参数:	void
+769: // 返回:	void
+770: //---------------------------------------------------------------------------
+771: void KCanvas::UpdateScreen()
+772: {
+773: /*	KSubCanvas* pSubCanvas = (KSubCanvas*)m_SubCanvas.GetMemPtr();
+774: 	RECT rc;
+775: 	int row, col;
+776: 	for (row = 0; row < m_nSubRows; row++)
+777: 	{
+778: 		for (col = 0; col < m_nSubCols; col++)
+779: 		{
+780: 			if (TRUE)//pSubCanvas->changed)
+781: 			{
+782: 				rc.left = col * BLOCK_WIDTH;
+783: 				rc.right = rc.left + BLOCK_WIDTH;
+784: 				rc.top = row * BLOCK_HEIGHT;
+
+--- Sources/Engine/Src/KCanvas.cpp:731 ---
+725: 		add		edi, line_edi
+726: 		dec		edx
+727: 		jnz		loc_front_loop1
+728: 		emms
+729: 	}
+730: 	
+731: //	__asm
+732: //	{
+733: //		mov		esi, pCanvasBuf
+734: //		mov		edi, pScreenBuf
+735: //		mov		ebx, width
+736: //		mov		edx, height
+737: //
+738: //loc_front_loop1:
+739: //		mov		ecx, ebx
+740: //		shr		ecx, 2
+741: //		jcxz	loc_front_loop3
+742: //
+743: //loc_front_loop2:
+744: //		movq	mm0, [esi]
+745: //		add		esi, 8
+746: //		movq	[edi], mm0
+747: //		add		edi, 8
+748: //		dec		ecx
+749: //		jnz		loc_front_loop2
+750: //
+751: //loc_front_loop3:
+752: //		mov		ecx, ebx
+753: //		and		ecx, 3
+754: //		rep		movsw
+755: //		add		esi, line_esi
+756: //		add		edi, line_edi
+757: //		dec		edx
+758: //		jnz		loc_front_loop1
+759: //		emms
+760: //	}
+761: 
+762: 	g_pDirectDraw->UnLockPrimaryBuffer();*/
+763: }
+764: 
+765: //---------------------------------------------------------------------------
+766: // 函数:	Update Screen
+767: // 功能:	刷新屏幕
+768: // 参数:	void
+769: // 返回:	void
+770: //---------------------------------------------------------------------------
+771: void KCanvas::UpdateScreen()
+772: {
+773: /*	KSubCanvas* pSubCanvas = (KSubCanvas*)m_SubCanvas.GetMemPtr();
+774: 	RECT rc;
+775: 	int row, col;
+776: 	for (row = 0; row < m_nSubRows; row++)
+777: 	{
+778: 		for (col = 0; col < m_nSubCols; col++)
+779: 		{
+780: 			if (TRUE)//pSubCanvas->changed)
+781: 			{
+782: 				rc.left = col * BLOCK_WIDTH;
+783: 				rc.right = rc.left + BLOCK_WIDTH;
+784: 				rc.top = row * BLOCK_HEIGHT;
+785: 				rc.bottom = rc.top + BLOCK_HEIGHT;
+786: 				UpdateBackBuffer(&rc);
+787: 			}
+788: 			pSubCanvas->changed = 0;
+789: 			pSubCanvas->num = 0;
+790: 			pSubCanvas++;
+791: 		}
+792: 	}
+793: 	*/
+794: /*	RECT	rc;
+795: 	rc.top		= 0;
+796: 	rc.left		= 0;
+797: 	rc.bottom	= m_nHeight;
+798: 	rc.right	= m_nWidth;
+799: */
+800: 
+801:     //if (m_dwScreenMode == FULLSCREEN)
+802:     //{  
+803:     //    速度是快,但是会导致输入法闪烁  
+804:     //    UpdateFrontBuffer(&rc);
+805:     //    return;
+806:     //}
+807: 	//else
+808:     //{
+809:         UpdateBackBuffer(NULL);
+810:     //    return;
+811:     //}
+812: }
+813: 
+814: //---------------------------------------------------------------------------
+815: // 函数:	Draw pixel
+816: // 功能:	绘制象素
+817: // 参数:	nX, nY, nColor
+818: // 返回:	void
+819: //---------------------------------------------------------------------------
+820: void KCanvas::DrawPixel(int nX, int nY, int nColor)
+
+================================================================================
+FILE Sources/Engine/Src/KDrawBase.cpp (578 lines)
+
+--- Sources/Engine/Src/KDrawBase.cpp:40 ---
+34: 	if (lpBuffer == NULL)
+35: 		return;
+36: 
+37: 	RECT ClipRect;
+38: 	pCanvas->GetClipRect(&ClipRect);
+39: 
+40: 	__asm
+41: 	{
+42: 		mov		eax, nY
+43: 		cmp		eax, ClipRect.top
+44: 		jl		loc_PutPixel_exit
+45: 		cmp		eax, ClipRect.bottom
+46: 		jge		loc_PutPixel_exit
+47: 
+48: 		mov		ebx, nX
+49: 		cmp		ebx, ClipRect.left
+50: 		jl		loc_PutPixel_exit
+51: 		cmp		ebx, ClipRect.right
+52: 		jge		loc_PutPixel_exit
+53: 
+54: 		mov		ecx, nPitch
+55: 		mul		ecx
+56: 		add		eax, ebx
+57: 		add		eax, ebx
+58: 		mov		edi, lpBuffer
+59: 		add		edi, eax
+60: 		mov		eax, nColor
+61: 		mov		[edi], ax
+62: 
+63: 	loc_PutPixel_exit:
+64: 	}
+65: 	pCanvas->UnlockCanvas();
+66: }
+67: //---------------------------------------------------------------------------
+68: // :	PutPixelAlpha
+69: // :	ƴ͸ȵص
+70: // :	x			X
+71: //			y			Y
+72: //			color		ɫֵ
+73: //			alpha		Alphaֵ
+74: // :	void
+75: // ʽ:	(r1, g1, b1) ~ (r2, g2, b2) = (r3, g3, b3)
+76: //			r3 = (r1 * alpha + r2 * (32 - alpha)) / 32
+77: //			g3 = (g1 * alpha + g2 * (32 - alpha)) / 32
+78: //			b3 = (b1 * alpha + b2 * (32 - alpha)) / 32
+79: //---------------------------------------------------------------------------
+80: void g_DrawPixelAlpha(void* node, void* canvas)
+81: {
+82: 	KDrawNode* pNode = (KDrawNode *)node;
+83: 	KCanvas* pCanvas = (KCanvas *)canvas;
+84: 	long nX = pNode->m_nX;
+85: 	long nY = pNode->m_nY;
+86: 	long nColor = pNode->m_nColor;
+87: 	long nAlpha = pNode->m_nAlpha;
+88: 	long nMask32 = pCanvas->m_nMask32;
+89: 
+90: 	int nPitch;
+91: 	void* lpBuffer = pCanvas->LockCanvas(nPitch);
+92: 	if (lpBuffer == NULL)
+93: 		return;
+94: 
+95: 	RECT ClipRect;
+96: 	pCanvas->GetClipRect(&ClipRect);
+97: 
+98: 	__asm
+99: 	{
+100: 		mov     eax, nY
+101: 		cmp		eax, ClipRect.top
+102: 		jl		loc_PutPixelAlpha_exit
+103: 		cmp		eax, ClipRect.bottom
+104: 		jge		loc_PutPixelAlpha_exit
+105: 
+106: 		mov		ebx, nX
+107: 		cmp		ebx, ClipRect.left
+108: 		jl		loc_PutPixelAlpha_exit
+109: 		cmp		ebx, ClipRect.right
+110: 		jge		loc_PutPixelAlpha_exit
+111: 
+112: 		mov		ecx, nPitch
+113: 		mul		ecx
+114: 		add     eax, ebx
+115: 		add     eax, ebx
+116: 		mov		edi, lpBuffer
+117: 		add     edi, eax
+118: 
+119: 		mov     ax, [edi]
+120: 		mov		bx, ax
+121: 		sal		eax, 16
+122: 		mov		ax, bx
+123: 		and		eax, nMask32
+124: 
+125: 		mov		ecx, nColor
+126: 		mov		bx, cx
+127: 		sal		ecx, 16
+128: 		mov		cx, bx
+129: 		and		ecx, nMask32
+
+--- Sources/Engine/Src/KDrawBase.cpp:98 ---
+92: 	if (lpBuffer == NULL)
+93: 		return;
+94: 
+95: 	RECT ClipRect;
+96: 	pCanvas->GetClipRect(&ClipRect);
+97: 
+98: 	__asm
+99: 	{
+100: 		mov     eax, nY
+101: 		cmp		eax, ClipRect.top
+102: 		jl		loc_PutPixelAlpha_exit
+103: 		cmp		eax, ClipRect.bottom
+104: 		jge		loc_PutPixelAlpha_exit
+105: 
+106: 		mov		ebx, nX
+107: 		cmp		ebx, ClipRect.left
+108: 		jl		loc_PutPixelAlpha_exit
+109: 		cmp		ebx, ClipRect.right
+110: 		jge		loc_PutPixelAlpha_exit
+111: 
+112: 		mov		ecx, nPitch
+113: 		mul		ecx
+114: 		add     eax, ebx
+115: 		add     eax, ebx
+116: 		mov		edi, lpBuffer
+117: 		add     edi, eax
+118: 
+119: 		mov     ax, [edi]
+120: 		mov		bx, ax
+121: 		sal		eax, 16
+122: 		mov		ax, bx
+123: 		and		eax, nMask32
+124: 
+125: 		mov		ecx, nColor
+126: 		mov		bx, cx
+127: 		sal		ecx, 16
+128: 		mov		cx, bx
+129: 		and		ecx, nMask32
+130: 
+131: 		mov		ebx, nAlpha
+132: 		mul		ebx
+133: 		neg		ebx
+134: 		add		ebx, 0x20
+135: 		xchg	eax, ecx
+136: 		mul		ebx
+137: 		add		eax, ecx
+138: 		sar		eax, 5
+139: 
+140: 		and		eax, nMask32
+141: 		mov		bx, ax
+142: 		sar		eax, 16
+143: 		or		ax, bx
+144: 		mov     [edi], ax
+145: 
+146: 	loc_PutPixelAlpha_exit:
+147: 	}
+148: 	pCanvas->UnlockCanvas();
+149: }
+150: //---------------------------------------------------------------------------
+151: // :	DrawLine
+152: // :	ֱ
+153: // :	x1		X1
+154: //			x2		X2
+155: //			y1		Y1
+156: //			y2		Y2
+157: //			color	ɫֵ
+158: // :	void
+159: //---------------------------------------------------------------------------
+160: void g_DrawLine(void* node, void* canvas)
+161: {
+162: 	KDrawNode* pNode = (KDrawNode *)node;
+163: 	KCanvas* pCanvas = (KCanvas *)canvas;
+164: 	long x1 = pNode->m_nX;
+165: 	long y1 = pNode->m_nY;
+166: 	long x2 = pNode->m_nWidth;
+167: 	long y2 = pNode->m_nHeight;
+168: 	KDrawNode LineNode;
+169: 	LineNode.m_nColor = pNode->m_nColor;
+170: 
+171: 	long d, x, y, ax, ay, sx, sy, dx, dy;
+172: 	
+173: 	dx = x2 - x1;
+174: 	ax = abs(dx) << 1;
+175: 	sx = SIGN(dx);
+176: 	
+177: 	dy = y2 - y1;
+178: 	ay = abs(dy) << 1;
+179: 	sy = SIGN(dy);
+180: 	
+181: 	x  = x1;
+182: 	y  = y1;
+183: 	
+184: 	if (ax > ay) 
+185: 	{
+186: 		d = ay - (ax >> 1);
+187: 		while (x != x2)
+
+--- Sources/Engine/Src/KDrawBase.cpp:328 ---
+322: 		return;
+323: 
+324: 	// Ļһеƫ
+325: 	long ScreenOffset = nPitch - Clipper.width * 2;
+326: 
+327: 	// ƺĻ
+328: 	__asm
+329: 	{
+330: //---------------------------------------------------------------------------
+331: //   EDI ָĻƫ (ֽڼ)
+332: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+333: //---------------------------------------------------------------------------
+334: 		mov		eax, nPitch
+335: 		mov		ebx, Clipper.y
+336: 		mul		ebx
+337: 		mov     ebx, Clipper.x
+338: 		add		ebx, ebx
+339: 		add     eax, ebx
+340: 		mov		edi, lpBuffer
+341: 		add		edi, eax
+342: 		mov		ecx, Clipper.height
+343: //---------------------------------------------------------------------------
+344: //  eax = nColor
+345: //---------------------------------------------------------------------------
+346: 		mov		eax, nColor
+347: 		mov     bx, ax
+348: 		shl     eax,16
+349: 		mov     ax,bx
+350: //---------------------------------------------------------------------------
+351: //  color tranfer
+352: //---------------------------------------------------------------------------
+353: 
+354: 	loc_Clear_0001:
+355: 		push	ecx
+356: 		mov		edx, Clipper.width
+357: 		mov		ecx, edi
+358: 		shr		ecx, 1
+359: 		and		ecx, 1
+360: 		sub		edx, ecx
+361: 		rep		stosw
+362: 		mov		ecx, edx
+363: 		shr		ecx, 1
+364: 		rep		stosd
+365: 		adc		ecx, ecx
+366: 		rep		stosw
+367: 		add		edi, ScreenOffset
+368: 
+369: 		pop		ecx
+370: 		dec		ecx
+371: 		jnz		loc_Clear_0001
+372: 	}
+373: 	pCanvas->UnlockCanvas();
+374: }
+375: //---------------------------------------------------------------------------
+376: // :	Clear a region on canvas
+377: // :	ɫnColor
+378: // :	nX, nY, nWidth, nHeight, nColor
+379: // :	void
+380: //---------------------------------------------------------------------------
+381: void g_DotClear(void* node, void* canvas)
+382: {
+383: 	KDrawNode* pNode = (KDrawNode *)node;
+384: 	KCanvas* pCanvas = (KCanvas *)canvas;
+385: 
+386: 	long nX = pNode->m_nX;// x coord
+387: 	long nY = pNode->m_nY;// y coord
+388: 	long nWidth = pNode->m_nWidth;// width of sprite
+389: 	long nHeight = pNode->m_nHeight;// height of sprite
+390: 	int  nColor  = pNode->m_nColor;//  color
+391: 
+392: 	// Իвü
+393: 	KClipper Clipper;
+394: 	if (!pCanvas->MakeClip(nX, nY, nWidth, nHeight, &Clipper))
+395: 		return;
+396: 
+397: 	int nPitch;
+398: 	void* lpBuffer = pCanvas->LockCanvas(nPitch);
+399: 	if (lpBuffer == NULL)
+400: 		return;
+401: 
+402: 	// Ļһеƫ
+403: 	long ScreenOffset = nPitch - Clipper.width * 2;
+404: 
+405: 	
+406: 	// ƺĻ
+407: 	__asm
+408: 	{
+409: //---------------------------------------------------------------------------
+410: //   EDI ָĻƫ (ֽڼ)
+411: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+412: //---------------------------------------------------------------------------
+413: 		mov		eax, nPitch
+414: 		mov		ebx, Clipper.y
+415: 		mul		ebx
+416: 		mov     ebx, Clipper.x
+417: 		add		ebx, ebx
+
+--- Sources/Engine/Src/KDrawBase.cpp:407 ---
+401: 
+402: 	// Ļһеƫ
+403: 	long ScreenOffset = nPitch - Clipper.width * 2;
+404: 
+405: 	
+406: 	// ƺĻ
+407: 	__asm
+408: 	{
+409: //---------------------------------------------------------------------------
+410: //   EDI ָĻƫ (ֽڼ)
+411: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+412: //---------------------------------------------------------------------------
+413: 		mov		eax, nPitch
+414: 		mov		ebx, Clipper.y
+415: 		mul		ebx
+416: 		mov     ebx, Clipper.x
+417: 		add		ebx, ebx
+418: 		add     eax, ebx
+419: 		mov		edi, lpBuffer
+420: 		add		edi, eax
+421: 		mov		ecx, Clipper.height
+422: //---------------------------------------------------------------------------
+423: //  eax = nColor
+424: //---------------------------------------------------------------------------
+425: 		mov		eax, nColor
+426: //---------------------------------------------------------------------------
+427: //  color tranfer
+428: //---------------------------------------------------------------------------
+429: 
+430: loc_DotClear_0001:
+431: 		push	ecx
+432: 		mov		ecx, Clipper.width
+433: loc_DotClear_0002:
+434:         stosw
+435:         dec  ecx
+436:         jz   loc_DotClear_0003
+437:         inc     edi
+438: 		inc     edi
+439:         dec  ecx
+440:         jnz   loc_DotClear_0002
+441: loc_DotClear_0003:
+442: 		add		edi, ScreenOffset
+443: 		pop		ecx
+444: 		dec		ecx
+445:         jz      loc_DotClear_0006 
+446: 
+447: 		push	ecx
+448: 		mov		ecx, Clipper.width
+449: loc_DotClear_0004:
+450: 		inc     edi
+451:         inc     edi
+452: 		dec     ecx
+453: 		jz      loc_DotClear_0005
+454:         stosw
+455:         dec  ecx
+456:         jnz   loc_DotClear_0004
+457: loc_DotClear_0005:
+458: 		add		edi, ScreenOffset
+459: 		pop		ecx
+460: 		dec		ecx
+461: 		jnz		loc_DotClear_0001
+462: loc_DotClear_0006:
+463: 	}
+464: 	pCanvas->UnlockCanvas();
+465: }
+466: 
+467: 
+468: 
+469: //---------------------------------------------------------------------------
+470: // :	Clear a region on canvas with alpha
+471: // :	ɫnColoralpha
+472: // :	nX, nY, nWidth, nHeight, nColor,nAlpha
+473: // :	void
+474: // Modify By Freeway Chen in 2003.7.6, USE MMX Register
+475: //---------------------------------------------------------------------------
+476: void g_ClearAlpha(void* node, void* canvas)
+477: {
+478: 	KDrawNode* pNode = (KDrawNode *)node;
+479: 	KCanvas* pCanvas = (KCanvas *)canvas;
+480: 
+481: 	long nX = pNode->m_nX;// x coord
+482: 	long nY = pNode->m_nY;// y coord
+483: 	long nWidth = pNode->m_nWidth;// width of sprite
+484: 	long nHeight = pNode->m_nHeight;// height of sprite
+485: 	int  nColor  = pNode->m_nColor;//  color
+486: 	long nAlpha = pNode->m_nAlpha;
+487: 	long nMask32 = pCanvas->m_nMask32;
+488: 
+489: 	// Իвü
+490: 	KClipper Clipper;
+491: 	if (!pCanvas->MakeClip(nX, nY, nWidth, nHeight, &Clipper))
+492: 		return;
+493: 
+494: 	int nPitch;
+495: 	void* lpBuffer = pCanvas->LockCanvas(nPitch);
+496: 	if (lpBuffer == NULL)
+
+--- Sources/Engine/Src/KDrawBase.cpp:503 ---
+497: 		return;
+498: 
+499: 	// Ļһеƫ
+500: 	long ScreenOffset = nPitch - Clipper.width * 2;
+501: 	
+502: 	// ƺĻ
+503: 	__asm
+504: 	{
+505: //---------------------------------------------------------------------------
+506: //   EDI ָĻƫ (ֽڼ)
+507: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+508: //---------------------------------------------------------------------------
+509: 		mov		eax, nPitch
+510: 		mov		ebx, Clipper.y
+511: 		mul		ebx
+512: 		mov     ebx, Clipper.x
+513: 		add		ebx, ebx
+514: 		add     eax, ebx
+515: 		mov		edi, lpBuffer
+516: 		add		edi, eax
+517:         
+518:         mov     esi, nMask32    // esi:  nMask32
+519: 
+520: 		mov		ecx, nColor
+521: 		mov		bx, cx
+522: 		sal		ecx, 16
+523: 		mov		cx, bx
+524: 		and		ecx, esi        // esi:  nMask32
+525:         movd    mm1, ecx        // mm1: nMaskColor
+526: 
+527:         mov     ecx, nAlpha
+528:         mov     eax, 0x20
+529:         movd    mm3, ecx        // mm3: nAlpha
+530:         sub     eax, ecx
+531:         movd    ecx, mm1        // mm1: nMaskColor
+532:         imul    eax, ecx      
+533:         movd    mm1, eax        // mm1: nMaskColor * (32 - nAlpha)
+534: 
+535: 		mov		ecx, Clipper.height
+536: 
+537:         movd    mm6, Clipper.width
+538: 
+539: //---------------------------------------------------------------------------
+540: //  color tranfer
+541: //---------------------------------------------------------------------------
+542: 
+543: loc_ClearAlpha_0001:
+544: 		movd    mm7, ecx 
+545: 		movd	edx, mm6        // Clipper.width
+546: 
+547: loc_ClearAlpha_0002:
+548:   	    mov     ax, [edi]
+549: 		mov		cx, ax
+550: 		sal		eax, 16
+551: 		movd	ebx, mm3        // mm3: nAlpha
+552: 		mov		ax, cx
+553: 		and		eax, esi        // esi:  nMask32 
+554: 
+555: 		imul	eax, ebx
+556:         movd    ecx, mm1          // mm1: nMaskColor * (32 - nAlpha)
+557: 		add		eax, ecx
+558: 		sar		eax, 5
+559: 		and		eax, esi         // esi:  nMask32
+560: 
+561: 		mov		bx, ax
+562: 		sar		eax, 16
+563:         add     edi, 2 
+564: 		or		ax, bx
+565:         dec		edx
+566: 		mov     [edi - 2], ax
+567: 		jnz		loc_ClearAlpha_0002
+568:          		
+569: 
+570: 		movd    ecx, mm7
+571: 		add		edi, ScreenOffset
+572: 		dec		ecx
+573: 		jnz		loc_ClearAlpha_0001
+574:         emms
+575: 	}
+576: 	pCanvas->UnlockCanvas();
+577: }
+578: //---------------------------------------------------------------------------
+
+================================================================================
+FILE Sources/Engine/Src/KDrawSprite.cpp (2143 lines)
+
+--- Sources/Engine/Src/KDrawSprite.cpp:43 ---
+37: 	void* pSprite = pNode->m_pBitmap;	// sprite pointer
+38: 	long nMask32 = pCanvas->m_nMask32;	// rgb mask32
+39: 	long nBuffNextLine = nPitch - Clipper.width * 2;// next line add
+40: 	long nSprSkip = pNode->m_nWidth * Clipper.top + Clipper.left;
+41: 	long nSprSkipPerLine = Clipper.left + Clipper.right;
+42: 
+43: 	__asm
+44: 	{
+45: 		//ʹediָbuffer,	(ֽڼ)	
+46: 		mov		edi, pBuffer
+47: 		mov		eax, Clipper.x
+48: 		add		edi, eax
+49: 		add		edi, eax
+50: 
+51: 		//ʹesiָͼ,(nSprSkipͼ)
+52: 		mov		esi, pSprite
+53: 		//_SkipSpriteAheadContent_:
+54: 		{
+55: 			mov		edx, nSprSkip
+56: 			or		edx, edx
+57: 			jz		_SkipSpriteAheadContentEnd_
+58: 
+59: 			_SkipSpriteAheadContentLocalStart_:
+60: 			{
+61: 				read_alpha_2_ebx_run_length_2_eax
+62: 				or		ebx, ebx
+63: 				jnz		_SkipSpriteAheadContentLocalAlpha_
+64: 				sub		edx, eax
+65: 				jg		_SkipSpriteAheadContentLocalStart_
+66: 				neg		edx
+67: 				jmp		_SkipSpriteAheadContentEnd_
+68: 
+69: 				_SkipSpriteAheadContentLocalAlpha_:
+70: 				{
+71: 					add		esi, eax
+72: 					sub		edx, eax
+73: 					jg		_SkipSpriteAheadContentLocalStart_
+74: 					add		esi, edx
+75: 					neg		edx
+76: 					jmp		_SkipSpriteAheadContentEnd_
+77: 				}
+78: 			}
+79: 		}
+80: 		_SkipSpriteAheadContentEnd_:
+81: 
+82: 		mov		eax, nSprSkipPerLine
+83: 		or		eax, eax
+84: 		jnz		_DrawPartLineSection_	//if (nSprSkipPerLine) goto _DrawPartLineSection_
+85: 
+86: 		//_DrawFullLineSection_:
+87: 		{
+88: 			//Ϊspriteѹе˴edxΪ0spriteѹ_DrawFullLineSection_			
+89: 			_DrawFullLineSection_Line_:
+90: 			{
+91: 				mov		edx, Clipper.width
+92: 				_DrawFullLineSection_LineLocal_:
+93: 				{
+94: 					read_alpha_2_ebx_run_length_2_eax
+95: 
+96: 					or		ebx, ebx
+97: 					jnz		_DrawFullLineSection_LineLocal_Alpha_
+98: 					add		edi, eax
+99: 					add		edi, eax
+100: 					sub		edx, eax
+101: 					jg		_DrawFullLineSection_LineLocal_
+102: 
+103: 					add		edi, nBuffNextLine
+104: 					dec		Clipper.height
+105: 					jnz		_DrawFullLineSection_Line_
+106: 					jmp		_EXIT_WAY_
+107: 				
+108: 					_DrawFullLineSection_LineLocal_Alpha_:
+109: 					{
+110: 						sub		edx, eax
+111: 						mov		ecx, eax
+112: 						mov     ebx, pPalette
+113: 						_DrawFullLineSection_CopyPixel_:
+114: 						{
+115: 							copy_pixel_use_eax
+116: 							loop	_DrawFullLineSection_CopyPixel_
+117: 						}
+118: 						or		edx, edx
+119: 						jnz		_DrawFullLineSection_LineLocal_
+120: 
+121: 						add		edi, nBuffNextLine
+122: 						dec		Clipper.height
+123: 						jnz		_DrawFullLineSection_Line_
+124: 						jmp		_EXIT_WAY_
+125: 					}
+126: 				}
+127: 			}
+128: 		}
+129: 
+130: 		_DrawPartLineSection_:
+131: 		{
+132: 			mov		eax, Clipper.left
+
+--- Sources/Engine/Src/KDrawSprite.cpp:412 ---
+406: 	if (lpBuffer == NULL)
+407: 		return;
+408: 
+409: 	long nNextLine = nPitch - nWidth * 2;// next line add
+410: 
+411: 	// ƺĻ
+412: 	__asm
+413: 	{
+414: //---------------------------------------------------------------------------
+415: //  EDI ָĻƫ (ֽڼ)
+416: // edi = lpBuffer + dwPitch * Clipper.y + nX * 2;
+417: //---------------------------------------------------------------------------
+418: 		mov		eax, nPitch
+419: 		mov		ebx, Clipper.y
+420: 		mul		ebx
+421: 		mov     ebx, nX
+422: 		add		ebx, ebx
+423: 		add		eax, ebx
+424: 		mov		edi, lpBuffer
+425: 		add		edi, eax
+426: //---------------------------------------------------------------------------
+427: // ʼ ESI ָͼ 
+428: // (Clipper.topѹͼ)
+429: //---------------------------------------------------------------------------
+430: 		mov		esi, lpSprite
+431: 		mov		ecx, Clipper.top
+432: 		or		ecx, ecx
+433: 		jz		loc_DrawSprite_0011
+434: 
+435: loc_DrawSprite_0008:
+436: 
+437: 		mov		edx, nWidth
+438: 
+439: loc_DrawSprite_0009:
+440: 
+441: 		movzx	eax, byte ptr[esi]
+442: 		inc		esi
+443: 		movzx	ebx, byte ptr[esi]
+444: 		inc		esi
+445: 		or		ebx, ebx
+446: 		jnz		loc_DrawSprite_0010
+447: 		sub		edx, eax
+448: 		jg		loc_DrawSprite_0009
+449: 		dec     ecx
+450: 		jnz		loc_DrawSprite_0008
+451: 		jmp		loc_DrawSprite_0011
+452: 
+453: loc_DrawSprite_0010:
+454: 
+455: 		add		esi, eax
+456: 		sub		edx, eax
+457: 		jg		loc_DrawSprite_0009
+458: 		dec     ecx
+459: 		jnz		loc_DrawSprite_0008
+460: //---------------------------------------------------------------------------
+461: //  Clipper.left, Clipper.right  4 
+462: //---------------------------------------------------------------------------
+463: loc_DrawSprite_0011:
+464: 
+465: 		mov		eax, Clipper.left
+466: 		or		eax, eax
+467: 		jnz		loc_DrawSprite_0012
+468: 		mov		eax, Clipper.right
+469: 		or		eax, eax
+470: 		jnz		loc_DrawSprite_0013
+471: 		jmp		loc_DrawSprite_0100
+472: 
+473: loc_DrawSprite_0012:
+474: 
+475: 		mov		eax, Clipper.right
+476: 		or		eax, eax
+477: 		jnz		loc_DrawSprite_0014
+478: 		jmp		loc_DrawSprite_0200
+479: 
+480: loc_DrawSprite_0013:
+481: 
+482: 		jmp		loc_DrawSprite_0300
+483: 
+484: loc_DrawSprite_0014:
+485: 
+486: 		jmp		loc_DrawSprite_exit
+487: //---------------------------------------------------------------------------
+488: // ߽ü == 0
+489: // ұ߽ü == 0
+490: //---------------------------------------------------------------------------
+491: loc_DrawSprite_0100:
+492: 
+493: 		mov		edx, Clipper.width
+494: 
+495: loc_DrawSprite_0101:
+496: 
+497: 		movzx	eax, byte ptr[esi]
+498: 		inc		esi
+499: 		movzx	ebx, byte ptr[esi]
+500: 		inc		esi
+501: 		or		ebx, ebx
+
+--- Sources/Engine/Src/KDrawSprite.cpp:846 ---
+840: 	long nNextLine = nPitch - nWidth * 2;// next line add
+841:     long nColor=pNode->m_nColor;
+842:     long nAlpha=pNode->m_nAlpha;
+843: 	long nMask32 = pCanvas->m_nMask32;
+844: 
+845: 	// ƺĻ
+846: 	__asm
+847: 	{
+848: //---------------------------------------------------------------------------
+849: //  EDI ָĻƫ (ֽڼ)
+850: // edi = lpBuffer + dwPitch * Clipper.y + nX * 2;
+851: //---------------------------------------------------------------------------
+852: 		mov		eax, nPitch
+853: 		mov		ebx, Clipper.y
+854: 		mul		ebx
+855: 		mov     ebx, nX
+856: 		add		ebx, ebx
+857: 		add		eax, ebx
+858: 		mov		edi, lpBuffer
+859: 		add		edi, eax
+860: //---------------------------------------------------------------------------
+861: // ʼ ESI ָͼ 
+862: // (Clipper.topѹͼ)
+863: //---------------------------------------------------------------------------
+864: 		mov		esi, lpSprite
+865: 		mov		ecx, Clipper.top
+866: 		or		ecx, ecx
+867: 		jz		loc_DrawSpriteMixColor_0011
+868: 
+869: loc_DrawSpriteMixColor_0008:
+870: 
+871: 		mov		edx, nWidth
+872: 
+873: loc_DrawSpriteMixColor_0009:
+874: 
+875: 		movzx	eax, byte ptr[esi]
+876: 		inc		esi
+877: 		movzx	ebx, byte ptr[esi]
+878: 		inc		esi
+879: 		or		ebx, ebx
+880: 		jnz		loc_DrawSpriteMixColor_0010
+881: 		sub		edx, eax
+882: 		jg		loc_DrawSpriteMixColor_0009
+883: 		dec     ecx
+884: 		jnz		loc_DrawSpriteMixColor_0008
+885: 		jmp		loc_DrawSpriteMixColor_0011
+886: 
+887: loc_DrawSpriteMixColor_0010:
+888: 
+889: 		add		esi, eax
+890: 		sub		edx, eax
+891: 		jg		loc_DrawSpriteMixColor_0009
+892: 		dec     ecx
+893: 		jnz		loc_DrawSpriteMixColor_0008
+894: //---------------------------------------------------------------------------
+895: //  Clipper.left, Clipper.right  4 
+896: //---------------------------------------------------------------------------
+897: loc_DrawSpriteMixColor_0011:
+898: 
+899: 		mov		eax, Clipper.left
+900: 		or		eax, eax
+901: 		jnz		loc_DrawSpriteMixColor_0012
+902: 		mov		eax, Clipper.right
+903: 		or		eax, eax
+904: 		jnz		loc_DrawSpriteMixColor_0013
+905: 		jmp		loc_DrawSpriteMixColor_0100
+906: 
+907: loc_DrawSpriteMixColor_0012:
+908: 
+909: 		mov		eax, Clipper.right
+910: 		or		eax, eax
+911: 		jnz		loc_DrawSpriteMixColor_0014
+912: 		jmp		loc_DrawSpriteMixColor_0200
+913: 
+914: loc_DrawSpriteMixColor_0013:
+915: 
+916: 		jmp		loc_DrawSpriteMixColor_0300
+917: 
+918: loc_DrawSpriteMixColor_0014:
+919: 
+920: 		jmp		loc_DrawSpriteMixColor_exit
+921: //---------------------------------------------------------------------------
+922: // ߽ü == 0
+923: // ұ߽ü == 0
+924: //---------------------------------------------------------------------------
+925: loc_DrawSpriteMixColor_0100:
+926: 
+927: 		mov		edx, Clipper.width
+928: 
+929: loc_DrawSpriteMixColor_0101:
+930: 
+931: 		movzx	eax, byte ptr[esi]
+932: 		inc		esi
+933: 		movzx	ebx, byte ptr[esi]
+934: 		inc		esi
+935: 		or		ebx, ebx
+
+--- Sources/Engine/Src/KDrawSprite.cpp:1451 ---
+1445: 
+1446: 	long nNextLine = nPitch - nWidth * 2;// next line add
+1447:     long nColor=pNode->m_nColor;
+1448:     long nAlpha=pNode->m_nAlpha;
+1449: 	long nMask32 = pCanvas->m_nMask32;
+1450: 	// ƺĻ
+1451: 	__asm
+1452: 	{
+1453: //---------------------------------------------------------------------------
+1454: //  EDI ָĻƫ (ֽڼ)
+1455: // edi = lpBuffer + dwPitch * Clipper.y + nX * 2;
+1456: //---------------------------------------------------------------------------
+1457: 		mov		eax, nPitch
+1458: 		mov		ebx, Clipper.y
+1459: 		mul		ebx
+1460: 		mov     ebx, nX
+1461: 		add		ebx, ebx
+1462: 		add		eax, ebx
+1463: 		mov		edi, lpBuffer
+1464: 		add		edi, eax
+1465: //---------------------------------------------------------------------------
+1466: // ʼ ESI ָͼ 
+1467: // (Clipper.topѹͼ)
+1468: //---------------------------------------------------------------------------
+1469: 		mov		esi, lpSprite
+1470: 		mov		ecx, Clipper.top
+1471: 		or		ecx, ecx
+1472: 		jz		loc_DrawSpriteWithColor_0011
+1473: 
+1474: loc_DrawSpriteWithColor_0008:
+1475: 
+1476: 		mov		edx, nWidth
+1477: 
+1478: loc_DrawSpriteWithColor_0009:
+1479: 
+1480: 		movzx	eax, byte ptr[esi]
+1481: 		inc		esi
+1482: 		movzx	ebx, byte ptr[esi]
+1483: 		inc		esi
+1484: 		or		ebx, ebx
+1485: 		jnz		loc_DrawSpriteWithColor_0010
+1486: 		sub		edx, eax
+1487: 		jg		loc_DrawSpriteWithColor_0009
+1488: 		dec     ecx
+1489: 		jnz		loc_DrawSpriteWithColor_0008
+1490: 		jmp		loc_DrawSpriteWithColor_0011
+1491: 
+1492: loc_DrawSpriteWithColor_0010:
+1493: 
+1494: 		add		esi, eax
+1495: 		sub		edx, eax
+1496: 		jg		loc_DrawSpriteWithColor_0009
+1497: 		dec     ecx
+1498: 		jnz		loc_DrawSpriteWithColor_0008
+1499: //---------------------------------------------------------------------------
+1500: //  Clipper.left, Clipper.right  4 
+1501: //---------------------------------------------------------------------------
+1502: loc_DrawSpriteWithColor_0011:
+1503: 
+1504: 		mov		eax, Clipper.left
+1505: 		or		eax, eax
+1506: 		jnz		loc_DrawSpriteWithColor_0012
+1507: 		mov		eax, Clipper.right
+1508: 		or		eax, eax
+1509: 		jnz		loc_DrawSpriteWithColor_0013
+1510: 		jmp		loc_DrawSpriteWithColor_0100
+1511: 
+1512: loc_DrawSpriteWithColor_0012:
+1513: 
+1514: 		mov		eax, Clipper.right
+1515: 		or		eax, eax
+1516: 		jnz		loc_DrawSpriteWithColor_0014
+1517: 		jmp		loc_DrawSpriteWithColor_0200
+1518: 
+1519: loc_DrawSpriteWithColor_0013:
+1520: 
+1521: 		jmp		loc_DrawSpriteWithColor_0300
+1522: 
+1523: loc_DrawSpriteWithColor_0014:
+1524: 
+1525: 		jmp		loc_DrawSpriteWithColor_exit
+1526: //---------------------------------------------------------------------------
+1527: // ߽ü == 0
+1528: // ұ߽ü == 0
+1529: //---------------------------------------------------------------------------
+1530: loc_DrawSpriteWithColor_0100:
+1531: 
+1532: 		mov		edx, Clipper.width
+1533: 
+1534: loc_DrawSpriteWithColor_0101:
+1535: 
+1536: 		movzx	eax, byte ptr[esi]
+1537: 		inc		esi
+1538: 		movzx	ebx, byte ptr[esi]
+1539: 		inc		esi
+1540: 		or		ebx, ebx
+
+================================================================================
+FILE Sources/Engine/Src/KDrawSpriteAlpha.cpp (3256 lines)
+
+--- Sources/Engine/Src/KDrawSpriteAlpha.cpp:44 ---
+38: 	long nMask32 = pCanvas->m_nMask32;	// rgb mask32
+39: 	long nBuffNextLine = nPitch - Clipper.width * 2;// next line add
+40: 	long nSprSkip = pNode->m_nWidth * Clipper.top + Clipper.left;
+41: 	long nSprSkipPerLine = Clipper.left + Clipper.right;
+42: 	int	 nAlpha;
+43: 
+44: 	__asm
+45: 	{
+46:         mov     eax, pPalette
+47:         movd    mm0, eax        // mm0: pPalette
+48: 
+49:         mov     eax, Clipper.width
+50:         movd    mm1, eax        // mm1: Clipper.width
+51: 
+52:         mov     eax, nMask32
+53:         movd    mm2, eax        // mm2: nMask32
+54: 
+55:         // mm3: nAlpha
+56: 
+57:         // mm4: temp use
+58: 
+59:         // mm7: push ecx, pop ecx
+60:         // mm6: push edx, pop edx
+61:         // mm5: push eax, pop eax
+62: 
+63: 
+64: 		//ʹediָbuffer,	(ֽڼ)	
+65: 		mov		edi, pBuffer
+66: 		mov		eax, Clipper.x
+67: 		add		edi, eax
+68: 		add		edi, eax
+69:         
+70: 
+71: 		//ʹesiָͼ,(nSprSkipͼ)
+72: 		mov		esi, pSprite
+73: 
+74: 		//_SkipSpriteAheadContent_:
+75: 		{
+76: 			mov		edx, nSprSkip
+77: 			or		edx, edx
+78: 			jz		_SkipSpriteAheadContentEnd_
+79: 
+80: 			_SkipSpriteAheadContentLocalStart_:
+81: 			{
+82: 				read_alpha_2_ebx_run_length_2_eax
+83: 				or		ebx, ebx
+84: 				jnz		_SkipSpriteAheadContentLocalAlpha_
+85: 				sub		edx, eax
+86: 				jg		_SkipSpriteAheadContentLocalStart_
+87: 				neg		edx
+88: 				jmp		_SkipSpriteAheadContentEnd_
+89: 
+90: 				_SkipSpriteAheadContentLocalAlpha_:
+91: 				{
+92: 					add		esi, eax
+93: 					sub		edx, eax
+94: 					jg		_SkipSpriteAheadContentLocalStart_
+95: 					add		esi, edx
+96: 					neg		edx
+97: 					jmp		_SkipSpriteAheadContentEnd_
+98: 				}
+99: 			}
+100: 		}
+101: 		_SkipSpriteAheadContentEnd_:
+102: 
+103: 		mov		eax, nSprSkipPerLine
+104: 		or		eax, eax
+105: 		jnz		_DrawPartLineSection_	//if (nSprSkipPerLine) goto _DrawPartLineSection_
+106: 
+107: 		//_DrawFullLineSection_:
+108: 		{
+109: 			//Ϊspriteѹе˴edxΪ0spriteѹ_DrawFullLineSection_			
+110: 			_DrawFullLineSection_Line_:
+111: 			{
+112: 				movd	edx, mm1    // mm1: Clipper.width
+113: 				_DrawFullLineSection_LineLocal_:
+114: 				{
+115: 					read_alpha_2_ebx_run_length_2_eax
+116: 
+117: 					or		ebx, ebx
+118: 					jnz		_DrawFullLineSection_LineLocal_Alpha_
+119:                     lea     edi, [edi + eax * 2]
+120: 					sub		edx, eax
+121: 					jg		_DrawFullLineSection_LineLocal_
+122: 
+123: 					add		edi, nBuffNextLine
+124: 					dec		Clipper.height
+125: 					jnz		_DrawFullLineSection_Line_
+126: 					jmp		_EXIT_WAY_
+127: 				
+128: 					_DrawFullLineSection_LineLocal_Alpha_:
+129: 					{
+130: 						sub		edx, eax
+131: 						mov		ecx, eax
+132: 
+133: 						cmp		ebx, 255
+
+--- Sources/Engine/Src/KDrawSpriteAlpha.cpp:595 ---
+589: 	long nNextLine = nPitch - nWidth * 2;// next line add
+590: 	long nAlpha = pNode->m_nAlpha;// alpha value
+591: 	long nMask32 = pCanvas->m_nMask32;// rgb mask32
+592: 	WORD wAlpha = (WORD)nExAlpha;
+593: 
+594: 	// ƺĻ
+595: 	__asm
+596: 	{
+597: //---------------------------------------------------------------------------
+598: //  EDI ָĻƫ (ֽڼ)
+599: // edi = lpBuffer + nPitch * Clipper.y + nX * 2;
+600: //---------------------------------------------------------------------------
+601: 		mov		eax, nPitch
+602: 		mov		ebx, Clipper.y
+603: 		mul		ebx
+604: 		mov     ebx, nX
+605: 		add		ebx, ebx
+606: 		add		eax, ebx
+607: 		mov		edi, lpBuffer
+608: 		add		edi, eax
+609: //---------------------------------------------------------------------------
+610: // ʼ ESI ָͼ 
+611: // (Clipper.topѹͼ)
+612: //---------------------------------------------------------------------------
+613: 		mov		esi, lpSprite
+614: 		mov		ecx, Clipper.top
+615: 		or		ecx, ecx
+616: 		jz		loc_DrawSpriteAlpha_0011
+617: 
+618: loc_DrawSpriteAlpha_0008:
+619: 
+620: 		mov		edx, nWidth
+621: 
+622: loc_DrawSpriteAlpha_0009:
+623: 
+624: //		movzx	eax, byte ptr[esi]
+625: //		inc		esi
+626: //		movzx	ebx, byte ptr[esi]
+627: //		inc		esi
+628: //		use uv, change to below
+629: 		xor		eax, eax
+630: 		xor		ebx, ebx
+631: 		mov		al,	 byte ptr[esi]
+632: 		inc		esi
+633: 		mov		bl,  byte ptr[esi]
+634: 		inc		esi
+635: //		change	end
+636: 		or		ebx, ebx
+637: 		jnz		loc_DrawSpriteAlpha_0010
+638: 		sub		edx, eax
+639: 		jg		loc_DrawSpriteAlpha_0009
+640: 		dec     ecx
+641: 		jnz		loc_DrawSpriteAlpha_0008
+642: 		jmp		loc_DrawSpriteAlpha_0011
+643: 
+644: loc_DrawSpriteAlpha_0010:
+645: 
+646: 		add		esi, eax
+647: 		sub		edx, eax
+648: 		jg		loc_DrawSpriteAlpha_0009
+649: 		dec     ecx
+650: 		jnz		loc_DrawSpriteAlpha_0008
+651: //---------------------------------------------------------------------------
+652: //  Clipper.left, Clipper.right  4 
+653: //---------------------------------------------------------------------------
+654: loc_DrawSpriteAlpha_0011:
+655: 
+656: 		mov		eax, Clipper.left
+657: 		or		eax, eax
+658: 		jnz		loc_DrawSpriteAlpha_0012
+659: 		mov		eax, Clipper.right
+660: 		or		eax, eax
+661: 		jnz		loc_DrawSpriteAlpha_0013
+662: 		jmp		loc_DrawSpriteAlpha_0100
+663: 
+664: loc_DrawSpriteAlpha_0012:
+665: 
+666: 		mov		eax, Clipper.right
+667: 		or		eax, eax
+668: 		jnz		loc_DrawSpriteAlpha_0014
+669: 		jmp		loc_DrawSpriteAlpha_0200
+670: 
+671: loc_DrawSpriteAlpha_0013:
+672: 
+673: 		jmp		loc_DrawSpriteAlpha_0300
+674: 
+675: loc_DrawSpriteAlpha_0014:
+676: 
+677: 		jmp		loc_DrawSpriteAlpha_0400
+678: //---------------------------------------------------------------------------
+679: // ߽ü == 0
+680: // ұ߽ü == 0
+681: //---------------------------------------------------------------------------
+682: loc_DrawSpriteAlpha_0100:
+683: 
+684: 		mov		edx, Clipper.width
+
+--- Sources/Engine/Src/KDrawSpriteAlpha.cpp:1794 ---
+1788: 	// pBufferָĻƫλ (ֽڼ)
+1789: 	pBuffer = (char*)pBuffer + Clipper.y * nPitch + Clipper.x * 2;
+1790: 	long nBuffNextLine = nPitch - Clipper.width * 2;// next line add
+1791: 	long nSprSkip = pNode->m_nWidth * Clipper.top + Clipper.left;
+1792: 	long nSprSkipPerLine = Clipper.left + Clipper.right;
+1793: 
+1794: 	__asm
+1795: 	{
+1796:         mov     eax, pPalette
+1797:         movd    mm0, eax        // mm0: pPalette
+1798: 
+1799:         mov     eax, Clipper.width
+1800:         movd    mm1, eax        // mm1: Clipper.width
+1801: 
+1802:         mov     eax, nMask32
+1803:         movd    mm2, eax        // mm2: nMask32
+1804: 
+1805:         // mm3: nAlpha
+1806:         // mm4: 32 - nAlpha
+1807: 
+1808:         // mm7: push ecx, pop ecx
+1809:         // mm6: push edx, pop edx
+1810:         // mm5: push eax, pop eax
+1811: 
+1812: 		//ʹediָcanvas,ʹesiָͼ,(nSprSkipͼ)
+1813: 		mov		edi, pBuffer
+1814: 		mov		esi, pSprite
+1815: 
+1816: 		//_SkipSpriteAheadContent_:
+1817: 		{
+1818: 			mov		edx, nSprSkip
+1819: 			or		edx, edx
+1820: 			jz		_SkipSpriteAheadContentEnd_
+1821: 
+1822: 			_SkipSpriteAheadContentLocalStart_:
+1823: 			{
+1824: 				read_alpha_2_ebx_run_length_2_eax
+1825: 				or		ebx, ebx
+1826: 				jnz		_SkipSpriteAheadContentLocalAlpha_
+1827: 				sub		edx, eax
+1828: 				jg		_SkipSpriteAheadContentLocalStart_
+1829: 				neg		edx
+1830: 				jmp		_SkipSpriteAheadContentEnd_
+1831: 
+1832: 				_SkipSpriteAheadContentLocalAlpha_:
+1833: 				{
+1834: 					add		esi, eax
+1835: 					sub		edx, eax
+1836: 					jg		_SkipSpriteAheadContentLocalStart_
+1837: 					add		esi, edx
+1838: 					neg		edx
+1839: 					jmp		_SkipSpriteAheadContentEnd_
+1840: 				}
+1841: 			}
+1842: 		}
+1843: 		_SkipSpriteAheadContentEnd_:
+1844: 
+1845: 		mov		eax, nSprSkipPerLine
+1846: 		or		eax, eax
+1847: 		jnz		_DrawPartLineSection_	//if (nSprSkipPerLine) goto _DrawPartLineSection_
+1848: 
+1849: 		//_DrawFullLineSection_:
+1850: 		{
+1851: 			//Ϊspriteѹе˴edxΪ0spriteѹ_DrawFullLineSection_			
+1852: 			_DrawFullLineSection_Line_:
+1853: 			{
+1854: 				movd	edx, mm1    // mm1: Clipper.width
+1855: 				_DrawFullLineSection_LineLocal_:
+1856: 				{
+1857: 					read_alpha_2_ebx_run_length_2_eax
+1858: 
+1859: 					or		ebx, ebx
+1860: 					jnz		_DrawFullLineSection_LineLocal_Alpha_
+1861: 					add		edi, eax
+1862: 					add		edi, eax
+1863: 					sub		edx, eax
+1864: 					jg		_DrawFullLineSection_LineLocal_
+1865: 
+1866: 					add		edi, nBuffNextLine
+1867: 					dec		Clipper.height
+1868: 					jnz		_DrawFullLineSection_Line_
+1869: 					jmp		_EXIT_WAY_
+1870: 					
+1871: 					_DrawFullLineSection_LineLocal_Alpha_:
+1872: 					{
+1873: 						movd    mm5, eax
+1874: 						mov		ecx, eax
+1875: 
+1876: 						cmp		ebx, 200
+1877: 						jl		_DrawFullLineSection_LineLocal_HalfAlpha_
+1878: 
+1879: 						//_DrawFullLineSection_LineLocal_DirectCopy_:
+1880: 						{
+1881: 							movd    ebx, mm0    // mm0: pPalette
+1882: 							_DrawFullLineSection_CopyPixel_:
+1883: 							{
+
+--- Sources/Engine/Src/KDrawSpriteAlpha.cpp:2099 ---
+2093: 		return;
+2094: 	//ǰͼͬʱüʱ
+2095: 	if (Clipper.left && Clipper.right)
+2096: 		return;
+2097: 	
+2098: 	// ƺĻ
+2099: 	__asm
+2100: 	{
+2101: //---------------------------------------------------------------------------
+2102: //  EDI ָĻƫ (ֽڼ)
+2103: // edi = lpBuffer + nPitch * Clipper.y + nX * 2;
+2104: //---------------------------------------------------------------------------
+2105: 		mov		eax, nPitch
+2106: 		mov		ebx, Clipper.y
+2107: 		mul		ebx
+2108: 		mov     ebx, nX
+2109: 		add		ebx, ebx
+2110: 		add		eax, ebx
+2111: 		mov		edi, lpBuffer
+2112: 		add		edi, eax
+2113: //---------------------------------------------------------------------------
+2114: // ʼ ESI ָͼ 
+2115: // (Clipper.topѹͼ)
+2116: //---------------------------------------------------------------------------
+2117: 		mov		esi, lpSprite
+2118: 		mov		ecx, Clipper.top
+2119: 		or		ecx, ecx
+2120: 		jz		loc_DrawSpriteAlpha_0011
+2121: 
+2122: loc_DrawSpriteAlpha_0008:
+2123: 
+2124: 		mov		edx, nWidth
+2125: 
+2126: loc_DrawSpriteAlpha_0009:
+2127: 
+2128: //		movzx	eax, byte ptr[esi]
+2129: //		inc		esi
+2130: //		movzx	ebx, byte ptr[esi]
+2131: //		inc		esi
+2132: //		use uv, change to below
+2133: 		xor		eax, eax
+2134: 		xor		ebx, ebx
+2135: 		mov		al,	 byte ptr[esi]
+2136: 		inc		esi
+2137: 		mov		bl,  byte ptr[esi]
+2138: 		inc		esi
+2139: //		change	end
+2140: 		or		ebx, ebx
+2141: 		jnz		loc_DrawSpriteAlpha_0010
+2142: 		sub		edx, eax
+2143: 		jg		loc_DrawSpriteAlpha_0009
+2144: 		dec     ecx
+2145: 		jnz		loc_DrawSpriteAlpha_0008
+2146: 		jmp		loc_DrawSpriteAlpha_0011
+2147: 
+2148: loc_DrawSpriteAlpha_0010:
+2149: 
+2150: 		add		esi, eax
+2151: 		sub		edx, eax
+2152: 		jg		loc_DrawSpriteAlpha_0009
+2153: 		dec     ecx
+2154: 		jnz		loc_DrawSpriteAlpha_0008
+2155: //---------------------------------------------------------------------------
+2156: //  Clipper.left, Clipper.right  4 
+2157: //---------------------------------------------------------------------------
+2158: loc_DrawSpriteAlpha_0011:
+2159: 
+2160: 		mov		eax, Clipper.left
+2161: 		or		eax, eax
+2162: 		jnz		loc_DrawSpriteAlpha_0012
+2163: 		mov		eax, Clipper.right
+2164: 		or		eax, eax
+2165: 		jnz		loc_DrawSpriteAlpha_0013
+2166: 		jmp		loc_DrawSpriteAlpha_0100
+2167: 
+2168: loc_DrawSpriteAlpha_0012:
+2169: 
+2170: 		mov		eax, Clipper.right
+2171: 		or		eax, eax
+2172: 		jnz		loc_DrawSpriteAlpha_0014
+2173: 		jmp		loc_DrawSpriteAlpha_0200
+2174: 
+2175: loc_DrawSpriteAlpha_0013:
+2176: 
+2177: 		jmp		loc_DrawSpriteAlpha_0300
+2178: 
+2179: loc_DrawSpriteAlpha_0014:
+2180: 
+2181: 		jmp		loc_DrawSpriteAlpha_0400
+2182: //---------------------------------------------------------------------------
+2183: // ߽ü == 0
+2184: // ұ߽ü == 0
+2185: //---------------------------------------------------------------------------
+2186: loc_DrawSpriteAlpha_0100:
+2187: 
+2188: 		mov		edx, Clipper.width
+
+================================================================================
+FILE Sources/Engine/Src/KDrawBitmap16.cpp (382 lines)
+
+--- Sources/Engine/Src/KDrawBitmap16.cpp:37 ---
+31: 
+32: 	//㻺һеƫ
+33: 	long nNextLine = nPitch - Clipper.width * 2;
+34: 	long nBitmapOffset;
+35: 
+36: 	// ƺĻ
+37: 	__asm
+38: 	{
+39: 		//ʹediָcanvas
+40: 		mov		edi, pBuffer
+41: 		mov		eax, Clipper.x
+42: 		add		eax, eax
+43: 		add		edi, eax
+44: 
+45: 		//esiָͼݻƵĿʼλ
+46: 		mov		esi, pBitmap
+47: 		mov		eax, Clipper.top
+48: 		mul		nWidth
+49: 		add		eax, Clipper.left
+50: 		add		eax, eax
+51: 		add		esi, eax
+52: 
+53: 		// λͼһеƫ
+54: 		mov		eax, nWidth
+55: 		sub		eax, Clipper.width
+56: 		add		eax, eax
+57: 
+58: 		mov		ebx, Clipper.height
+59: 		mov		edx, Clipper.width
+60: 		mov		ecx, edi
+61: 		sub		ecx, esi
+62: 		test	ecx, 2
+63: 		jz		_4BYTE_ALIGN_COPY_
+64: 
+65: 		//_2BYTE_ALIGN_COPY_:
+66: 		{
+67: 			_2BYTE_ALIGN_COPY_LINE_:
+68: 			{
+69: 				mov		ecx, edx
+70: 				rep		movsw
+71: 				add		edi, nNextLine
+72: 				add     esi, eax
+73: 				dec		ebx
+74: 				jne		_2BYTE_ALIGN_COPY_LINE_
+75: 				jmp		_EXIT_WAY_
+76: 			}
+77: 		}
+78: 
+79: 		_4BYTE_ALIGN_COPY_:
+80: 		{
+81: 			mov		nBitmapOffset, eax
+82: 			_4BYTE_ALIGN_COPY_LINE_:
+83: 			{
+84: 				mov		eax, edx
+85: 				mov		ecx, edi
+86: 				shr		ecx, 1
+87: 				and		ecx, 1
+88: 				sub		eax, ecx
+89: 				rep		movsw
+90: 				mov		ecx, eax
+91: 				shr		ecx, 1
+92: 				rep		movsd
+93: 				adc		ecx, ecx
+94: 				rep		movsw
+95: 				add		edi, nNextLine
+96: 				add     esi, nBitmapOffset
+97: 				dec		ebx
+98: 				jne		_4BYTE_ALIGN_COPY_LINE_
+99: 				jmp		_EXIT_WAY_
+100: 			}
+101: 		}
+102: 	_EXIT_WAY_:
+103: 	}
+104: 	pCanvas->UnlockCanvas();
+105: }
+106: 
+107: //---------------------------------------------------------------------------
+108: // :	DrawBitmap16
+109: // :	16λɫλͼ
+110: // :	node, canvas
+111: // :	void
+112: //---------------------------------------------------------------------------
+113: /*void g_DrawBitmap16_OLD(void* node, void* canvas)
+114: {
+115: 	KDrawNode* pNode = (KDrawNode *)node;
+116: 	KCanvas* pCanvas = (KCanvas *)canvas;
+117: 
+118: 	long nX = pNode->m_nX;// x coord
+119: 	long nY = pNode->m_nY;// y coord
+120: 	long nWidth = pNode->m_nWidth;// width of sprite
+121: 	long nHeight = pNode->m_nHeight;// height of sprite
+122: 	void* lpBitmap = pNode->m_pBitmap;// bitmap pointer
+123: 
+124: 	// Իвü
+125: 	KClipper Clipper;
+126: 	if (!pCanvas->MakeClip(nX, nY, nWidth, nHeight, &Clipper))
+
+--- Sources/Engine/Src/KDrawBitmap16.cpp:141 ---
+135: 	long ScreenOffset = nPitch - Clipper.width * 2;
+136: 
+137: 	// λͼһеƫ
+138: 	long BitmapOffset = (nWidth - Clipper.width) * 2;
+139: 
+140: 	// ƺĻ
+141: 	__asm
+142: 	{
+143: //---------------------------------------------------------------------------
+144: //   EDI ָĻƫ (ֽڼ)
+145: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+146: //---------------------------------------------------------------------------
+147: 		mov		eax, nPitch
+148: 		mov		ebx, Clipper.y
+149: 		mul		ebx
+150: 		mov     ebx, Clipper.x
+151: 		add		ebx, ebx
+152: 		add     eax, ebx
+153: 		mov		edi, lpBuffer
+154: 		add		edi, eax
+155: //---------------------------------------------------------------------------
+156: //  ʼ ESI ָͼ ( Clipper.top ͼ)
+157: //  esi += (nWidth * Clipper.top + Clipper.left) * 2
+158: //---------------------------------------------------------------------------
+159: 		mov		ecx, Clipper.top
+160: 		mov		eax, nWidth
+161: 		mul     ecx
+162: 		add     eax, Clipper.left
+163: 		add		eax, eax
+164: 		mov		esi, lpBitmap
+165: 		add     esi, eax
+166: 		mov		ecx, Clipper.height
+167: 
+168: loc_DrawBitmap16_0001:
+169: 		push	ecx
+170: 		mov		edx, Clipper.width
+171: 		mov		ecx, edi
+172: 		shr		ecx, 1
+173: 		and		ecx, 1
+174: 		sub		edx, ecx
+175: 		rep		movsw
+176: 		mov		ecx, edx
+177: 		shr		ecx, 1
+178: 		rep		movsd
+179: 		adc		ecx, ecx
+180: 		rep		movsw
+181: 		add		edi, ScreenOffset
+182: 		add     esi, BitmapOffset
+183: 		pop		ecx
+184: 		dec		ecx
+185: 		jnz		loc_DrawBitmap16_0001
+186: 	}
+187: 	pCanvas->UnlockCanvas();
+188: }*/
+189: 
+190: //---------------------------------------------------------------------------
+191: // :	DrawBitmap16mmx
+192: // :	16λɫλͼ
+193: // :	node, canvas
+194: // :	void
+195: //---------------------------------------------------------------------------
+196: void g_DrawBitmap16mmx(void* node, void* canvas)
+197: {
+198: 	KDrawNode* pNode = (KDrawNode *)node;
+199: 	KCanvas* pCanvas = (KCanvas *)canvas;
+200: 
+201: 	long nX = pNode->m_nX;// x coord
+202: 	long nY = pNode->m_nY;// y coord
+203: 	long nWidth = pNode->m_nWidth;// width of sprite
+204: 	long nHeight = pNode->m_nHeight;// height of sprite
+205: 	void* lpBitmap = pNode->m_pBitmap;// bitmap pointer
+206: 
+207: 	// Իвü
+208: 	KClipper Clipper;
+209: 	if (!pCanvas->MakeClip(nX, nY, nWidth, nHeight, &Clipper))
+210: 		return;
+211: 
+212: 	int nPitch;
+213: 	void* lpBuffer = pCanvas->LockCanvas(nPitch);
+214: 	if (lpBuffer == NULL)
+215: 		return;
+216: 
+217: 	// Ļһеƫ
+218: 	long ScreenOffset = nPitch - Clipper.width * 2;
+219: 
+220: 	// λͼһеƫ
+221: 	long BitmapOffset = nWidth * 2 - Clipper.width * 2;
+222: 
+223: 	// ƺĻ
+224: 	__asm
+225: 	{
+226: //---------------------------------------------------------------------------
+227: //   EDI ָĻƫ (ֽڼ)
+228: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+229: //---------------------------------------------------------------------------
+230: 		mov		eax, nPitch
+
+--- Sources/Engine/Src/KDrawBitmap16.cpp:224 ---
+218: 	long ScreenOffset = nPitch - Clipper.width * 2;
+219: 
+220: 	// λͼһеƫ
+221: 	long BitmapOffset = nWidth * 2 - Clipper.width * 2;
+222: 
+223: 	// ƺĻ
+224: 	__asm
+225: 	{
+226: //---------------------------------------------------------------------------
+227: //   EDI ָĻƫ (ֽڼ)
+228: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+229: //---------------------------------------------------------------------------
+230: 		mov		eax, nPitch
+231: 		mov		ebx, Clipper.y
+232: 		mul		ebx
+233: 		mov     ebx, Clipper.x
+234: 		add		ebx, ebx
+235: 		add     eax, ebx
+236: 		mov		edi, lpBuffer
+237: 		add		edi, eax
+238: //---------------------------------------------------------------------------
+239: //  ʼ ESI ָͼ ( Clipper.top ͼ)
+240: //  esi += (nWidth * Clipper.top + Clipper.left) * 2
+241: //---------------------------------------------------------------------------
+242: 		mov		ecx, Clipper.top
+243: 		mov		eax, nWidth
+244: 		mul     ecx
+245: 		add     eax, Clipper.left
+246: 		add		eax, eax
+247: 		mov		esi, lpBitmap
+248: 		add     esi, eax
+249: //---------------------------------------------------------------------------
+250: // һ4ķʽλͼ
+251: //---------------------------------------------------------------------------
+252: 		mov		edx, Clipper.height
+253: 		mov		ebx, Clipper.width
+254: 		mov		eax, 8
+255: 
+256: loc_DrawBitmap16mmx_0001:
+257: 
+258: 		mov		ecx, ebx
+259: 		shr		ecx, 2
+260:         jz      loc_DrawBitmap16mmx_0003
+261: 
+262: loc_DrawBitmap16mmx_0002:
+263: 
+264: 		movq	mm0, [esi]
+265: 		add		esi, eax
+266: 		movq	[edi], mm0
+267: 		add		edi, eax
+268: 		dec		ecx
+269: 		jnz		loc_DrawBitmap16mmx_0002
+270: 
+271: 
+272: loc_DrawBitmap16mmx_0003:
+273: 		mov		ecx, ebx
+274: 		and		ecx, 3
+275: 		rep		movsw
+276: 		add     esi, BitmapOffset
+277: 		add		edi, ScreenOffset
+278: 		dec		edx
+279: 		jnz		loc_DrawBitmap16mmx_0001
+280: 		emms
+281: 	}
+282: 	pCanvas->UnlockCanvas();
+283: }
+284: //---------------------------------------------------------------------------
+285: // :	DrawBitmap16win
+286: // :	16λɫλͼ
+287: // :	node, canvas
+288: // :	void
+289: //---------------------------------------------------------------------------
+290: void g_DrawBitmap16win(void* node, void* canvas)
+291: {
+292: 	KDrawNode* pNode = (KDrawNode *)node;
+293: 	KCanvas* pCanvas = (KCanvas *)canvas;
+294: 
+295: 	long nX = pNode->m_nX;// x coord
+296: 	long nY = pNode->m_nY;// y coord
+297: 	long nWidth = pNode->m_nWidth;// width of sprite
+298: 	long nHeight = pNode->m_nHeight;// height of sprite
+299: 	void* lpBitmap = pNode->m_pBitmap;// bitmap pointer
+300: 
+301: 	// Իвü
+302: 	KClipper Clipper;
+303: 	if (!pCanvas->MakeClip(nX, nY, nWidth, nHeight, &Clipper))
+304: 		return;
+305: 
+306: 	int nPitch;
+307: 	void* lpBuffer = pCanvas->LockCanvas(nPitch);
+308: 	if (lpBuffer == NULL)
+309: 		return;
+310: 
+311: 	// Ļһеƫ
+312: 	long ScreenOffset = nPitch - Clipper.width * 2;
+313: 
+
+--- Sources/Engine/Src/KDrawBitmap16.cpp:320 ---
+314: 	// λͼһеƫ
+315: 	long BitmapOffset = nWidth * 2 + Clipper.width * 2;
+316: 	long BitmapStarts = nWidth * (nHeight - 1) * 2;
+317: 
+318: 
+319: 	// ƺĻ
+320: 	__asm
+321: 	{
+322: //---------------------------------------------------------------------------
+323: //   EDI ָĻƫ (ֽڼ)
+324: //  edi = (nPitch*Clipper.y + nX)*2 + lpBuffer
+325: //---------------------------------------------------------------------------
+326: 		mov		eax, nPitch
+327: 		mov		ebx, Clipper.y
+328: 		mul		ebx
+329: 		mov     ebx, Clipper.x
+330: 		add		ebx, ebx
+331: 		add     eax, ebx
+332: 		mov		edi, lpBuffer
+333: 		add		edi, eax
+334: //---------------------------------------------------------------------------
+335: //  ʼ ESI ָͼ ( Clipper.top ͼ)
+336: //  esi += (nWidth * Clipper.top + Clipper.left) * 2
+337: //---------------------------------------------------------------------------
+338: 		mov		ecx, Clipper.top
+339: 		mov		eax, nWidth
+340: 		mul     ecx
+341: 		add     eax, Clipper.left
+342: 		add		eax, eax
+343: 		mov		esi, lpBitmap
+344: 		mov		ebx, BitmapStarts
+345: 		add		esi, ebx
+346: 		sub     esi, eax
+347: //---------------------------------------------------------------------------
+348: // һ4ķʽλͼ
+349: //---------------------------------------------------------------------------
+350: 		mov		edx, Clipper.height
+351: 		mov		ebx, Clipper.width
+352: 		mov		eax, 8
+353: 
+354: loc_DrawBitmap16win_0001:
+355: 
+356: 		mov		ecx, ebx
+357: 		shr		ecx, 2
+358:         jz      loc_DrawBitmap16win_0003
+359: 
+360: loc_DrawBitmap16win_0002:
+361: 
+362: 		movq	mm0, [esi]
+363: 		movq	[edi], mm0
+364: 		add		esi, eax
+365: 		add		edi, eax
+366: 		dec		ecx
+367: 		jnz		loc_DrawBitmap16win_0002
+368: 
+369: loc_DrawBitmap16win_0003:
+370: 		mov		ecx, ebx
+371: 		and		ecx, 3
+372: 		rep		movsw
+373: 		sub     esi, BitmapOffset
+374: 		add		edi, ScreenOffset
+375: 		dec		edx
+376: 		jnz		loc_DrawBitmap16win_0001
+377: 		emms
+378: 	}
+379: 	pCanvas->UnlockCanvas();
+380: }
+381: //---------------------------------------------------------------------------
+382: 
+
+================================================================================
+FILE Sources/Engine/Src/KDrawBitmap.cpp (99 lines)
+
+--- Sources/Engine/Src/KDrawBitmap.cpp:47 ---
+41: 	long ScreenOffset = nPitch - Clipper.width * 2;
+42: 
+43: 	// λͼһеƫ
+44: 	long BitmapOffset = nWidth - Clipper.width;
+45: 
+46: 	// ƺĻ
+47: 	__asm
+48: 	{
+49: //---------------------------------------------------------------------------
+50: //   EDI ָĻƫ (ֽڼ)
+51: //  edi = nPitch * Clipper.y + nX * 2 + lpBuffer
+52: //---------------------------------------------------------------------------
+53: 		mov		eax, nPitch
+54: 		mov		ebx, Clipper.y
+55: 		mul		ebx
+56: 		mov     ebx, Clipper.x
+57: 		add		ebx, ebx
+58: 		add     eax, ebx
+59: 		mov 	edi, lpBuffer
+60: 		add		edi, eax
+61: //---------------------------------------------------------------------------
+62: //  ʼ ESI ָͼ ( Clipper.top ͼ)
+63: //  esi = nWidth * Clipper.top + Clipper.left + lpBitmap
+64: //---------------------------------------------------------------------------
+65: 		mov		eax, nWidth
+66: 		mov		ecx, Clipper.top
+67: 		mul     ecx
+68: 		add     eax, Clipper.left
+69: 		mov		esi, lpBitmap
+70: 		add     esi, eax
+71: //---------------------------------------------------------------------------
+72: //  ʼ EBX ָɫʼַ
+73: //  ebx = lpPalette
+74: //---------------------------------------------------------------------------
+75: 		mov     ebx, lpPalette
+76: 		cld
+77: 
+78: loc_DrawBitmap_Loop1:
+79: 
+80: 		mov		ecx, Clipper.width
+81: 
+82: loc_DrawBitmap_Loop2:
+83: 
+84: 		movzx	edx, byte ptr[esi]
+85: 		inc		esi
+86: 		mov     ax, [ebx + edx * 2]
+87: 		stosw
+88: 		dec		ecx
+89: 		jg		loc_DrawBitmap_Loop2
+90: 
+91: 		add		edi, ScreenOffset
+92: 		add     esi, BitmapOffset
+93: 		dec		Clipper.height
+94: 		jg		loc_DrawBitmap_Loop1
+95: 	}
+96: 	pCanvas->UnlockCanvas();
+97: }
+98: //---------------------------------------------------------------------------
+99: 
+
+================================================================================
+FILE Sources/Engine/Src/KDrawFont.cpp (506 lines)
+
+--- Sources/Engine/Src/KDrawFont.cpp:47 ---
+41: 
+42: 	long nMask32 = pCanvas->m_nMask32;// RGB mask 32bit
+43: 	
+44: 	// Ļһеƫ
+45: 	long nNextLine = nPitch - Clipper.width * 2;
+46: 	
+47: 	__asm
+48: 	{
+49: //---------------------------------------------------------------------------
+50: //  EDI ָĻƫ (ֽڼ)
+51: // edi = nPitch * Clipper.y + nX * 2 + lpBuffer
+52: //---------------------------------------------------------------------------
+53: 		mov		eax, nPitch
+54: 		mov		ebx, Clipper.y
+55: 		mul		ebx
+56: 		mov     ebx, Clipper.x
+57: 		add		ebx, ebx
+58: 		add     eax, ebx
+59: 		mov 	edi, lpBuffer
+60: 		add		edi, eax
+61: //---------------------------------------------------------------------------
+62: // ʼ ESI ָͼ ( Clipper.top ͼ)
+63: //---------------------------------------------------------------------------
+64: 		mov		esi, lpFont
+65: 		mov		ecx, Clipper.top
+66: 		or		ecx, ecx
+67: 		jz		loc_DrawFont_0011
+68: 		xor		eax, eax
+69: 
+70: loc_DrawFont_0008:
+71: 
+72: 		mov		edx, nWidth
+73: 
+74: loc_DrawFont_0009:
+75: 
+76: 		mov     al, [esi]
+77: 		inc     esi
+78: 		and		al, 0x1f
+79: 		sub		edx, eax
+80: 		jg		loc_DrawFont_0009
+81: 		dec     ecx
+82: 		jg  	loc_DrawFont_0008
+83: //---------------------------------------------------------------------------
+84: // jump acorrd Clipper.left, Clipper.right
+85: //---------------------------------------------------------------------------
+86: loc_DrawFont_0011:
+87: 
+88: 		mov		eax, Clipper.left
+89: 		or		eax, eax
+90: 		jz		loc_DrawFont_0012
+91: 		jmp		loc_DrawFont_exit
+92: 
+93: loc_DrawFont_0012:
+94: 
+95: 		mov		eax, Clipper.right
+96: 		or		eax, eax
+97: 		jz		loc_DrawFont_0100
+98: 		jmp		loc_DrawFont_exit
+99: //---------------------------------------------------------------------------
+100: // Clipper.left  == 0
+101: // Clipper.right == 0
+102: //---------------------------------------------------------------------------
+103: loc_DrawFont_0100:
+104: 
+105: 		mov		edx, Clipper.width
+106: 
+107: loc_DrawFont_0101:
+108: 
+109: 		xor		eax, eax
+110: 		mov     al, [esi]
+111: 		inc     esi
+112: 		mov		ebx, eax
+113: 		shr		ebx, 5
+114: 		or		ebx, ebx
+115: 		jnz		loc_DrawFont_0102
+116: 
+117: 		add		edi, eax
+118: 		add		edi, eax
+119: 		sub		edx, eax
+120: 		jg		loc_DrawFont_0101
+121: 		add		edi, nNextLine
+122: 		dec		Clipper.height
+123: 		jg		loc_DrawFont_0100
+124: 		jmp		loc_DrawFont_exit
+125: 
+126: loc_DrawFont_0102:
+127: 
+128:         shl     ebx, 2    //Alpha1 
+129: 		
+130: 		push    eax
+131: 		push    edx 
+132: 		mov     eax,nAlpha
+133: 		mul     ebx
+134:         shr     eax,5 
+135:         mov		nTmpAlpha, eax
+136: 		pop     edx  
+
+--- Sources/Engine/Src/KDrawFont.cpp:226 ---
+220: 
+221: 	long nMask32 = pCanvas->m_nMask32;// RGB mask 32bit
+222: 
+223: 	// Ļһеƫ
+224: 	long nNextLine = nPitch - Clipper.width * 2;
+225: 	
+226: 	__asm
+227: 	{
+228: //---------------------------------------------------------------------------
+229: //  EDI ָĻƫ (ֽڼ)
+230: // edi = nPitch * Clipper.y + nX * 2 + lpBuffer
+231: //---------------------------------------------------------------------------
+232: 		mov		eax, nPitch
+233: 		mov		ebx, Clipper.y
+234: 		mul		ebx
+235: 		mov     ebx, Clipper.x
+236: 		add		ebx, ebx
+237: 		add     eax, ebx
+238: 		mov 	edi, lpBuffer
+239: 		add		edi, eax
+240: //---------------------------------------------------------------------------
+241: // ʼ ESI ָͼ ( Clipper.top ͼ)
+242: //---------------------------------------------------------------------------
+243: 		mov		esi, lpFont
+244: 		mov		ecx, Clipper.top
+245: 		or		ecx, ecx
+246: 		jz		loc_DrawFont_0011
+247: 		xor		eax, eax
+248: 
+249: loc_DrawFont_0008:
+250: 
+251: 		mov		edx, nWidth
+252: 
+253: loc_DrawFont_0009:
+254: 
+255: 		mov     al, [esi]
+256: 		inc     esi
+257: 		and		al, 0x1f
+258: 		sub		edx, eax
+259: 		jg		loc_DrawFont_0009
+260: 		dec     ecx
+261: 		jg  	loc_DrawFont_0008
+262: //---------------------------------------------------------------------------
+263: // jump acorrd Clipper.left, Clipper.right
+264: //---------------------------------------------------------------------------
+265: loc_DrawFont_0011:
+266: 
+267: 		mov		eax, Clipper.left
+268: 		or		eax, eax
+269: 		jz		loc_DrawFont_0012
+270: 		jmp		loc_DrawFont_exit
+271: 
+272: loc_DrawFont_0012:
+273: 
+274: 		mov		eax, Clipper.right
+275: 		or		eax, eax
+276: 		jz		loc_DrawFont_0100
+277: 		jmp		loc_DrawFont_exit
+278: //---------------------------------------------------------------------------
+279: // Clipper.left  == 0
+280: // Clipper.right == 0
+281: //---------------------------------------------------------------------------
+282: loc_DrawFont_0100:
+283: 
+284: 		mov		edx, Clipper.width
+285: 
+286: loc_DrawFont_0101:
+287: 
+288: 		xor		eax, eax
+289: 		mov     al, [esi]
+290: 		inc     esi
+291: 		mov		ebx, eax
+292: 		shr		ebx, 5
+293: 		or		ebx, ebx
+294: 		jnz		loc_DrawFont_0102
+295: 
+296: 		add		edi, eax
+297: 		add		edi, eax
+298: 		sub		edx, eax
+299: 		jg		loc_DrawFont_0101
+300: 		add		edi, nNextLine
+301: 		dec		Clipper.height
+302: 		jg		loc_DrawFont_0100
+303: 		jmp		loc_DrawFont_exit
+304: 
+305: loc_DrawFont_0102:
+306: 		and		eax, 0x1f
+307: 		mov		ecx, eax
+308: 		cmp		ebx, 7
+309: 		mov		ebx, ecx
+310: 		jl		DrawFrontWithBorder_DrawBorder
+311: 
+312: 		//ַ
+313: 		mov		eax, nColor
+314: 		rep		stosw
+315: 
+
+--- Sources/Engine/Src/KDrawFont.cpp:373 ---
+367: 
+368: 	long nMask32 = pCanvas->m_nMask32;// RGB mask 32bit
+369: 
+370: 	// Ļһеƫ
+371: 	long nNextLine = nPitch - Clipper.width * 2;
+372: 	
+373: 	__asm
+374: 	{
+375: //---------------------------------------------------------------------------
+376: //  EDI ָĻƫ (ֽڼ)
+377: // edi = nPitch * Clipper.y + nX * 2 + lpBuffer
+378: //---------------------------------------------------------------------------
+379: 		mov		eax, nPitch
+380: 		mov		ebx, Clipper.y
+381: 		mul		ebx
+382: 		mov     ebx, Clipper.x
+383: 		add		ebx, ebx
+384: 		add     eax, ebx
+385: 		mov 	edi, lpBuffer
+386: 		add		edi, eax
+387: //---------------------------------------------------------------------------
+388: // ʼ ESI ָͼ ( Clipper.top ͼ)
+389: //---------------------------------------------------------------------------
+390: 		mov		esi, lpFont
+391: 		mov		ecx, Clipper.top
+392: 		or		ecx, ecx
+393: 		jz		loc_DrawFontSolid_0011
+394: 		xor		eax, eax
+395: 
+396: loc_DrawFontSolid_0008:
+397: 
+398: 		mov		edx, nWidth
+399: 
+400: loc_DrawFontSolid_0009:
+401: 
+402: 		mov     al, [esi]
+403: 		inc     esi
+404: 		and		al, 0x1f
+405: 		sub		edx, eax
+406: 		jg		loc_DrawFontSolid_0009
+407: 		dec     ecx
+408: 		jg  	loc_DrawFontSolid_0008
+409: //---------------------------------------------------------------------------
+410: // jump acorrd Clipper.left, Clipper.right
+411: //---------------------------------------------------------------------------
+412: loc_DrawFontSolid_0011:
+413: 
+414: 		mov		eax, Clipper.left
+415: 		or		eax, eax
+416: 		jz		loc_DrawFontSolid_0012
+417: 		jmp		loc_DrawFontSolid_exit
+418: 
+419: loc_DrawFontSolid_0012:
+420: 
+421: 		mov		eax, Clipper.right
+422: 		or		eax, eax
+423: 		jz		loc_DrawFontSolid_0100
+424: 		jmp		loc_DrawFontSolid_exit
+425: //---------------------------------------------------------------------------
+426: // Clipper.left  == 0
+427: // Clipper.right == 0
+428: //---------------------------------------------------------------------------
+429: loc_DrawFontSolid_0100:
+430: 
+431: 		mov		edx, Clipper.width
+432: 
+433: loc_DrawFontSolid_0101:
+434: 
+435: 		xor		eax, eax
+436: 		mov     al, [esi]
+437: 		inc     esi
+438: 		mov		ebx, eax
+439: 		shr		ebx, 5
+440: 		or		ebx, ebx
+441: 		jnz		loc_DrawFontSolid_0102
+442: 
+443: 		add		edi, eax
+444: 		add		edi, eax
+445: 		sub		edx, eax
+446: 		jg		loc_DrawFontSolid_0101
+447: 		add		edi, nNextLine
+448: 		dec		Clipper.height
+449: 		jg		loc_DrawFontSolid_0100
+450: 		jmp		loc_DrawFontSolid_exit
+451: 
+452: loc_DrawFontSolid_0102:
+453: 
+454:         and		eax, 0x1f
+455: 		mov     ecx, eax
+456: 		push	eax
+457: 		push    edx
+458: 
+459: loc_DrawFontSolid_Loop1:
+460: 
+461: 		push	ecx
+462: 		mov     ecx, nColor				// ecx = ...rgb
+
+================================================================================
+FILE Sources/Engine/Src/KDrawDotFont.cpp (186 lines)
+
+--- Sources/Engine/Src/KDrawDotFont.cpp:44 ---
+38: 	if (!pCanvas->MakeClip(nX, nY, nWidth, nHeight, &Clipper))
+39: 		return;
+40: 	
+41: 	// Ļһеƫ
+42: 	long nNextLine = nPitch - Clipper.width * 2;
+43: 	
+44: 	__asm
+45: 	{
+46: //---------------------------------------------------------------------------
+47: //  EDI ָĻƫ (ֽڼ)
+48: // edi = nPitch * Clipper.y + nX * 2 + lpBuffer
+49: //---------------------------------------------------------------------------
+50: 		mov		eax, nPitch
+51: 		mov		ebx, Clipper.y
+52: 		mul		ebx
+53: 		mov     ebx, Clipper.x
+54: 		add		ebx, ebx
+55: 		add     eax, ebx
+56: 		mov 	edi, lpBuffer
+57: 		add		edi, eax
+58: //---------------------------------------------------------------------------
+59: // ʼ ESI ָͼ ( Clipper.top ͼ)
+60: //---------------------------------------------------------------------------
+61: 		mov		esi, lpFont
+62: 		mov		ecx, Clipper.top
+63: 		or		ecx, ecx
+64: 		jz		loc_DrawDotFont_0011
+65: 		xor		eax, eax
+66: 
+67: loc_DrawDotFont_0008:
+68: 
+69: 		mov		edx, nWidth
+70: 
+71: loc_DrawDotFont_0009:
+72: 
+73: 		mov     al, [esi]
+74: 		inc     esi
+75: 		and		al, 0x1f
+76: 		sub		edx, eax
+77: 		jg		loc_DrawDotFont_0009
+78: 		dec     ecx
+79: 		jg  	loc_DrawDotFont_0008
+80: //---------------------------------------------------------------------------
+81: // jump acorrd Clipper.left, Clipper.right
+82: //---------------------------------------------------------------------------
+83: loc_DrawDotFont_0011:
+84: 
+85: 		mov		eax, Clipper.left
+86: 		or		eax, eax
+87: 		jz		loc_DrawDotFont_0012
+88: 		jmp		loc_DrawDotFont_exit
+89: 
+90: loc_DrawDotFont_0012:
+91: 
+92: 		mov		eax, Clipper.right
+93: 		or		eax, eax
+94: 		jz		loc_DrawDotFont_0100
+95: 		jmp		loc_DrawDotFont_exit
+96: //---------------------------------------------------------------------------
+97: // Clipper.left  == 0
+98: // Clipper.right == 0
+99: //---------------------------------------------------------------------------
+100: loc_DrawDotFont_0100:
+101: 
+102: 		mov		edx, Clipper.width
+103: 
+104: loc_DrawDotFont_0101:
+105: 
+106: 		xor		eax, eax
+107: 		mov     al, [esi]
+108: 		inc     esi
+109: 		mov		ebx, eax
+110: 		shr		ebx, 5
+111: 		or		ebx, ebx
+112: 		jnz		loc_DrawDotFont_0102
+113: 
+114: 		add		edi, eax
+115: 		add		edi, eax
+116: 		sub		edx, eax
+117: 		jg		loc_DrawDotFont_0101
+118: 		add		edi, nNextLine
+119: 		dec		Clipper.height
+120: 		jg		loc_DrawDotFont_0100
+121: 		jmp		loc_DrawDotFont_exit
+122: 
+123: loc_DrawDotFont_0102:
+124: 
+125:         shl     ebx, 2    //Alpha1 
+126: 		
+127: 		push    eax
+128: 		push    edx 
+129: 		mov     eax,nAlpha
+130: 		mul     ebx
+131:         shr     eax,5 
+132:         mov		nTmpAlpha, eax
+133: 		pop     edx  
+
+================================================================================
+FILE Sources/Engine/Src/KDrawFade.cpp (123 lines)
+
+--- Sources/Engine/Src/KDrawFade.cpp:60 ---
+54: 	else
+55: 	{
+56: 		dwRGBMask1 = 0x07e0f81f;
+57: 		dwRGBMask2 = 0xf81f07e0;
+58: 	}
+59: 
+60: 	__asm
+61: 	{
+62: //---------------------------------------------------------------------------
+63: //  EDI ָĻƫ (ֽڼ)
+64: // edi = nPitch * Clipper.y + Clipper.x * 2 + lpBuffer
+65: //---------------------------------------------------------------------------
+66: 		mov		eax, nPitch
+67: 		mov		ebx, Clipper.y
+68: 		mul		ebx
+69: 		mov     ebx, Clipper.x
+70: 		add		ebx, ebx
+71: 		add     eax, ebx
+72: 		mov		edi, lpBuffer
+73: 		add		edi, eax
+74: //---------------------------------------------------------------------------
+75: // ʼѭ 
+76: //---------------------------------------------------------------------------
+77: 		mov		ecx, Clipper.height
+78: 
+79: loc_DrawFade_Loop1:
+80: 		push	ecx
+81: 		// ȡÿ
+82: 		mov		ecx, Clipper.width
+83: 		// һμ
+84: 		shr		ecx, 1
+85: 
+86: loc_DrawFade_Loop2:
+87: 		// ȡ
+88: 		mov		eax, [edi]
+89: 		mov		ebx, eax
+90: 		//  _g1_r2_b2
+91: 		and		eax, dwRGBMask1
+92: 		//  r1_b1_g2_
+93: 		and		ebx, dwRGBMask2
+94: 		// _g1_r2_b2 * nAlpha
+95: 		imul	eax, nAlpha
+96: 		// _g1_r2_b2 / 32
+97: 		shr		eax, 5
+98: 		// r1_b1_g2_ / 32, Ϊֹ,ȳٳ
+99: 		shr		ebx, 5
+100: 		// r1_b1_g2_ * nAlpha
+101: 		imul	ebx, nAlpha
+102: 		//  _g1_r2_b2
+103: 		and		eax, dwRGBMask1
+104: 		//  r1_b1_g2_
+105: 		and		ebx, dwRGBMask2
+106: 		// õ
+107: 		or		eax, ebx
+108: 		// ֵ
+109: 		mov		[edi], eax
+110: 		// ָ
+111: 		add		edi, 4
+112: 		// ѭ
+113: 		dec		ecx
+114: 		jnz		loc_DrawFade_Loop2
+115: 		// ѭһ
+116: 		add		edi, ScreenOffset
+117: 		pop		ecx
+118: 		dec		ecx
+119: 		jnz		loc_DrawFade_Loop1
+120: 	}
+121: 	pCanvas->UnlockCanvas();
+122: }
+123: //---------------------------------------------------------------------------
+
+================================================================================
+FILE Sources/Engine/Src/KColors.cpp (216 lines)
+
+--- Sources/Engine/Src/KColors.cpp:23 ---
+17: // :	wColor	ɫֵ
+18: // :	ɫ
+19: //---------------------------------------------------------------------------
+20: ENGINE_API BYTE g_Red(WORD wColor)
+21: {
+22: 	BYTE Red;
+23: 	__asm
+24: 	{
+25: 		mov		ax, wColor
+26: 		and		ax, 0x0031
+27: 		mov		Red, al
+28: 	}
+29: 	return Red;
+30: }
+31: //---------------------------------------------------------------------------
+32: // :	Red
+33: // :	һɫֵɫ
+34: // :	wColor	ɫֵ
+35: // :	ɫ
+36: //---------------------------------------------------------------------------
+37: ENGINE_API BYTE g_Green(WORD wColor)
+38: {
+39: 	long Mask16 = g_pDirectDraw->GetRGBBitMask16();
+40: 	BYTE Green;
+41: 	__asm
+42: 	{
+43: 		mov		ax, wColor
+44: 		shr		ax, 5
+45: 		mov		edx, Mask16
+46: 		cmp		edx, 0xffff
+47: 		je		loc_Green_0001
+48: 		and		ax, 0x0031
+49: 
+50: loc_Green_0001:
+51: 
+52: 		and		ax, 0x0071
+53: 		mov		Green, al
+54: 	}
+55: 	return Green;
+56: }
+57: //---------------------------------------------------------------------------
+58: // :	Red
+59: // :	һɫֵɫ
+60: // :	wColor	ɫֵ
+61: // :	ɫ
+62: //---------------------------------------------------------------------------
+63: ENGINE_API BYTE g_Blue(WORD wColor)
+64: {
+65: 	long Mask16 = g_pDirectDraw->GetRGBBitMask16();
+66: 	BYTE Blue;
+67: 	__asm
+68: 	{
+69: 		mov		ax, wColor
+70: 		shr		ax, 10
+71: 		mov		edx, Mask16
+72: 		cmp		edx, 0xffff
+73: 		jne		loc_Blue_0001
+74: 		shr		ax, 1
+75: 
+76: loc_Blue_0001:
+77: 
+78: 		and		ax, 0x0031
+79: 		mov		Blue, al
+80: 	}
+81: 	return Blue;
+82: }
+83: //---------------------------------------------------------------------------
+84: // :	RGB
+85: // :	һDWORDɫֵ
+86: // :	red		ɫ
+87: //			green	ɫ
+88: //			blue	ɫ
+89: // :	ɫֵ
+90: //---------------------------------------------------------------------------
+91: ENGINE_API WORD g_RGB555(int nRed, int nGreen, int nBlue)
+92: {
+93: 	WORD wColor;
+94: 	__asm
+95: 	{
+96: 		xor		ecx, ecx
+97: 		mov		ebx, 0xff
+98: 		mov		eax, nRed
+99: 		and		eax, ebx
+100: 		shr		eax, 3
+101: 		shl		eax, 10
+102: 		or		ecx, eax
+103: 		mov		eax, nGreen
+104: 		and		eax, ebx
+105: 		shr		eax, 3
+106: 		shl		eax, 5
+107: 		or		ecx, eax
+108: 		mov		eax, nBlue
+109: 		and		eax, ebx
+110: 		shr		eax, 3
+111: 		or		ecx, eax
+112: 		mov		wColor, cx
+
+--- Sources/Engine/Src/KColors.cpp:41 ---
+35: // :	ɫ
+36: //---------------------------------------------------------------------------
+37: ENGINE_API BYTE g_Green(WORD wColor)
+38: {
+39: 	long Mask16 = g_pDirectDraw->GetRGBBitMask16();
+40: 	BYTE Green;
+41: 	__asm
+42: 	{
+43: 		mov		ax, wColor
+44: 		shr		ax, 5
+45: 		mov		edx, Mask16
+46: 		cmp		edx, 0xffff
+47: 		je		loc_Green_0001
+48: 		and		ax, 0x0031
+49: 
+50: loc_Green_0001:
+51: 
+52: 		and		ax, 0x0071
+53: 		mov		Green, al
+54: 	}
+55: 	return Green;
+56: }
+57: //---------------------------------------------------------------------------
+58: // :	Red
+59: // :	һɫֵɫ
+60: // :	wColor	ɫֵ
+61: // :	ɫ
+62: //---------------------------------------------------------------------------
+63: ENGINE_API BYTE g_Blue(WORD wColor)
+64: {
+65: 	long Mask16 = g_pDirectDraw->GetRGBBitMask16();
+66: 	BYTE Blue;
+67: 	__asm
+68: 	{
+69: 		mov		ax, wColor
+70: 		shr		ax, 10
+71: 		mov		edx, Mask16
+72: 		cmp		edx, 0xffff
+73: 		jne		loc_Blue_0001
+74: 		shr		ax, 1
+75: 
+76: loc_Blue_0001:
+77: 
+78: 		and		ax, 0x0031
+79: 		mov		Blue, al
+80: 	}
+81: 	return Blue;
+82: }
+83: //---------------------------------------------------------------------------
+84: // :	RGB
+85: // :	һDWORDɫֵ
+86: // :	red		ɫ
+87: //			green	ɫ
+88: //			blue	ɫ
+89: // :	ɫֵ
+90: //---------------------------------------------------------------------------
+91: ENGINE_API WORD g_RGB555(int nRed, int nGreen, int nBlue)
+92: {
+93: 	WORD wColor;
+94: 	__asm
+95: 	{
+96: 		xor		ecx, ecx
+97: 		mov		ebx, 0xff
+98: 		mov		eax, nRed
+99: 		and		eax, ebx
+100: 		shr		eax, 3
+101: 		shl		eax, 10
+102: 		or		ecx, eax
+103: 		mov		eax, nGreen
+104: 		and		eax, ebx
+105: 		shr		eax, 3
+106: 		shl		eax, 5
+107: 		or		ecx, eax
+108: 		mov		eax, nBlue
+109: 		and		eax, ebx
+110: 		shr		eax, 3
+111: 		or		ecx, eax
+112: 		mov		wColor, cx
+113: 	}
+114: 	return wColor;
+115: }
+116: //---------------------------------------------------------------------------
+117: // :	RGB
+118: // :	һDWORDɫֵ
+119: // :	red		ɫ
+120: //			green	ɫ
+121: //			blue	ɫ
+122: // :	ɫֵ
+123: //---------------------------------------------------------------------------
+124: ENGINE_API WORD g_RGB565(int nRed, int nGreen, int nBlue)
+125: {
+126: 	WORD wColor;
+127: 	__asm
+128: 	{
+129: 		xor		ecx, ecx
+130: 		mov		ebx, 0xff
+
+--- Sources/Engine/Src/KColors.cpp:67 ---
+61: // :	ɫ
+62: //---------------------------------------------------------------------------
+63: ENGINE_API BYTE g_Blue(WORD wColor)
+64: {
+65: 	long Mask16 = g_pDirectDraw->GetRGBBitMask16();
+66: 	BYTE Blue;
+67: 	__asm
+68: 	{
+69: 		mov		ax, wColor
+70: 		shr		ax, 10
+71: 		mov		edx, Mask16
+72: 		cmp		edx, 0xffff
+73: 		jne		loc_Blue_0001
+74: 		shr		ax, 1
+75: 
+76: loc_Blue_0001:
+77: 
+78: 		and		ax, 0x0031
+79: 		mov		Blue, al
+80: 	}
+81: 	return Blue;
+82: }
+83: //---------------------------------------------------------------------------
+84: // :	RGB
+85: // :	һDWORDɫֵ
+86: // :	red		ɫ
+87: //			green	ɫ
+88: //			blue	ɫ
+89: // :	ɫֵ
+90: //---------------------------------------------------------------------------
+91: ENGINE_API WORD g_RGB555(int nRed, int nGreen, int nBlue)
+92: {
+93: 	WORD wColor;
+94: 	__asm
+95: 	{
+96: 		xor		ecx, ecx
+97: 		mov		ebx, 0xff
+98: 		mov		eax, nRed
+99: 		and		eax, ebx
+100: 		shr		eax, 3
+101: 		shl		eax, 10
+102: 		or		ecx, eax
+103: 		mov		eax, nGreen
+104: 		and		eax, ebx
+105: 		shr		eax, 3
+106: 		shl		eax, 5
+107: 		or		ecx, eax
+108: 		mov		eax, nBlue
+109: 		and		eax, ebx
+110: 		shr		eax, 3
+111: 		or		ecx, eax
+112: 		mov		wColor, cx
+113: 	}
+114: 	return wColor;
+115: }
+116: //---------------------------------------------------------------------------
+117: // :	RGB
+118: // :	һDWORDɫֵ
+119: // :	red		ɫ
+120: //			green	ɫ
+121: //			blue	ɫ
+122: // :	ɫֵ
+123: //---------------------------------------------------------------------------
+124: ENGINE_API WORD g_RGB565(int nRed, int nGreen, int nBlue)
+125: {
+126: 	WORD wColor;
+127: 	__asm
+128: 	{
+129: 		xor		ecx, ecx
+130: 		mov		ebx, 0xff
+131: 		mov		eax, nRed
+132: 		and		eax, ebx
+133: 		shr		eax, 3
+134: 		shl		eax, 11
+135: 		or		ecx, eax
+136: 		mov		eax, nGreen
+137: 		and		eax, ebx
+138: 		shr		eax, 2
+139: 		shl		eax, 5
+140: 		or		ecx, eax
+141: 		mov		eax, nBlue
+142: 		and		eax, ebx
+143: 		shr		eax, 3
+144: 		or		ecx, eax
+145: 		mov		wColor, cx
+146: 	}
+147: 	return wColor;
+148: }
+149: //---------------------------------------------------------------------------
+150: // :	555 To 565
+151: // :	555ʽתΪ565ʽ
+152: // :	nWidth      
+153: //			nHeight	    ߶
+154: //			lpBitmap	λͼ
+155: // :	void
+156: //---------------------------------------------------------------------------
+
+--- Sources/Engine/Src/KColors.cpp:94 ---
+88: //			blue	ɫ
+89: // :	ɫֵ
+90: //---------------------------------------------------------------------------
+91: ENGINE_API WORD g_RGB555(int nRed, int nGreen, int nBlue)
+92: {
+93: 	WORD wColor;
+94: 	__asm
+95: 	{
+96: 		xor		ecx, ecx
+97: 		mov		ebx, 0xff
+98: 		mov		eax, nRed
+99: 		and		eax, ebx
+100: 		shr		eax, 3
+101: 		shl		eax, 10
+102: 		or		ecx, eax
+103: 		mov		eax, nGreen
+104: 		and		eax, ebx
+105: 		shr		eax, 3
+106: 		shl		eax, 5
+107: 		or		ecx, eax
+108: 		mov		eax, nBlue
+109: 		and		eax, ebx
+110: 		shr		eax, 3
+111: 		or		ecx, eax
+112: 		mov		wColor, cx
+113: 	}
+114: 	return wColor;
+115: }
+116: //---------------------------------------------------------------------------
+117: // :	RGB
+118: // :	һDWORDɫֵ
+119: // :	red		ɫ
+120: //			green	ɫ
+121: //			blue	ɫ
+122: // :	ɫֵ
+123: //---------------------------------------------------------------------------
+124: ENGINE_API WORD g_RGB565(int nRed, int nGreen, int nBlue)
+125: {
+126: 	WORD wColor;
+127: 	__asm
+128: 	{
+129: 		xor		ecx, ecx
+130: 		mov		ebx, 0xff
+131: 		mov		eax, nRed
+132: 		and		eax, ebx
+133: 		shr		eax, 3
+134: 		shl		eax, 11
+135: 		or		ecx, eax
+136: 		mov		eax, nGreen
+137: 		and		eax, ebx
+138: 		shr		eax, 2
+139: 		shl		eax, 5
+140: 		or		ecx, eax
+141: 		mov		eax, nBlue
+142: 		and		eax, ebx
+143: 		shr		eax, 3
+144: 		or		ecx, eax
+145: 		mov		wColor, cx
+146: 	}
+147: 	return wColor;
+148: }
+149: //---------------------------------------------------------------------------
+150: // :	555 To 565
+151: // :	555ʽתΪ565ʽ
+152: // :	nWidth      
+153: //			nHeight	    ߶
+154: //			lpBitmap	λͼ
+155: // :	void
+156: //---------------------------------------------------------------------------
+157: void g_555To565(int nWidth, int nHeight, void* lpBitmap)
+158: {
+159: 	__asm
+160: 	{
+161: 		mov		esi, lpBitmap
+162: 		mov		edx, nHeight
+163: 
+164: loc_555to565_loop1:
+165: 		mov		ecx, nWidth
+166: 
+167: loc_555to565_loop2:
+168: 		mov		ax, [esi]
+169: 		mov		bx, ax
+170: 		shr		ax, 5
+171: 		shl		ax, 6
+172: 		and		bx, 0x001f
+173: 		or		ax, bx
+174: 		mov		[esi], ax
+175: 		add		esi, 2
+176: 		dec		ecx
+177: 		jnz		loc_555to565_loop2
+178: 		dec		edx
+179: 		jnz		loc_555to565_loop1
+180: 	}
+181: }
+182: //---------------------------------------------------------------------------
+183: // :	565 To 555
+
+--- Sources/Engine/Src/KColors.cpp:127 ---
+121: //			blue	ɫ
+122: // :	ɫֵ
+123: //---------------------------------------------------------------------------
+124: ENGINE_API WORD g_RGB565(int nRed, int nGreen, int nBlue)
+125: {
+126: 	WORD wColor;
+127: 	__asm
+128: 	{
+129: 		xor		ecx, ecx
+130: 		mov		ebx, 0xff
+131: 		mov		eax, nRed
+132: 		and		eax, ebx
+133: 		shr		eax, 3
+134: 		shl		eax, 11
+135: 		or		ecx, eax
+136: 		mov		eax, nGreen
+137: 		and		eax, ebx
+138: 		shr		eax, 2
+139: 		shl		eax, 5
+140: 		or		ecx, eax
+141: 		mov		eax, nBlue
+142: 		and		eax, ebx
+143: 		shr		eax, 3
+144: 		or		ecx, eax
+145: 		mov		wColor, cx
+146: 	}
+147: 	return wColor;
+148: }
+149: //---------------------------------------------------------------------------
+150: // :	555 To 565
+151: // :	555ʽתΪ565ʽ
+152: // :	nWidth      
+153: //			nHeight	    ߶
+154: //			lpBitmap	λͼ
+155: // :	void
+156: //---------------------------------------------------------------------------
+157: void g_555To565(int nWidth, int nHeight, void* lpBitmap)
+158: {
+159: 	__asm
+160: 	{
+161: 		mov		esi, lpBitmap
+162: 		mov		edx, nHeight
+163: 
+164: loc_555to565_loop1:
+165: 		mov		ecx, nWidth
+166: 
+167: loc_555to565_loop2:
+168: 		mov		ax, [esi]
+169: 		mov		bx, ax
+170: 		shr		ax, 5
+171: 		shl		ax, 6
+172: 		and		bx, 0x001f
+173: 		or		ax, bx
+174: 		mov		[esi], ax
+175: 		add		esi, 2
+176: 		dec		ecx
+177: 		jnz		loc_555to565_loop2
+178: 		dec		edx
+179: 		jnz		loc_555to565_loop1
+180: 	}
+181: }
+182: //---------------------------------------------------------------------------
+183: // :	565 To 555
+184: // :	565ʽתΪ555ʽ
+185: // :	nWidth      
+186: //			nHeight	    ߶
+187: //			lpBitmap	λͼ
+188: // :	void
+189: //---------------------------------------------------------------------------
+190: void g_565To555(int nWidth, int nHeight, void* lpBitmap)
+191: {
+192: 	__asm
+193: 	{
+194: 		mov		esi, lpBitmap
+195: 		mov		edx, nHeight
+196: 
+197: loc_565to555_loop1:
+198: 		mov		ecx, nWidth
+199: 
+200: loc_565to555_loop2:
+201: 		mov		ax, [esi]
+202: 		mov		bx, ax
+203: 		shr		ax, 6
+204: 		shl		ax, 5
+205: 		and		bx, 0x001f
+206: 		or		ax, bx
+207: 		mov		[esi], ax
+208: 		add		esi, 2
+209: 		dec		ecx
+210: 		jnz		loc_565to555_loop2
+211: 		dec		edx
+212: 		jnz		loc_565to555_loop1
+213: 	}
+214: }
+215: //---------------------------------------------------------------------------
+216: 
+
+--- Sources/Engine/Src/KColors.cpp:159 ---
+153: //			nHeight	    ߶
+154: //			lpBitmap	λͼ
+155: // :	void
+156: //---------------------------------------------------------------------------
+157: void g_555To565(int nWidth, int nHeight, void* lpBitmap)
+158: {
+159: 	__asm
+160: 	{
+161: 		mov		esi, lpBitmap
+162: 		mov		edx, nHeight
+163: 
+164: loc_555to565_loop1:
+165: 		mov		ecx, nWidth
+166: 
+167: loc_555to565_loop2:
+168: 		mov		ax, [esi]
+169: 		mov		bx, ax
+170: 		shr		ax, 5
+171: 		shl		ax, 6
+172: 		and		bx, 0x001f
+173: 		or		ax, bx
+174: 		mov		[esi], ax
+175: 		add		esi, 2
+176: 		dec		ecx
+177: 		jnz		loc_555to565_loop2
+178: 		dec		edx
+179: 		jnz		loc_555to565_loop1
+180: 	}
+181: }
+182: //---------------------------------------------------------------------------
+183: // :	565 To 555
+184: // :	565ʽתΪ555ʽ
+185: // :	nWidth      
+186: //			nHeight	    ߶
+187: //			lpBitmap	λͼ
+188: // :	void
+189: //---------------------------------------------------------------------------
+190: void g_565To555(int nWidth, int nHeight, void* lpBitmap)
+191: {
+192: 	__asm
+193: 	{
+194: 		mov		esi, lpBitmap
+195: 		mov		edx, nHeight
+196: 
+197: loc_565to555_loop1:
+198: 		mov		ecx, nWidth
+199: 
+200: loc_565to555_loop2:
+201: 		mov		ax, [esi]
+202: 		mov		bx, ax
+203: 		shr		ax, 6
+204: 		shl		ax, 5
+205: 		and		bx, 0x001f
+206: 		or		ax, bx
+207: 		mov		[esi], ax
+208: 		add		esi, 2
+209: 		dec		ecx
+210: 		jnz		loc_565to555_loop2
+211: 		dec		edx
+212: 		jnz		loc_565to555_loop1
+213: 	}
+214: }
+215: //---------------------------------------------------------------------------
+216: 
+
+--- Sources/Engine/Src/KColors.cpp:192 ---
+186: //			nHeight	    ߶
+187: //			lpBitmap	λͼ
+188: // :	void
+189: //---------------------------------------------------------------------------
+190: void g_565To555(int nWidth, int nHeight, void* lpBitmap)
+191: {
+192: 	__asm
+193: 	{
+194: 		mov		esi, lpBitmap
+195: 		mov		edx, nHeight
+196: 
+197: loc_565to555_loop1:
+198: 		mov		ecx, nWidth
+199: 
+200: loc_565to555_loop2:
+201: 		mov		ax, [esi]
+202: 		mov		bx, ax
+203: 		shr		ax, 6
+204: 		shl		ax, 5
+205: 		and		bx, 0x001f
+206: 		or		ax, bx
+207: 		mov		[esi], ax
+208: 		add		esi, 2
+209: 		dec		ecx
+210: 		jnz		loc_565to555_loop2
+211: 		dec		edx
+212: 		jnz		loc_565to555_loop1
+213: 	}
+214: }
+215: //---------------------------------------------------------------------------
+216: 
+
+================================================================================
+FILE Sources/Engine/Src/KMemBase.cpp (362 lines)
+
+--- Sources/Engine/Src/KMemBase.cpp:129 ---
+123: //			dwLen	:	
+124: // :	void
+125: //---------------------------------------------------------------------------
+126: ENGINE_API void g_MemCopy(PVOID lpDest, PVOID lpSrc, DWORD dwLen)
+127: {	
+128: #ifdef WIN32
+129: 	__asm
+130: 	{
+131: 		mov		edi, lpDest
+132: 		mov		esi, lpSrc
+133: 		mov		ecx, dwLen
+134: 		mov     ebx, ecx
+135: 		shr     ecx, 2
+136: 		rep     movsd
+137: 		mov     ecx, ebx
+138: 		and     ecx, 3
+139: 		rep     movsb
+140: 	}
+141: #else
+142:      memcpy(lpDest, lpSrc, dwLen);
+143: #endif
+144: }
+145: //---------------------------------------------------------------------------
+146: // :	MemoryCopyMmx
+147: // :	ڴ濽MMX汾
+148: // :	lpDest	:	Ŀڴ
+149: //			lpSrc	:	Դڴ
+150: //			dwLen	:	
+151: // :	void
+152: //---------------------------------------------------------------------------
+153: ENGINE_API void g_MemCopyMmx(PVOID lpDest, PVOID lpSrc, DWORD dwLen)
+154: {
+155: #ifdef WIN32
+156: 	__asm
+157: 	{
+158: 		mov		edi, lpDest
+159: 		mov		esi, lpSrc
+160: 		mov		ecx, dwLen
+161: 		mov     ebx, ecx
+162: 		shr     ecx, 3
+163: 		jcxz	loc_copy_mmx2
+164: 
+165: loc_copy_mmx1:
+166: 
+167: 		movq	mm0, [esi]
+168: 		add		esi, 8
+169: 		movq	[edi], mm0
+170: 		add		edi, 8
+171: 		dec		ecx
+172: 		jnz		loc_copy_mmx1
+173: 
+174: loc_copy_mmx2:
+175: 
+176: 		mov     ecx, ebx
+177: 		and     ecx, 7
+178: 		rep     movsb
+179: 		emms
+180: 	}
+181: #else
+182:      memcpy(lpDest, lpSrc, dwLen);
+183: #endif
+184: }
+185: //---------------------------------------------------------------------------
+186: // :	MemoryComp
+187: // :	ڴȽ
+188: // :	lpDest	:	ڴ1
+189: //			lpSrc	:	ڴ2
+190: //			dwLen	:	Ƚϳ
+191: // :	TRUE	:	ͬ
+192: //			FALSE	:	ͬ	
+193: //---------------------------------------------------------------------------
+194: ENGINE_API BOOL g_MemComp(PVOID lpDest, PVOID lpSrc, DWORD dwLen)
+195: {	
+196: #ifdef WIN32
+197: 	__asm
+198: 	{
+199: 		mov		edi, lpDest
+200: 		mov		esi, lpSrc
+201: 		mov		ecx, dwLen
+202: 		mov     ebx, ecx
+203: 		shr     ecx, 2
+204: 		rep     cmpsd
+205: 		jne		loc_not_equal
+206: 		mov     ecx, ebx
+207: 		and     ecx, 3
+208: 		rep     cmpsb
+209: 		jne		loc_not_equal
+210: 	};
+211: 	return TRUE;
+212: 
+213: loc_not_equal:
+214: 
+215: 	return FALSE;
+216: #else
+217:      return (0 == memcmp(lpDest, lpSrc, dwLen));
+218: #endif
+
+--- Sources/Engine/Src/KMemBase.cpp:156 ---
+150: //			dwLen	:	
+151: // :	void
+152: //---------------------------------------------------------------------------
+153: ENGINE_API void g_MemCopyMmx(PVOID lpDest, PVOID lpSrc, DWORD dwLen)
+154: {
+155: #ifdef WIN32
+156: 	__asm
+157: 	{
+158: 		mov		edi, lpDest
+159: 		mov		esi, lpSrc
+160: 		mov		ecx, dwLen
+161: 		mov     ebx, ecx
+162: 		shr     ecx, 3
+163: 		jcxz	loc_copy_mmx2
+164: 
+165: loc_copy_mmx1:
+166: 
+167: 		movq	mm0, [esi]
+168: 		add		esi, 8
+169: 		movq	[edi], mm0
+170: 		add		edi, 8
+171: 		dec		ecx
+172: 		jnz		loc_copy_mmx1
+173: 
+174: loc_copy_mmx2:
+175: 
+176: 		mov     ecx, ebx
+177: 		and     ecx, 7
+178: 		rep     movsb
+179: 		emms
+180: 	}
+181: #else
+182:      memcpy(lpDest, lpSrc, dwLen);
+183: #endif
+184: }
+185: //---------------------------------------------------------------------------
+186: // :	MemoryComp
+187: // :	ڴȽ
+188: // :	lpDest	:	ڴ1
+189: //			lpSrc	:	ڴ2
+190: //			dwLen	:	Ƚϳ
+191: // :	TRUE	:	ͬ
+192: //			FALSE	:	ͬ	
+193: //---------------------------------------------------------------------------
+194: ENGINE_API BOOL g_MemComp(PVOID lpDest, PVOID lpSrc, DWORD dwLen)
+195: {	
+196: #ifdef WIN32
+197: 	__asm
+198: 	{
+199: 		mov		edi, lpDest
+200: 		mov		esi, lpSrc
+201: 		mov		ecx, dwLen
+202: 		mov     ebx, ecx
+203: 		shr     ecx, 2
+204: 		rep     cmpsd
+205: 		jne		loc_not_equal
+206: 		mov     ecx, ebx
+207: 		and     ecx, 3
+208: 		rep     cmpsb
+209: 		jne		loc_not_equal
+210: 	};
+211: 	return TRUE;
+212: 
+213: loc_not_equal:
+214: 
+215: 	return FALSE;
+216: #else
+217:      return (0 == memcmp(lpDest, lpSrc, dwLen));
+218: #endif
+219: }
+220: //---------------------------------------------------------------------------
+221: // :	MemoryFill
+222: // :	ڴ
+223: // :	lpDest	:	ڴַ
+224: //			dwLen	:	ڴ泤
+225: //			byFill	:	ֽ
+226: // :	void
+227: //---------------------------------------------------------------------------
+228: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, BYTE byFill)
+229: {
+230: #ifdef WIN32
+231: 	__asm
+232: 	{
+233: 		mov		edi, lpDest
+234: 		mov		ecx, dwLen
+235: 		mov		al, byFill
+236: 		mov		ah, al
+237: 		mov		bx, ax
+238: 		shl		eax, 16
+239: 		mov		ax, bx
+240: 		mov		ebx, ecx
+241: 		shr		ecx, 2
+242: 		rep     stosd
+243: 		mov     ecx, ebx
+244: 		and		ecx, 3
+245: 		rep     stosb
+
+--- Sources/Engine/Src/KMemBase.cpp:197 ---
+191: // :	TRUE	:	ͬ
+192: //			FALSE	:	ͬ	
+193: //---------------------------------------------------------------------------
+194: ENGINE_API BOOL g_MemComp(PVOID lpDest, PVOID lpSrc, DWORD dwLen)
+195: {	
+196: #ifdef WIN32
+197: 	__asm
+198: 	{
+199: 		mov		edi, lpDest
+200: 		mov		esi, lpSrc
+201: 		mov		ecx, dwLen
+202: 		mov     ebx, ecx
+203: 		shr     ecx, 2
+204: 		rep     cmpsd
+205: 		jne		loc_not_equal
+206: 		mov     ecx, ebx
+207: 		and     ecx, 3
+208: 		rep     cmpsb
+209: 		jne		loc_not_equal
+210: 	};
+211: 	return TRUE;
+212: 
+213: loc_not_equal:
+214: 
+215: 	return FALSE;
+216: #else
+217:      return (0 == memcmp(lpDest, lpSrc, dwLen));
+218: #endif
+219: }
+220: //---------------------------------------------------------------------------
+221: // :	MemoryFill
+222: // :	ڴ
+223: // :	lpDest	:	ڴַ
+224: //			dwLen	:	ڴ泤
+225: //			byFill	:	ֽ
+226: // :	void
+227: //---------------------------------------------------------------------------
+228: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, BYTE byFill)
+229: {
+230: #ifdef WIN32
+231: 	__asm
+232: 	{
+233: 		mov		edi, lpDest
+234: 		mov		ecx, dwLen
+235: 		mov		al, byFill
+236: 		mov		ah, al
+237: 		mov		bx, ax
+238: 		shl		eax, 16
+239: 		mov		ax, bx
+240: 		mov		ebx, ecx
+241: 		shr		ecx, 2
+242: 		rep     stosd
+243: 		mov     ecx, ebx
+244: 		and		ecx, 3
+245: 		rep     stosb
+246: 	}
+247: #else
+248:      memset(lpDest, byFill, dwLen);
+249: #endif
+250: }
+251: //---------------------------------------------------------------------------
+252: // :	MemoryFill
+253: // :	ڴ
+254: // :	lpDest	:	ڴַ
+255: //			dwLen	:	ڴ泤
+256: //			wFill	:	
+257: // :	void
+258: //---------------------------------------------------------------------------
+259: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, WORD wFill)
+260: {	
+261: #ifdef WIN32
+262: 	__asm
+263: 	{
+264: 		mov		edi, lpDest
+265: 		mov		ecx, dwLen
+266: 		mov		ax, wFill
+267: 		mov		bx, ax
+268: 		shl		eax, 16
+269: 		mov		ax, bx
+270: 		mov		ebx, ecx
+271: 		shr		ecx, 1
+272: 		rep     stosd
+273: 		mov     ecx, ebx
+274: 		and		ecx, 1
+275: 		rep     stosw
+276: 	}
+277: #else
+278:      memset(lpDest, wFill & 0xff, dwLen);
+279: #endif
+280: }
+281: //---------------------------------------------------------------------------
+282: // :	MemoryFill
+283: // :	ڴ
+284: // :	lpDest	:	ڴַ
+285: //			dwLen	:	ڴ泤
+286: //			dwFill	:	
+
+--- Sources/Engine/Src/KMemBase.cpp:231 ---
+225: //			byFill	:	ֽ
+226: // :	void
+227: //---------------------------------------------------------------------------
+228: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, BYTE byFill)
+229: {
+230: #ifdef WIN32
+231: 	__asm
+232: 	{
+233: 		mov		edi, lpDest
+234: 		mov		ecx, dwLen
+235: 		mov		al, byFill
+236: 		mov		ah, al
+237: 		mov		bx, ax
+238: 		shl		eax, 16
+239: 		mov		ax, bx
+240: 		mov		ebx, ecx
+241: 		shr		ecx, 2
+242: 		rep     stosd
+243: 		mov     ecx, ebx
+244: 		and		ecx, 3
+245: 		rep     stosb
+246: 	}
+247: #else
+248:      memset(lpDest, byFill, dwLen);
+249: #endif
+250: }
+251: //---------------------------------------------------------------------------
+252: // :	MemoryFill
+253: // :	ڴ
+254: // :	lpDest	:	ڴַ
+255: //			dwLen	:	ڴ泤
+256: //			wFill	:	
+257: // :	void
+258: //---------------------------------------------------------------------------
+259: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, WORD wFill)
+260: {	
+261: #ifdef WIN32
+262: 	__asm
+263: 	{
+264: 		mov		edi, lpDest
+265: 		mov		ecx, dwLen
+266: 		mov		ax, wFill
+267: 		mov		bx, ax
+268: 		shl		eax, 16
+269: 		mov		ax, bx
+270: 		mov		ebx, ecx
+271: 		shr		ecx, 1
+272: 		rep     stosd
+273: 		mov     ecx, ebx
+274: 		and		ecx, 1
+275: 		rep     stosw
+276: 	}
+277: #else
+278:      memset(lpDest, wFill & 0xff, dwLen);
+279: #endif
+280: }
+281: //---------------------------------------------------------------------------
+282: // :	MemoryFill
+283: // :	ڴ
+284: // :	lpDest	:	ڴַ
+285: //			dwLen	:	ڴ泤
+286: //			dwFill	:	
+287: // :	void
+288: //---------------------------------------------------------------------------
+289: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, DWORD dwFill)
+290: {	
+291: #ifdef WIN32
+292: 	__asm
+293: 	{
+294: 		mov		edi, lpDest
+295: 		mov		ecx, dwLen
+296: 		mov		eax, dwFill
+297: 		rep     stosd
+298: 	}
+299: #else
+300:      memset(lpDest, dwFill & 0xff, dwLen);
+301: #endif
+302: }
+303: //---------------------------------------------------------------------------
+304: // :	MemoryZero
+305: // :	ڴ
+306: // :	lpDest	:	ڴַ
+307: //			dwLen	:	ڴ泤
+308: // :	void
+309: //---------------------------------------------------------------------------
+310: ENGINE_API void g_MemZero(PVOID lpDest, DWORD dwLen)
+311: {
+312: #ifdef WIN32
+313: 	__asm
+314: 	{
+315: 		mov		ecx, dwLen
+316: 		mov		edi, lpDest
+317: 		xor     eax, eax
+318: 		mov		ebx, ecx
+319: 		shr		ecx, 2
+320: 		rep     stosd
+
+--- Sources/Engine/Src/KMemBase.cpp:262 ---
+256: //			wFill	:	
+257: // :	void
+258: //---------------------------------------------------------------------------
+259: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, WORD wFill)
+260: {	
+261: #ifdef WIN32
+262: 	__asm
+263: 	{
+264: 		mov		edi, lpDest
+265: 		mov		ecx, dwLen
+266: 		mov		ax, wFill
+267: 		mov		bx, ax
+268: 		shl		eax, 16
+269: 		mov		ax, bx
+270: 		mov		ebx, ecx
+271: 		shr		ecx, 1
+272: 		rep     stosd
+273: 		mov     ecx, ebx
+274: 		and		ecx, 1
+275: 		rep     stosw
+276: 	}
+277: #else
+278:      memset(lpDest, wFill & 0xff, dwLen);
+279: #endif
+280: }
+281: //---------------------------------------------------------------------------
+282: // :	MemoryFill
+283: // :	ڴ
+284: // :	lpDest	:	ڴַ
+285: //			dwLen	:	ڴ泤
+286: //			dwFill	:	
+287: // :	void
+288: //---------------------------------------------------------------------------
+289: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, DWORD dwFill)
+290: {	
+291: #ifdef WIN32
+292: 	__asm
+293: 	{
+294: 		mov		edi, lpDest
+295: 		mov		ecx, dwLen
+296: 		mov		eax, dwFill
+297: 		rep     stosd
+298: 	}
+299: #else
+300:      memset(lpDest, dwFill & 0xff, dwLen);
+301: #endif
+302: }
+303: //---------------------------------------------------------------------------
+304: // :	MemoryZero
+305: // :	ڴ
+306: // :	lpDest	:	ڴַ
+307: //			dwLen	:	ڴ泤
+308: // :	void
+309: //---------------------------------------------------------------------------
+310: ENGINE_API void g_MemZero(PVOID lpDest, DWORD dwLen)
+311: {
+312: #ifdef WIN32
+313: 	__asm
+314: 	{
+315: 		mov		ecx, dwLen
+316: 		mov		edi, lpDest
+317: 		xor     eax, eax
+318: 		mov		ebx, ecx
+319: 		shr		ecx, 2
+320: 		rep     stosd
+321: 		mov     ecx, ebx
+322: 		and		ecx, 3
+323: 		rep     stosb
+324: 	}
+325: #else
+326:      memset(lpDest, 0, dwLen);
+327: #endif
+328: }
+329: //---------------------------------------------------------------------------
+330: // :	MemoryXore
+331: // :	ڴ
+332: // :	lpDest	:	ڴַ
+333: //			dwLen	:	ڴ泤
+334: //			dwXor	:	ֽ
+335: // :	void
+336: //---------------------------------------------------------------------------
+337: ENGINE_API void g_MemXore(PVOID lpDest, DWORD dwLen, DWORD dwXor)
+338: {
+339: #ifdef WIN32
+340: 	__asm
+341: 	{
+342: 		mov		edi, lpDest
+343: 		mov		ecx, dwLen
+344: 		mov		eax, dwXor
+345: 		shr		ecx, 2
+346: 		cmp		ecx, 0
+347: 		jle		loc_xor_exit
+348: loc_xor_loop:
+349: 		xor		[edi], eax
+350: 		add		edi, 4
+351: 		dec		ecx
+
+--- Sources/Engine/Src/KMemBase.cpp:292 ---
+286: //			dwFill	:	
+287: // :	void
+288: //---------------------------------------------------------------------------
+289: ENGINE_API void g_MemFill(PVOID lpDest, DWORD dwLen, DWORD dwFill)
+290: {	
+291: #ifdef WIN32
+292: 	__asm
+293: 	{
+294: 		mov		edi, lpDest
+295: 		mov		ecx, dwLen
+296: 		mov		eax, dwFill
+297: 		rep     stosd
+298: 	}
+299: #else
+300:      memset(lpDest, dwFill & 0xff, dwLen);
+301: #endif
+302: }
+303: //---------------------------------------------------------------------------
+304: // :	MemoryZero
+305: // :	ڴ
+306: // :	lpDest	:	ڴַ
+307: //			dwLen	:	ڴ泤
+308: // :	void
+309: //---------------------------------------------------------------------------
+310: ENGINE_API void g_MemZero(PVOID lpDest, DWORD dwLen)
+311: {
+312: #ifdef WIN32
+313: 	__asm
+314: 	{
+315: 		mov		ecx, dwLen
+316: 		mov		edi, lpDest
+317: 		xor     eax, eax
+318: 		mov		ebx, ecx
+319: 		shr		ecx, 2
+320: 		rep     stosd
+321: 		mov     ecx, ebx
+322: 		and		ecx, 3
+323: 		rep     stosb
+324: 	}
+325: #else
+326:      memset(lpDest, 0, dwLen);
+327: #endif
+328: }
+329: //---------------------------------------------------------------------------
+330: // :	MemoryXore
+331: // :	ڴ
+332: // :	lpDest	:	ڴַ
+333: //			dwLen	:	ڴ泤
+334: //			dwXor	:	ֽ
+335: // :	void
+336: //---------------------------------------------------------------------------
+337: ENGINE_API void g_MemXore(PVOID lpDest, DWORD dwLen, DWORD dwXor)
+338: {
+339: #ifdef WIN32
+340: 	__asm
+341: 	{
+342: 		mov		edi, lpDest
+343: 		mov		ecx, dwLen
+344: 		mov		eax, dwXor
+345: 		shr		ecx, 2
+346: 		cmp		ecx, 0
+347: 		jle		loc_xor_exit
+348: loc_xor_loop:
+349: 		xor		[edi], eax
+350: 		add		edi, 4
+351: 		dec		ecx
+352: 		jnz		loc_xor_loop
+353: loc_xor_exit:
+354: 	}
+355: #else
+356:      unsigned long *ptr = (unsigned long *)lpDest;
+357:      while((long)dwLen > 0) {
+358:        *ptr++ ^= dwXor;
+359:        dwLen -= sizeof(unsigned long);
+360:      }
+361: #endif
+362: }
+
+--- Sources/Engine/Src/KMemBase.cpp:313 ---
+307: //			dwLen	:	ڴ泤
+308: // :	void
+309: //---------------------------------------------------------------------------
+310: ENGINE_API void g_MemZero(PVOID lpDest, DWORD dwLen)
+311: {
+312: #ifdef WIN32
+313: 	__asm
+314: 	{
+315: 		mov		ecx, dwLen
+316: 		mov		edi, lpDest
+317: 		xor     eax, eax
+318: 		mov		ebx, ecx
+319: 		shr		ecx, 2
+320: 		rep     stosd
+321: 		mov     ecx, ebx
+322: 		and		ecx, 3
+323: 		rep     stosb
+324: 	}
+325: #else
+326:      memset(lpDest, 0, dwLen);
+327: #endif
+328: }
+329: //---------------------------------------------------------------------------
+330: // :	MemoryXore
+331: // :	ڴ
+332: // :	lpDest	:	ڴַ
+333: //			dwLen	:	ڴ泤
+334: //			dwXor	:	ֽ
+335: // :	void
+336: //---------------------------------------------------------------------------
+337: ENGINE_API void g_MemXore(PVOID lpDest, DWORD dwLen, DWORD dwXor)
+338: {
+339: #ifdef WIN32
+340: 	__asm
+341: 	{
+342: 		mov		edi, lpDest
+343: 		mov		ecx, dwLen
+344: 		mov		eax, dwXor
+345: 		shr		ecx, 2
+346: 		cmp		ecx, 0
+347: 		jle		loc_xor_exit
+348: loc_xor_loop:
+349: 		xor		[edi], eax
+350: 		add		edi, 4
+351: 		dec		ecx
+352: 		jnz		loc_xor_loop
+353: loc_xor_exit:
+354: 	}
+355: #else
+356:      unsigned long *ptr = (unsigned long *)lpDest;
+357:      while((long)dwLen > 0) {
+358:        *ptr++ ^= dwXor;
+359:        dwLen -= sizeof(unsigned long);
+360:      }
+361: #endif
+362: }
+
+--- Sources/Engine/Src/KMemBase.cpp:340 ---
+334: //			dwXor	:	ֽ
+335: // :	void
+336: //---------------------------------------------------------------------------
+337: ENGINE_API void g_MemXore(PVOID lpDest, DWORD dwLen, DWORD dwXor)
+338: {
+339: #ifdef WIN32
+340: 	__asm
+341: 	{
+342: 		mov		edi, lpDest
+343: 		mov		ecx, dwLen
+344: 		mov		eax, dwXor
+345: 		shr		ecx, 2
+346: 		cmp		ecx, 0
+347: 		jle		loc_xor_exit
+348: loc_xor_loop:
+349: 		xor		[edi], eax
+350: 		add		edi, 4
+351: 		dec		ecx
+352: 		jnz		loc_xor_loop
+353: loc_xor_exit:
+354: 	}
+355: #else
+356:      unsigned long *ptr = (unsigned long *)lpDest;
+357:      while((long)dwLen > 0) {
+358:        *ptr++ ^= dwXor;
+359:        dwLen -= sizeof(unsigned long);
+360:      }
+361: #endif
+362: }
+
+================================================================================
+FILE Sources/Engine/Src/KStrBase.cpp (311 lines)
+
+--- Sources/Engine/Src/KStrBase.cpp:19 ---
+13: #include <string.h>
+14: ENGINE_API int g_StrLen(LPCSTR lpStr)
+15: {
+16: #ifdef WIN32
+17: 	register int nLen;
+18: 
+19: 	__asm
+20: 	{
+21: 		mov		edi, lpStr
+22: 		mov		ecx, 0xffffffff
+23: 		xor		al, al
+24: 		repne	scasb
+25: 		not		ecx
+26: 		dec		ecx
+27: 		mov		nLen, ecx
+28: 	}
+29: 	return nLen;
+30: #else
+31:      return strlen(lpStr);
+32: #endif
+33: }
+34: //---------------------------------------------------------------------------
+35: // :	StrEnd
+36: // :	ַβָ
+37: // :	lpStr	:	ַͷָ
+38: // :	lpEnd	:	ַĩβָ
+39: //---------------------------------------------------------------------------
+40: ENGINE_API LPSTR g_StrEnd(LPCSTR lpStr)
+41: {
+42: #ifdef WIN32
+43: 	register LPSTR lpEnd;
+44: 
+45: 	__asm
+46: 	{
+47: 		mov		edi, lpStr
+48: 		mov		ecx, 0xffffffff
+49: 		xor		al, al
+50: 		repne	scasb
+51: 		lea		eax, [edi - 1]
+52: 		mov		lpEnd, eax
+53: 	}
+54: 	return lpEnd;
+55: #else
+56:      return (char *)lpStr + strlen(lpStr);
+57: #endif
+58: }
+59: //---------------------------------------------------------------------------
+60: // :	StrCpy
+61: // :	ַ
+62: // :	lpDest	:	Ŀַ
+63: //			lpSrc	:	Դַ
+64: // :	void
+65: //---------------------------------------------------------------------------
+66: ENGINE_API void g_StrCpy(LPSTR lpDest, LPCSTR lpSrc)
+67: {
+68: #ifdef WIN32
+69: 	__asm
+70: 	{
+71: 		mov		edi, lpSrc
+72: 		mov		ecx, 0xffffffff
+73: 		xor		al, al
+74: 		repne	scasb
+75: 		not		ecx
+76: 		mov		edi, lpDest
+77: 		mov		esi, lpSrc
+78: 		mov		edx, ecx
+79: 		shr		ecx, 2
+80: 		rep		movsd
+81: 		mov		ecx, edx
+82: 		and		ecx, 3
+83: 		rep		movsb
+84: 	};
+85: #else
+86:     strcpy(lpDest, lpSrc);
+87: #endif
+88: }
+89: //---------------------------------------------------------------------------
+90: // :	StrCpyLen
+91: // :	ַ,󳤶
+92: // :	lpDest	:	Ŀַ
+93: //			lpSrc	:	Դַ
+94: //			nMaxLen	:	󳤶
+95: // :	void
+96: //---------------------------------------------------------------------------
+97: ENGINE_API void g_StrCpyLen(LPSTR lpDest, LPCSTR lpSrc, int nMaxLen)
+98: {
+99: #ifdef WIN32
+100: 	__asm
+101: 	{
+102: 		xor		al, al
+103: 		mov		edx, nMaxLen
+104: 		dec		edx
+105: 		jg		copy_section
+106: 
+107: 		jl		finished
+108: 		mov		edi, lpDest
+
+--- Sources/Engine/Src/KStrBase.cpp:45 ---
+39: //---------------------------------------------------------------------------
+40: ENGINE_API LPSTR g_StrEnd(LPCSTR lpStr)
+41: {
+42: #ifdef WIN32
+43: 	register LPSTR lpEnd;
+44: 
+45: 	__asm
+46: 	{
+47: 		mov		edi, lpStr
+48: 		mov		ecx, 0xffffffff
+49: 		xor		al, al
+50: 		repne	scasb
+51: 		lea		eax, [edi - 1]
+52: 		mov		lpEnd, eax
+53: 	}
+54: 	return lpEnd;
+55: #else
+56:      return (char *)lpStr + strlen(lpStr);
+57: #endif
+58: }
+59: //---------------------------------------------------------------------------
+60: // :	StrCpy
+61: // :	ַ
+62: // :	lpDest	:	Ŀַ
+63: //			lpSrc	:	Դַ
+64: // :	void
+65: //---------------------------------------------------------------------------
+66: ENGINE_API void g_StrCpy(LPSTR lpDest, LPCSTR lpSrc)
+67: {
+68: #ifdef WIN32
+69: 	__asm
+70: 	{
+71: 		mov		edi, lpSrc
+72: 		mov		ecx, 0xffffffff
+73: 		xor		al, al
+74: 		repne	scasb
+75: 		not		ecx
+76: 		mov		edi, lpDest
+77: 		mov		esi, lpSrc
+78: 		mov		edx, ecx
+79: 		shr		ecx, 2
+80: 		rep		movsd
+81: 		mov		ecx, edx
+82: 		and		ecx, 3
+83: 		rep		movsb
+84: 	};
+85: #else
+86:     strcpy(lpDest, lpSrc);
+87: #endif
+88: }
+89: //---------------------------------------------------------------------------
+90: // :	StrCpyLen
+91: // :	ַ,󳤶
+92: // :	lpDest	:	Ŀַ
+93: //			lpSrc	:	Դַ
+94: //			nMaxLen	:	󳤶
+95: // :	void
+96: //---------------------------------------------------------------------------
+97: ENGINE_API void g_StrCpyLen(LPSTR lpDest, LPCSTR lpSrc, int nMaxLen)
+98: {
+99: #ifdef WIN32
+100: 	__asm
+101: 	{
+102: 		xor		al, al
+103: 		mov		edx, nMaxLen
+104: 		dec		edx
+105: 		jg		copy_section
+106: 
+107: 		jl		finished
+108: 		mov		edi, lpDest
+109: 		stosb
+110: 		jmp		finished
+111: 
+112: copy_section:
+113: 		mov		edi, lpSrc
+114: 		mov		ecx, 0xffffffff
+115: 		repne	scasb
+116: 		not		ecx
+117: 		dec		ecx
+118: 		cmp		ecx, edx
+119: 		jle		loc_little_equal
+120: 		mov		ecx, edx
+121: 
+122: loc_little_equal:
+123: 
+124: 		mov		edi, lpDest
+125: 		mov		esi, lpSrc
+126: 		mov		edx, ecx
+127: 		shr		ecx, 2
+128: 		rep		movsd
+129: 		mov		ecx, edx
+130: 		and		ecx, 3
+131: 		rep		movsb
+132: 		stosb
+133: 		
+134: finished:
+
+--- Sources/Engine/Src/KStrBase.cpp:69 ---
+63: //			lpSrc	:	Դַ
+64: // :	void
+65: //---------------------------------------------------------------------------
+66: ENGINE_API void g_StrCpy(LPSTR lpDest, LPCSTR lpSrc)
+67: {
+68: #ifdef WIN32
+69: 	__asm
+70: 	{
+71: 		mov		edi, lpSrc
+72: 		mov		ecx, 0xffffffff
+73: 		xor		al, al
+74: 		repne	scasb
+75: 		not		ecx
+76: 		mov		edi, lpDest
+77: 		mov		esi, lpSrc
+78: 		mov		edx, ecx
+79: 		shr		ecx, 2
+80: 		rep		movsd
+81: 		mov		ecx, edx
+82: 		and		ecx, 3
+83: 		rep		movsb
+84: 	};
+85: #else
+86:     strcpy(lpDest, lpSrc);
+87: #endif
+88: }
+89: //---------------------------------------------------------------------------
+90: // :	StrCpyLen
+91: // :	ַ,󳤶
+92: // :	lpDest	:	Ŀַ
+93: //			lpSrc	:	Դַ
+94: //			nMaxLen	:	󳤶
+95: // :	void
+96: //---------------------------------------------------------------------------
+97: ENGINE_API void g_StrCpyLen(LPSTR lpDest, LPCSTR lpSrc, int nMaxLen)
+98: {
+99: #ifdef WIN32
+100: 	__asm
+101: 	{
+102: 		xor		al, al
+103: 		mov		edx, nMaxLen
+104: 		dec		edx
+105: 		jg		copy_section
+106: 
+107: 		jl		finished
+108: 		mov		edi, lpDest
+109: 		stosb
+110: 		jmp		finished
+111: 
+112: copy_section:
+113: 		mov		edi, lpSrc
+114: 		mov		ecx, 0xffffffff
+115: 		repne	scasb
+116: 		not		ecx
+117: 		dec		ecx
+118: 		cmp		ecx, edx
+119: 		jle		loc_little_equal
+120: 		mov		ecx, edx
+121: 
+122: loc_little_equal:
+123: 
+124: 		mov		edi, lpDest
+125: 		mov		esi, lpSrc
+126: 		mov		edx, ecx
+127: 		shr		ecx, 2
+128: 		rep		movsd
+129: 		mov		ecx, edx
+130: 		and		ecx, 3
+131: 		rep		movsb
+132: 		stosb
+133: 		
+134: finished:
+135: 	};
+136: #else
+137:     strncpy(lpDest, lpSrc, nMaxLen);
+138: #endif
+139: }
+140: //---------------------------------------------------------------------------
+141: // :	StrCat
+142: // :	ַĩβ׷һַ
+143: // :	lpDest	:	Ŀַ
+144: //			lpSrc	:	Դַ
+145: // :	void
+146: //---------------------------------------------------------------------------
+147: ENGINE_API void g_StrCat(LPSTR lpDest, LPCSTR lpSrc)
+148: {
+149: 	register LPSTR lpEnd;
+150: 
+151: 	lpEnd = g_StrEnd(lpDest);
+152: 	g_StrCpy(lpEnd, lpSrc);
+153: }
+154: //---------------------------------------------------------------------------
+155: // :	StrCatLen
+156: // :	ַĩβ׷һַ,󳤶
+157: // :	lpDest	:	Ŀַ
+158: //			lpSrc	:	Դַ
+
+--- Sources/Engine/Src/KStrBase.cpp:100 ---
+94: //			nMaxLen	:	󳤶
+95: // :	void
+96: //---------------------------------------------------------------------------
+97: ENGINE_API void g_StrCpyLen(LPSTR lpDest, LPCSTR lpSrc, int nMaxLen)
+98: {
+99: #ifdef WIN32
+100: 	__asm
+101: 	{
+102: 		xor		al, al
+103: 		mov		edx, nMaxLen
+104: 		dec		edx
+105: 		jg		copy_section
+106: 
+107: 		jl		finished
+108: 		mov		edi, lpDest
+109: 		stosb
+110: 		jmp		finished
+111: 
+112: copy_section:
+113: 		mov		edi, lpSrc
+114: 		mov		ecx, 0xffffffff
+115: 		repne	scasb
+116: 		not		ecx
+117: 		dec		ecx
+118: 		cmp		ecx, edx
+119: 		jle		loc_little_equal
+120: 		mov		ecx, edx
+121: 
+122: loc_little_equal:
+123: 
+124: 		mov		edi, lpDest
+125: 		mov		esi, lpSrc
+126: 		mov		edx, ecx
+127: 		shr		ecx, 2
+128: 		rep		movsd
+129: 		mov		ecx, edx
+130: 		and		ecx, 3
+131: 		rep		movsb
+132: 		stosb
+133: 		
+134: finished:
+135: 	};
+136: #else
+137:     strncpy(lpDest, lpSrc, nMaxLen);
+138: #endif
+139: }
+140: //---------------------------------------------------------------------------
+141: // :	StrCat
+142: // :	ַĩβ׷һַ
+143: // :	lpDest	:	Ŀַ
+144: //			lpSrc	:	Դַ
+145: // :	void
+146: //---------------------------------------------------------------------------
+147: ENGINE_API void g_StrCat(LPSTR lpDest, LPCSTR lpSrc)
+148: {
+149: 	register LPSTR lpEnd;
+150: 
+151: 	lpEnd = g_StrEnd(lpDest);
+152: 	g_StrCpy(lpEnd, lpSrc);
+153: }
+154: //---------------------------------------------------------------------------
+155: // :	StrCatLen
+156: // :	ַĩβ׷һַ,󳤶
+157: // :	lpDest	:	Ŀַ
+158: //			lpSrc	:	Դַ
+159: //			nMaxLen	:	󳤶
+160: // :	void
+161: //---------------------------------------------------------------------------
+162: ENGINE_API void g_StrCatLen(LPSTR lpDest, LPCSTR lpSrc, int nMaxLen)
+163: {
+164: 	register LPSTR lpEnd;
+165: 
+166: 	lpEnd = g_StrEnd(lpDest);
+167: 	g_StrCpyLen(lpEnd, lpSrc, nMaxLen);
+168: }
+169: //---------------------------------------------------------------------------
+170: // :	StrCmp
+171: // :	ַȽ
+172: // :	lpDest	:	ַ1	
+173: //			lpSrc	:	ַ2
+174: // :	TRUE	:	ͬ
+175: //			FALSE	:	ͬ
+176: //---------------------------------------------------------------------------
+177: ENGINE_API BOOL g_StrCmp(LPCSTR lpDest, LPCSTR lpSrc)
+178: {
+179: 	register int nLen1, nLen2;
+180: 
+181: 	nLen1 = g_StrLen(lpDest);
+182: 	nLen2 = g_StrLen(lpSrc);
+183: 	if (nLen1 != nLen2)
+184: 		return FALSE;
+185: 	return g_MemComp((void*)lpDest, (void*)lpSrc, nLen1);
+186: }
+187: //---------------------------------------------------------------------------
+188: // :	StrCmpLen
+189: // :	ַȽ,޶
+
+--- Sources/Engine/Src/KStrBase.cpp:217 ---
+211: // :	lpDest	:	ַ
+212: // :	void
+213: //---------------------------------------------------------------------------
+214: ENGINE_API void g_StrUpper(LPSTR lpDest)
+215: {
+216: #ifdef WIN32
+217: 	__asm
+218: 	{
+219: 		mov		esi, lpDest
+220: loc_lodsb:
+221: 		lodsb
+222: 		or		al, al
+223: 		je		loc_exit
+224: 		cmp		al, 'a'
+225: 		jb		loc_lodsb
+226: 		cmp		al, 'z'
+227: 		ja		loc_lodsb
+228: 		sub		al, 0x20
+229: 		mov		[esi - 1], al
+230: 		jmp		loc_lodsb
+231: loc_exit:
+232: 	}
+233: #else
+234:      char *ptr = lpDest;
+235:      while(*ptr) {
+236:          if(*ptr >= 'a' && *ptr <= 'z') *ptr += 'A' - 'a';
+237: //          *ptr = toupper(*ptr);
+238:           ptr++;
+239:      }
+240: #endif
+241: }
+242: //---------------------------------------------------------------------------
+243: // :	StrLower
+244: // :	дĸתСдĸ
+245: // :	lpDest	:	ַ
+246: // :	void
+247: //---------------------------------------------------------------------------
+248: ENGINE_API void g_StrLower(LPSTR lpDest)
+249: {
+250: #ifdef WIN32
+251: 	__asm
+252: 	{
+253: 		mov		esi, lpDest
+254: loc_lodsb:
+255: 		lodsb
+256: 		or		al, al
+257: 		je		loc_exit
+258: 		cmp		al, 'A'
+259: 		jb		loc_lodsb
+260: 		cmp		al, 'Z'
+261: 		ja		loc_lodsb
+262: 		add		al, 0x20
+263: 		mov		[esi - 1], al
+264: 		jmp		loc_lodsb
+265: loc_exit:
+266: 	}
+267: #else
+268:      char *ptr = lpDest;
+269:      while(*ptr) {
+270:          if(*ptr >= 'A' && *ptr <= 'Z') *ptr += 'a' - 'A';
+271: //          *ptr = tolower(*ptr);
+272:           ptr++;
+273:      }
+274: #endif
+275: }
+276: //---------------------------------------------------------------------------
+277: ENGINE_API void g_StrRep(LPSTR lpDest, LPSTR lpSrc, LPSTR lpRep)
+278: {
+279: 	int		nSrcLen = g_StrLen(lpSrc);
+280: 	int		nDestLen = g_StrLen(lpDest);
+281: 	int		nMaxLen = nDestLen - nSrcLen + g_StrLen(lpRep) + 1;
+282: 	char	*pStart = NULL;
+283:         int i;
+284: 	for (i = 0; i < nDestLen - nSrcLen; i++)
+285: 	{
+286: 		if (g_StrCmpLen(&lpDest[i], lpSrc, nSrcLen))
+287: 			break;
+288: 	}
+289: 	if (i == nDestLen - nSrcLen)
+290: 		return;
+291: 
+292: 	pStart = new char[nMaxLen];
+293: 
+294: 	if (i != 0)
+295: 	{
+296: 		g_StrCpyLen(pStart, lpDest, i);
+297: 		g_StrCat(pStart, lpRep);
+298: 		g_StrCat(pStart, &lpDest[i + nSrcLen]);
+299: 	}
+300: 	else
+301: 	{
+302: 		g_StrCpy(pStart, lpRep);
+303: 		g_StrCat(pStart, &lpDest[nSrcLen]);
+304: 	}
+305: 	g_StrCpy(lpDest, pStart);
+306: 	if (pStart)
+
+--- Sources/Engine/Src/KStrBase.cpp:251 ---
+245: // :	lpDest	:	ַ
+246: // :	void
+247: //---------------------------------------------------------------------------
+248: ENGINE_API void g_StrLower(LPSTR lpDest)
+249: {
+250: #ifdef WIN32
+251: 	__asm
+252: 	{
+253: 		mov		esi, lpDest
+254: loc_lodsb:
+255: 		lodsb
+256: 		or		al, al
+257: 		je		loc_exit
+258: 		cmp		al, 'A'
+259: 		jb		loc_lodsb
+260: 		cmp		al, 'Z'
+261: 		ja		loc_lodsb
+262: 		add		al, 0x20
+263: 		mov		[esi - 1], al
+264: 		jmp		loc_lodsb
+265: loc_exit:
+266: 	}
+267: #else
+268:      char *ptr = lpDest;
+269:      while(*ptr) {
+270:          if(*ptr >= 'A' && *ptr <= 'Z') *ptr += 'a' - 'A';
+271: //          *ptr = tolower(*ptr);
+272:           ptr++;
+273:      }
+274: #endif
+275: }
+276: //---------------------------------------------------------------------------
+277: ENGINE_API void g_StrRep(LPSTR lpDest, LPSTR lpSrc, LPSTR lpRep)
+278: {
+279: 	int		nSrcLen = g_StrLen(lpSrc);
+280: 	int		nDestLen = g_StrLen(lpDest);
+281: 	int		nMaxLen = nDestLen - nSrcLen + g_StrLen(lpRep) + 1;
+282: 	char	*pStart = NULL;
+283:         int i;
+284: 	for (i = 0; i < nDestLen - nSrcLen; i++)
+285: 	{
+286: 		if (g_StrCmpLen(&lpDest[i], lpSrc, nSrcLen))
+287: 			break;
+288: 	}
+289: 	if (i == nDestLen - nSrcLen)
+290: 		return;
+291: 
+292: 	pStart = new char[nMaxLen];
+293: 
+294: 	if (i != 0)
+295: 	{
+296: 		g_StrCpyLen(pStart, lpDest, i);
+297: 		g_StrCat(pStart, lpRep);
+298: 		g_StrCat(pStart, &lpDest[i + nSrcLen]);
+299: 	}
+300: 	else
+301: 	{
+302: 		g_StrCpy(pStart, lpRep);
+303: 		g_StrCat(pStart, &lpDest[nSrcLen]);
+304: 	}
+305: 	g_StrCpy(lpDest, pStart);
+306: 	if (pStart)
+307: 	{
+308: 		delete [] pStart;
+309: 		pStart = NULL;
+310: 	}
+311: }
+
+================================================================================
+FILE Sources/Engine/Src/ucl/ucl_util.h (180 lines)
+
+--- Sources/Engine/Src/ucl/ucl_util.h:152 ---
+146: 
+147: unsigned char ucl_rotr8(unsigned char value, int shift);
+148: extern __inline__ unsigned char ucl_rotr8(unsigned char value, int shift)
+149: {
+150:     unsigned char result;
+151: 
+152:     __asm__ __volatile__ ("movb %b1, %b0; rorb %b2, %b0"
+153:                         : "=a"(result) : "g"(value), "c"(shift));
+154:     return result;
+155: }
+156: 
+157: unsigned short ucl_rotr16(unsigned short value, int shift);
+158: extern __inline__ unsigned short ucl_rotr16(unsigned short value, int shift)
+159: {
+160:     unsigned short result;
+161: 
+162:     __asm__ __volatile__ ("movw %b1, %b0; rorw %b2, %b0"
+163:                         : "=a"(result) : "g"(value), "c"(shift));
+164:     return result;
+165: }
+166: 
+167: #endif
+168: #endif
+169: 
+170: 
+171: 
+172: #ifdef __cplusplus
+173: } /* extern "C" */
+174: #endif
+175: 
+176: #endif /* already included */
+177: 
+178: /*
+179: vi:ts=4:et
+180: */
+
+--- Sources/Engine/Src/ucl/ucl_util.h:162 ---
+156: 
+157: unsigned short ucl_rotr16(unsigned short value, int shift);
+158: extern __inline__ unsigned short ucl_rotr16(unsigned short value, int shift)
+159: {
+160:     unsigned short result;
+161: 
+162:     __asm__ __volatile__ ("movw %b1, %b0; rorw %b2, %b0"
+163:                         : "=a"(result) : "g"(value), "c"(shift));
+164:     return result;
+165: }
+166: 
+167: #endif
+168: #endif
+169: 
+170: 
+171: 
+172: #ifdef __cplusplus
+173: } /* extern "C" */
+174: #endif
+175: 
+176: #endif /* already included */
+177: 
+178: /*
+179: vi:ts=4:et
+180: */
+
+================================================================================
+FILE Sources/Engine/Src/ucl/ucl_swd.ch (665 lines)
+
+--- Sources/Engine/Src/ucl/ucl_swd.ch:473 ---
+467: ************************************************************************/
+468: 
+469: static
+470: void swd_search(ucl_swd_t *s, ucl_uint node, ucl_uint cnt)
+471: {
+472: #if 0 && defined(__GNUC__) && defined(__i386__)
+473:     register const unsigned char *p1 __asm__("%edi");
+474:     register const unsigned char *p2 __asm__("%esi");
+475:     register const unsigned char *px __asm__("%edx");
+476: #else
+477:     const unsigned char *p1;
+478:     const unsigned char *p2;
+479:     const unsigned char *px;
+480: #endif
+481:     ucl_uint m_len = s->m_len;
+482:     const unsigned char * b  = s->b;
+483:     const unsigned char * bp = s->b + s->bp;
+484:     const unsigned char * bx = s->b + s->bp + s->look;
+485:     unsigned char scan_end1;
+486: 
+487:     assert(s->m_len > 0);
+488: 
+489:     scan_end1 = bp[m_len - 1];
+490:     for ( ; cnt-- > 0; node = s->succ3[node])
+491:     {
+492:         p1 = bp;
+493:         p2 = b + node;
+494:         px = bx;
+495: 
+496:         assert(m_len < s->look);
+497: 
+498:         if (
+499: #if 1
+500:             p2[m_len - 1] == scan_end1 &&
+501:             p2[m_len] == p1[m_len] &&
+502: #endif
+503:             p2[0] == p1[0] &&
+504:             p2[1] == p1[1])
+505:         {
+506:             ucl_uint i;
+507:             assert(ucl_memcmp(bp,&b[node],3) == 0);
+508: 
+509: #if 0 && defined(UCL_UNALIGNED_OK_4)
+510:             p1 += 3; p2 += 3;
+511:             while (p1 < px && * (const ucl_uint32p) p1 == * (const ucl_uint32p) p2)
+512:                 p1 += 4, p2 += 4;
+513:             while (p1 < px && *p1 == *p2)
+514:                 p1 += 1, p2 += 1;
+515: #else
+516:             p1 += 2; p2 += 2;
+517:             do {} while (++p1 < px && *p1 == *++p2);
+518: #endif
+519:             i = p1 - bp;
+520: 
+521: #ifdef UCL_DEBUG
+522:             if (ucl_memcmp(bp,&b[node],i) != 0)
+523:                 printf("%5ld %5ld %02x%02x %02x%02x\n",
+524:                         (long)s->bp, (long) node,
+525:                         bp[0], bp[1], b[node], b[node+1]);
+526: #endif
+527:             assert(ucl_memcmp(bp,&b[node],i) == 0);
+528: 
+529: #if defined(SWD_BEST_OFF)
+530:             if (i < SWD_BEST_OFF)
+531:             {
+532:                 if (s->best_pos[i] == 0)
+533:                     s->best_pos[i] = node + 1;
+534:             }
+535: #endif
+536:             if (i > m_len)
+537:             {
+538:                 s->m_len = m_len = i;
+539:                 s->m_pos = node;
+540:                 if (m_len == s->look)
+541:                     return;
+542:                 if (m_len >= s->nice_length)
+543:                     return;
+544:                 if (m_len > (ucl_uint) s->best3[node])
+545:                     return;
+546:                 scan_end1 = bp[m_len - 1];
+547:             }
+548:         }
+549:     }
+550: }
+551: 
+552: 
+553: /***********************************************************************
+554: //
+555: ************************************************************************/
+556: 
+557: #ifdef HEAD2
+558: 
+559: static
+560: ucl_bool swd_search2(ucl_swd_t *s)
+561: {
+562:     ucl_uint key;
+
+--- Sources/Engine/Src/ucl/ucl_swd.ch:474 ---
+468: 
+469: static
+470: void swd_search(ucl_swd_t *s, ucl_uint node, ucl_uint cnt)
+471: {
+472: #if 0 && defined(__GNUC__) && defined(__i386__)
+473:     register const unsigned char *p1 __asm__("%edi");
+474:     register const unsigned char *p2 __asm__("%esi");
+475:     register const unsigned char *px __asm__("%edx");
+476: #else
+477:     const unsigned char *p1;
+478:     const unsigned char *p2;
+479:     const unsigned char *px;
+480: #endif
+481:     ucl_uint m_len = s->m_len;
+482:     const unsigned char * b  = s->b;
+483:     const unsigned char * bp = s->b + s->bp;
+484:     const unsigned char * bx = s->b + s->bp + s->look;
+485:     unsigned char scan_end1;
+486: 
+487:     assert(s->m_len > 0);
+488: 
+489:     scan_end1 = bp[m_len - 1];
+490:     for ( ; cnt-- > 0; node = s->succ3[node])
+491:     {
+492:         p1 = bp;
+493:         p2 = b + node;
+494:         px = bx;
+495: 
+496:         assert(m_len < s->look);
+497: 
+498:         if (
+499: #if 1
+500:             p2[m_len - 1] == scan_end1 &&
+501:             p2[m_len] == p1[m_len] &&
+502: #endif
+503:             p2[0] == p1[0] &&
+504:             p2[1] == p1[1])
+505:         {
+506:             ucl_uint i;
+507:             assert(ucl_memcmp(bp,&b[node],3) == 0);
+508: 
+509: #if 0 && defined(UCL_UNALIGNED_OK_4)
+510:             p1 += 3; p2 += 3;
+511:             while (p1 < px && * (const ucl_uint32p) p1 == * (const ucl_uint32p) p2)
+512:                 p1 += 4, p2 += 4;
+513:             while (p1 < px && *p1 == *p2)
+514:                 p1 += 1, p2 += 1;
+515: #else
+516:             p1 += 2; p2 += 2;
+517:             do {} while (++p1 < px && *p1 == *++p2);
+518: #endif
+519:             i = p1 - bp;
+520: 
+521: #ifdef UCL_DEBUG
+522:             if (ucl_memcmp(bp,&b[node],i) != 0)
+523:                 printf("%5ld %5ld %02x%02x %02x%02x\n",
+524:                         (long)s->bp, (long) node,
+525:                         bp[0], bp[1], b[node], b[node+1]);
+526: #endif
+527:             assert(ucl_memcmp(bp,&b[node],i) == 0);
+528: 
+529: #if defined(SWD_BEST_OFF)
+530:             if (i < SWD_BEST_OFF)
+531:             {
+532:                 if (s->best_pos[i] == 0)
+533:                     s->best_pos[i] = node + 1;
+534:             }
+535: #endif
+536:             if (i > m_len)
+537:             {
+538:                 s->m_len = m_len = i;
+539:                 s->m_pos = node;
+540:                 if (m_len == s->look)
+541:                     return;
+542:                 if (m_len >= s->nice_length)
+543:                     return;
+544:                 if (m_len > (ucl_uint) s->best3[node])
+545:                     return;
+546:                 scan_end1 = bp[m_len - 1];
+547:             }
+548:         }
+549:     }
+550: }
+551: 
+552: 
+553: /***********************************************************************
+554: //
+555: ************************************************************************/
+556: 
+557: #ifdef HEAD2
+558: 
+559: static
+560: ucl_bool swd_search2(ucl_swd_t *s)
+561: {
+562:     ucl_uint key;
+563: 
+
+--- Sources/Engine/Src/ucl/ucl_swd.ch:475 ---
+469: static
+470: void swd_search(ucl_swd_t *s, ucl_uint node, ucl_uint cnt)
+471: {
+472: #if 0 && defined(__GNUC__) && defined(__i386__)
+473:     register const unsigned char *p1 __asm__("%edi");
+474:     register const unsigned char *p2 __asm__("%esi");
+475:     register const unsigned char *px __asm__("%edx");
+476: #else
+477:     const unsigned char *p1;
+478:     const unsigned char *p2;
+479:     const unsigned char *px;
+480: #endif
+481:     ucl_uint m_len = s->m_len;
+482:     const unsigned char * b  = s->b;
+483:     const unsigned char * bp = s->b + s->bp;
+484:     const unsigned char * bx = s->b + s->bp + s->look;
+485:     unsigned char scan_end1;
+486: 
+487:     assert(s->m_len > 0);
+488: 
+489:     scan_end1 = bp[m_len - 1];
+490:     for ( ; cnt-- > 0; node = s->succ3[node])
+491:     {
+492:         p1 = bp;
+493:         p2 = b + node;
+494:         px = bx;
+495: 
+496:         assert(m_len < s->look);
+497: 
+498:         if (
+499: #if 1
+500:             p2[m_len - 1] == scan_end1 &&
+501:             p2[m_len] == p1[m_len] &&
+502: #endif
+503:             p2[0] == p1[0] &&
+504:             p2[1] == p1[1])
+505:         {
+506:             ucl_uint i;
+507:             assert(ucl_memcmp(bp,&b[node],3) == 0);
+508: 
+509: #if 0 && defined(UCL_UNALIGNED_OK_4)
+510:             p1 += 3; p2 += 3;
+511:             while (p1 < px && * (const ucl_uint32p) p1 == * (const ucl_uint32p) p2)
+512:                 p1 += 4, p2 += 4;
+513:             while (p1 < px && *p1 == *p2)
+514:                 p1 += 1, p2 += 1;
+515: #else
+516:             p1 += 2; p2 += 2;
+517:             do {} while (++p1 < px && *p1 == *++p2);
+518: #endif
+519:             i = p1 - bp;
+520: 
+521: #ifdef UCL_DEBUG
+522:             if (ucl_memcmp(bp,&b[node],i) != 0)
+523:                 printf("%5ld %5ld %02x%02x %02x%02x\n",
+524:                         (long)s->bp, (long) node,
+525:                         bp[0], bp[1], b[node], b[node+1]);
+526: #endif
+527:             assert(ucl_memcmp(bp,&b[node],i) == 0);
+528: 
+529: #if defined(SWD_BEST_OFF)
+530:             if (i < SWD_BEST_OFF)
+531:             {
+532:                 if (s->best_pos[i] == 0)
+533:                     s->best_pos[i] = node + 1;
+534:             }
+535: #endif
+536:             if (i > m_len)
+537:             {
+538:                 s->m_len = m_len = i;
+539:                 s->m_pos = node;
+540:                 if (m_len == s->look)
+541:                     return;
+542:                 if (m_len >= s->nice_length)
+543:                     return;
+544:                 if (m_len > (ucl_uint) s->best3[node])
+545:                     return;
+546:                 scan_end1 = bp[m_len - 1];
+547:             }
+548:         }
+549:     }
+550: }
+551: 
+552: 
+553: /***********************************************************************
+554: //
+555: ************************************************************************/
+556: 
+557: #ifdef HEAD2
+558: 
+559: static
+560: ucl_bool swd_search2(ucl_swd_t *s)
+561: {
+562:     ucl_uint key;
+563: 
+564:     assert(s->look >= 2);
+
+================================================================================
+FILE Sources/Represent/iRepresent/Image/ImageOperation.cpp (1395 lines)
+
+--- Sources/Represent/iRepresent/Image/ImageOperation.cpp:175 ---
+169: 		return;
+170: 
+171: 	long nSprSkip = nSprWidth * Clipper.top + Clipper.left;
+172: 	long nSprSkipPerLine = Clipper.left + Clipper.right;
+173: 	long nBuffNextLine;
+174: 
+175: 	__asm
+176: 	{
+177: 		//ebx = nPitch = nBufferWidth * 2
+178: 		mov		ebx, nBufferWidth
+179: 		add		ebx, ebx
+180: 
+181: 		//ʹediָbufferedi = (char*)pBuffer + Clipper.y * nPitch + Clipper.x * 2;
+182: 		mov		edi, pBuffer
+183: 		mov		eax, Clipper.y
+184: 		mul		ebx
+185: 		mov		edx, Clipper.x
+186: 		add		eax, edx
+187: 		add		eax, edx
+188: 		add		edi, eax
+189: 
+190: 		//nBuffNextLine = nPitch - Clipper.width * 2;
+191: 		mov		edx, Clipper.width
+192: 		add		edx, edx
+193: 		sub		ebx, edx
+194: 		mov		nBuffNextLine, ebx
+195: 
+196: 		//ʹesiָͼ,(nSprSkipͼ)
+197: 		mov		esi, pSpr
+198: 		//_SkipSpriteAheadContent_:
+199: 		{
+200: 			mov		edx, nSprSkip
+201: 			or		edx, edx
+202: 			jz		_SkipSpriteAheadContentEnd_
+203: 
+204: 			_SkipSpriteAheadContentLocalStart_:
+205: 			{
+206: 				read_alpha_2_ebx_run_length_2_eax
+207: 				or		ebx, ebx
+208: 				jnz		_SkipSpriteAheadContentLocalAlpha_
+209: 				sub		edx, eax
+210: 				jg		_SkipSpriteAheadContentLocalStart_
+211: 				neg		edx
+212: 				jmp		_SkipSpriteAheadContentEnd_
+213: 
+214: 				_SkipSpriteAheadContentLocalAlpha_:
+215: 				{
+216: 					add		esi, eax
+217: 					sub		edx, eax
+218: 					jg		_SkipSpriteAheadContentLocalStart_
+219: 					add		esi, edx
+220: 					neg		edx
+221: 					jmp		_SkipSpriteAheadContentEnd_
+222: 				}
+223: 			}
+224: 		}
+225: 		_SkipSpriteAheadContentEnd_:
+226: 
+227: 		mov		eax, nSprSkipPerLine
+228: 		or		eax, eax
+229: 		jnz		_DrawPartLineSection_	//if (nSprSkipPerLine) goto _DrawPartLineSection_
+230: 
+231: 		//_DrawFullLineSection_:
+232: 		{
+233: 			//Ϊspriteѹе˴edxΪ0spriteѹ_DrawFullLineSection_
+234: 			_DrawFullLineSection_Line_:
+235: 			{
+236: 				mov		edx, Clipper.width
+237: 				_DrawFullLineSection_LineLocal_:
+238: 				{
+239: 					read_alpha_2_ebx_run_length_2_eax
+240: 
+241: 					or		ebx, ebx
+242: 					jnz		_DrawFullLineSection_LineLocal_Alpha_
+243: 					add		edi, eax
+244: 					add		edi, eax
+245: 					sub		edx, eax
+246: 					jg		_DrawFullLineSection_LineLocal_
+247: 
+248: 					add		edi, nBuffNextLine
+249: 					dec		Clipper.height
+250: 					jnz		_DrawFullLineSection_Line_
+251: 					jmp		_EXIT_WAY_
+252: 				
+253: 					_DrawFullLineSection_LineLocal_Alpha_:
+254: 					{
+255: 						sub		edx, eax
+256: 						mov		ecx, eax
+257: 						mov     ebx, pPalette
+258: 						_DrawFullLineSection_CopyPixel_:
+259: 						{
+260: 							copy_pixel_use_eax
+261: 							loop	_DrawFullLineSection_CopyPixel_
+262: 						}
+263: 						or		edx, edx
+264: 						jnz		_DrawFullLineSection_LineLocal_
+
+--- Sources/Represent/iRepresent/Image/ImageOperation.cpp:539 ---
+533: 
+534: 	// pBufferָĻƫλ (ֽڼ)
+535: 	long nSprSkip = nSprWidth * Clipper.top + Clipper.left;
+536: 	long nSprSkipPerLine = Clipper.left + Clipper.right;
+537: 	int	 nBuffNextLine, nAlpha;
+538: 
+539: 	__asm
+540: 	{
+541: 		//ebx = nPitch = nBufferWidth * 2
+542: 		mov		ebx, nBufferWidth
+543: 		add		ebx, ebx
+544: 
+545: 		//ʹediָbufferedi = (char*)pBuffer + Clipper.y * nPitch + Clipper.x * 2;
+546: 		mov		edi, pBuffer
+547: 		mov		eax, Clipper.y
+548: 		mul		ebx
+549: 		mov		edx, Clipper.x
+550: 		add		eax, edx
+551: 		add		eax, edx
+552: 		add		edi, eax
+553: 
+554: 		//nBuffNextLine = nPitch - Clipper.width * 2;
+555: 		mov		edx, Clipper.width
+556: 		add		edx, edx
+557: 		sub		ebx, edx
+558: 		mov		nBuffNextLine, ebx
+559: 
+560: 		//ʹesiָͼ,(nSprSkipͼ)
+561: 		mov		esi, pSpr
+562: 		//_SkipSpriteAheadContent_:
+563: 		{
+564: 			mov		edx, nSprSkip
+565: 			or		edx, edx
+566: 			jz		_SkipSpriteAheadContentEnd_
+567: 
+568: 			_SkipSpriteAheadContentLocalStart_:
+569: 			{
+570: 				read_alpha_2_ebx_run_length_2_eax
+571: 				or		ebx, ebx
+572: 				jnz		_SkipSpriteAheadContentLocalAlpha_
+573: 				sub		edx, eax
+574: 				jg		_SkipSpriteAheadContentLocalStart_
+575: 				neg		edx
+576: 				jmp		_SkipSpriteAheadContentEnd_
+577: 
+578: 				_SkipSpriteAheadContentLocalAlpha_:
+579: 				{
+580: 					add		esi, eax
+581: 					sub		edx, eax
+582: 					jg		_SkipSpriteAheadContentLocalStart_
+583: 					add		esi, edx
+584: 					neg		edx
+585: 					jmp		_SkipSpriteAheadContentEnd_
+586: 				}
+587: 			}
+588: 		}
+589: 		_SkipSpriteAheadContentEnd_:
+590: 
+591: 		mov		eax, nSprSkipPerLine
+592: 		or		eax, eax
+593: 		jnz		_DrawPartLineSection_	//if (nSprSkipPerLine) goto _DrawPartLineSection_
+594: 
+595: 		//_DrawFullLineSection_:
+596: 		{
+597: 			//Ϊspriteѹе˴edxΪ0spriteѹ_DrawFullLineSection_			
+598: 			_DrawFullLineSection_Line_:
+599: 			{
+600: 				mov		edx, Clipper.width
+601: 				_DrawFullLineSection_LineLocal_:
+602: 				{
+603: 					read_alpha_2_ebx_run_length_2_eax
+604: 
+605: 					or		ebx, ebx
+606: 					jnz		_DrawFullLineSection_LineLocal_Alpha_
+607: 					add		edi, eax
+608: 					add		edi, eax
+609: 					sub		edx, eax
+610: 					jg		_DrawFullLineSection_LineLocal_
+611: 
+612: 					add		edi, nBuffNextLine
+613: 					dec		Clipper.height
+614: 					jnz		_DrawFullLineSection_Line_
+615: 					jmp		_EXIT_WAY_
+616: 				
+617: 					_DrawFullLineSection_LineLocal_Alpha_:
+618: 					{
+619: 						sub		edx, eax
+620: 						mov		ecx, eax
+621: 
+622: 						cmp		ebx, 255
+623: 						jl		_DrawFullLineSection_LineLocal_HalfAlpha_
+624: 
+625: 						//_DrawFullLineSection_LineLocal_DirectCopy_:
+626: 						{
+627: 							mov     ebx, pPalette
+628: 							_DrawFullLineSection_CopyPixel_:
+
+--- Sources/Represent/iRepresent/Image/ImageOperation.cpp:1037 ---
+1031: 	_ASSERT(pBitmap && pBuffer);
+1032: 	if (RIO_ClipCopyRect(nX, nY, nBmpWidth, nBmpHeight, nBufferWidth, nBufferHeight, &Clipper) == 0)
+1033: 		return;
+1034: 	long nBitmapOffset, nBuffNextLine;
+1035: 
+1036: 	// ƺĻ
+1037: 	__asm
+1038: 	{
+1039: 		//ebx = nPitch = nBufferWidth * 2
+1040: 		mov		ebx, nBufferWidth
+1041: 		add		ebx, ebx
+1042: 
+1043: 		//ʹediָbufferedi = (char*)pBuffer + Clipper.y * nPitch + Clipper.x * 2;
+1044: 		mov		edi, pBuffer
+1045: 		mov		eax, Clipper.y
+1046: 		mul		ebx
+1047: 		mov		edx, Clipper.x
+1048: 		add		eax, edx
+1049: 		add		eax, edx
+1050: 		add		edi, eax
+1051: 
+1052: 		//esiָͼݻƵĿʼλ
+1053: 		mov		esi, pBitmap
+1054: 		mov		eax, Clipper.top
+1055: 		mul		nBmpWidth
+1056: 		add		eax, Clipper.left
+1057: 		add		eax, eax
+1058: 		add		esi, eax
+1059: 
+1060: 		//㻺һеƫ=nPitch - Clipper.width * 2;
+1061: 		mov		edx, Clipper.width
+1062: 		add		edx, edx
+1063: 		sub		ebx, edx
+1064: 		mov		nBuffNextLine, ebx
+1065: 
+1066: 		// λͼһеƫ
+1067: 		mov		eax, nBmpWidth
+1068: 		sub		eax, Clipper.width
+1069: 		add		eax, eax
+1070: 
+1071: 		mov		ebx, Clipper.height
+1072: 		mov		edx, Clipper.width
+1073: 		mov		ecx, edi
+1074: 		sub		ecx, esi
+1075: 		test	ecx, 2
+1076: 		jz		_4BYTE_ALIGN_COPY_
+1077: 
+1078: 		//_2BYTE_ALIGN_COPY_:
+1079: 		{
+1080: 			_2BYTE_ALIGN_COPY_LINE_:
+1081: 			{
+1082: 				mov		ecx, edx
+1083: 				rep		movsw
+1084: 				add		edi, nBuffNextLine
+1085: 				add     esi, eax
+1086: 				dec		ebx
+1087: 				jne		_2BYTE_ALIGN_COPY_LINE_
+1088: 				jmp		_EXIT_WAY_
+1089: 			}
+1090: 		}
+1091: 
+1092: 		_4BYTE_ALIGN_COPY_:
+1093: 		{
+1094: 			mov		nBitmapOffset, eax
+1095: 			_4BYTE_ALIGN_COPY_LINE_:
+1096: 			{
+1097: 				mov		eax, edx
+1098: 				mov		ecx, edi
+1099: 				shr		ecx, 1
+1100: 				and		ecx, 1
+1101: 				sub		eax, ecx
+1102: 				rep		movsw
+1103: 				mov		ecx, eax
+1104: 				shr		ecx, 1
+1105: 				rep		movsd
+1106: 				adc		ecx, ecx
+1107: 				rep		movsw
+1108: 				add		edi, nBuffNextLine
+1109: 				add     esi, nBitmapOffset
+1110: 				dec		ebx
+1111: 				jne		_4BYTE_ALIGN_COPY_LINE_
+1112: 				jmp		_EXIT_WAY_
+1113: 			}
+1114: 		}
+1115: 	_EXIT_WAY_:
+1116: 	}
+1117: }
+1118: 
+1119: 
+1120: void RIO_CopySprToBuffer3LevelAlpha(void* pSpr, int nSprWidth, int nSprHeight, void* pPalette,
+1121: 					 void* pBuffer, int nBufferWidth, int nBufferHeight, int nX, int nY)
+1122: {
+1123: 	_ASSERT(pSpr && pBuffer && pPalette);
+1124: 	// Իвü
+1125: 	KRClipperInfo Clipper;	
+1126: 	if (RIO_ClipCopyRect(nX, nY, nSprWidth, nSprHeight, nBufferWidth, nBufferHeight, &Clipper) == 0)
+
+--- Sources/Represent/iRepresent/Image/ImageOperation.cpp:1136 ---
+1130: 	// pBufferָĻƫλ (ֽڼ)
+1131: 	pBuffer = (char*)pBuffer + Clipper.y * nPitch + Clipper.x * 2;
+1132: 	long nBuffNextLine = nPitch - Clipper.width * 2;// next line add
+1133: 	long nSprSkip = nSprWidth * Clipper.top + Clipper.left;
+1134: 	long nSprSkipPerLine = Clipper.left + Clipper.right;
+1135: 
+1136: 	__asm
+1137: 	{
+1138: 		//ʹediָbuffer,ʹesiָͼ,(nSprSkipͼ)
+1139: 		mov		edi, pBuffer
+1140: 		mov		esi, pSpr
+1141: 
+1142: 		//_SkipSpriteAheadContent_:
+1143: 		{
+1144: 			mov		edx, nSprSkip
+1145: 			or		edx, edx
+1146: 			jz		_SkipSpriteAheadContentEnd_
+1147: 
+1148: 			_SkipSpriteAheadContentLocalStart_:
+1149: 			{
+1150: 				read_alpha_2_ebx_run_length_2_eax
+1151: 				or		ebx, ebx
+1152: 				jnz		_SkipSpriteAheadContentLocalAlpha_
+1153: 				sub		edx, eax
+1154: 				jg		_SkipSpriteAheadContentLocalStart_
+1155: 				neg		edx
+1156: 				jmp		_SkipSpriteAheadContentEnd_
+1157: 
+1158: 				_SkipSpriteAheadContentLocalAlpha_:
+1159: 				{
+1160: 					add		esi, eax
+1161: 					sub		edx, eax
+1162: 					jg		_SkipSpriteAheadContentLocalStart_
+1163: 					add		esi, edx
+1164: 					neg		edx
+1165: 					jmp		_SkipSpriteAheadContentEnd_
+1166: 				}
+1167: 			}
+1168: 		}
+1169: 		_SkipSpriteAheadContentEnd_:
+1170: 
+1171: 		mov		eax, nSprSkipPerLine
+1172: 		or		eax, eax
+1173: 		jnz		_DrawPartLineSection_	//if (nSprSkipPerLine) goto _DrawPartLineSection_
+1174: 
+1175: 		//_DrawFullLineSection_:
+1176: 		{
+1177: 			//Ϊspriteѹе˴edxΪ0spriteѹ_DrawFullLineSection_			
+1178: 			_DrawFullLineSection_Line_:
+1179: 			{
+1180: 				mov		edx, Clipper.width
+1181: 				_DrawFullLineSection_LineLocal_:
+1182: 				{
+1183: 					read_alpha_2_ebx_run_length_2_eax
+1184: 
+1185: 					or		ebx, ebx
+1186: 					jnz		_DrawFullLineSection_LineLocal_Alpha_
+1187: 					add		edi, eax
+1188: 					add		edi, eax
+1189: 					sub		edx, eax
+1190: 					jg		_DrawFullLineSection_LineLocal_
+1191: 
+1192: 					add		edi, nBuffNextLine
+1193: 					dec		Clipper.height
+1194: 					jnz		_DrawFullLineSection_Line_
+1195: 					jmp		_EXIT_WAY_
+1196: 				
+1197: 					_DrawFullLineSection_LineLocal_Alpha_:
+1198: 					{
+1199: 						push	eax
+1200: 						mov		ecx, eax
+1201: 
+1202: 						cmp		ebx, 200
+1203: 						jl		_DrawFullLineSection_LineLocal_HalfAlpha_
+1204: 
+1205: 						//_DrawFullLineSection_LineLocal_DirectCopy_:
+1206: 						{
+1207: 							mov     ebx, pPalette
+1208: 							_DrawFullLineSection_CopyPixel_:
+1209: 							{
+1210: 								copy_pixel_use_eax
+1211: 								loop	_DrawFullLineSection_CopyPixel_
+1212: 							}
+1213: 
+1214: 							pop		eax
+1215: 							sub		edx, eax
+1216: 							jg		_DrawFullLineSection_LineLocal_
+1217: 	
+1218: 							add		edi, nBuffNextLine
+1219: 							dec		Clipper.height
+1220: 							jnz		_DrawFullLineSection_Line_
+1221: 							jmp		_EXIT_WAY_
+1222: 						}
+1223: 
+1224: 						_DrawFullLineSection_LineLocal_HalfAlpha_:
+1225: 						{
+
+================================================================================
+FILE Sources/Represent/iRepresent/Font/KFontRes.cpp (314 lines)
+
+--- Sources/Represent/iRepresent/Font/KFontRes.cpp:226 ---
+220: 	nHeight = m_nFontH;
+221: 
+222: 	//ͼݻеƫ
+223: 	TextureOffset = nTexPitch - m_nFontW * 2;
+224: 	int bEnableTextBorder = m_bEnableTextBorder;
+225: 
+226: 	__asm
+227: 	{
+228: 		//ʼ EDI ָͼ
+229: 		mov 	edi, pTexData
+230: 		//ʼ ESI ָͼ
+231: 		mov		esi, pCharImage
+232: 		//
+233: 		mov		ebx, 0xffff
+234: 
+235: 		mov		eax, bEnableTextBorder
+236: 		cmp		eax, 0
+237: 		je		without_border_start_line
+238: 
+239: 		with_border_start_line:
+240: 		{
+241: 			//
+242: 			mov		edx, nWidth
+243: 
+244: 		with_border_same_alpha_block:
+245: 			xor		eax, eax
+246: 			mov     al, [esi]
+247: 			inc     esi
+248: 			mov		ecx, eax
+249: 			and		ecx, 0x1f			//eaxΪͬalphaֵĵĸ
+250: 			sub		edx, ecx
+251: 		
+252: 			shr		eax, 5				//eax3bitΪalphaֵ
+253: 
+254: 			cmp		eax, 0
+255: 			je		with_border_store_pixel
+256: 
+257: 			cmp		eax, 7
+258: 			je		with_border_alpha_equal_7
+259: 
+260: 			mov		eax, 0xefff
+261: 			jmp		with_border_store_pixel
+262: 		
+263: 		with_border_alpha_equal_7:
+264: 			mov		eax, ebx
+265: 
+266: 		with_border_store_pixel:
+267: 			stosw
+268: 		    loop    with_border_store_pixel
+269: 
+270: 			or		edx, edx
+271: 			jg		with_border_same_alpha_block
+272: 		
+273: 			add		edi, TextureOffset
+274: 			dec		nHeight
+275: 			jg		with_border_start_line
+276: 		}
+277: 
+278: 		without_border_start_line:
+279: 		{
+280: 			//
+281: 			mov		edx, nWidth
+282: 
+283: 		without_border_same_alpha_block:
+284: 			xor		eax, eax
+285: 			mov     al, [esi]
+286: 			inc     esi
+287: 			mov		ecx, eax
+288: 			and		ecx, 0x1f			//eaxΪͬalphaֵĵĸ
+289: 			sub		edx, ecx
+290: 		
+291: 			shr		eax, 5				//eax3bitΪalphaֵ
+292: 
+293: 			cmp		eax, 7
+294: 			je		without_border_alpha_equal_7
+295: 
+296: 			xor		eax, eax
+297: 			jmp		without_border_store_pixel
+298: 		
+299: 		without_border_alpha_equal_7:
+300: 			mov		eax, ebx
+301: 
+302: 		without_border_store_pixel:
+303: 			stosw
+304: 		    loop    without_border_store_pixel
+305: 
+306: 			or		edx, edx
+307: 			jg		without_border_same_alpha_block
+308: 		
+309: 			add		edi, TextureOffset
+310: 			dec		nHeight
+311: 			jg		without_border_start_line
+312: 		}
+313: 	}
+314: }
+
+================================================================================
+FILE Sources/MultiServer/Common/KSG_EncodeDecode.cpp (80 lines)
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:40 ---
+34:     return true;
+35: }
+36: 
+37: 
+38: int KSG_DecodeEncode_ASM(size_t uSize, unsigned char *pbyBuf, unsigned *puKey)
+39: {
+40:     __asm mov eax, [uSize]
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:41 ---
+35: }
+36: 
+37: 
+38: int KSG_DecodeEncode_ASM(size_t uSize, unsigned char *pbyBuf, unsigned *puKey)
+39: {
+40:     __asm mov eax, [uSize]
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:42 ---
+36: 
+37: 
+38: int KSG_DecodeEncode_ASM(size_t uSize, unsigned char *pbyBuf, unsigned *puKey)
+39: {
+40:     __asm mov eax, [uSize]
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:43 ---
+37: 
+38: int KSG_DecodeEncode_ASM(size_t uSize, unsigned char *pbyBuf, unsigned *puKey)
+39: {
+40:     __asm mov eax, [uSize]
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:44 ---
+38: int KSG_DecodeEncode_ASM(size_t uSize, unsigned char *pbyBuf, unsigned *puKey)
+39: {
+40:     __asm mov eax, [uSize]
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:46 ---
+40:     __asm mov eax, [uSize]
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:47 ---
+41:     __asm mov esi, [puKey]
+42:     __asm mov edi, [pbyBuf]
+43:     __asm mov ecx, eax
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:50 ---
+44:     __asm mov edx, [esi]        // key
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:51 ---
+45: 
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:52 ---
+46:     __asm shr eax, 2
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:53 ---
+47:     __asm jz  Next1
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:54 ---
+48:    
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:55 ---
+49:     Loop1:
+50:     __asm mov ebx, [edi]
+51:     __asm add edi, 4
+52:     __asm xor ebx, edx
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:59 ---
+53:     __asm dec eax
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:60 ---
+54:     __asm mov [edi - 4], ebx
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:61 ---
+55:     __asm jnz Loop1
+56: 
+57: 
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:64 ---
+58:     Next1:
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:65 ---
+59:     __asm and ecx, 3
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:66 ---
+60:     __asm mov eax, edx  // Key
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:67 ---
+61:     __asm jz Next2
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:68 ---
+62: 
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:69 ---
+63:     Loop2:
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:70 ---
+64:     __asm mov bl, [edi]
+65:     __asm inc edi
+66:     __asm xor bl, al
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:73 ---
+67:     __asm shr eax, 8
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:74 ---
+68:     __asm mov [edi - 1], bl
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:75 ---
+69:     __asm dec ecx
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:76 ---
+70:     __asm jnz Loop2
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }
+
+--- Sources/MultiServer/Common/KSG_EncodeDecode.cpp:77 ---
+71:     Next2:
+72: 
+73:     __asm mov eax, edx      // NewKey = OldKey * 31 +  134775813L
+74:     __asm shl edx, 5
+75:     __asm sub edx, eax
+76:     __asm add edx, 134775813    // 08088405H
+77:     __asm mov [esi], edx
+78: 
+79:     return true;
+80: }

@@ -1,0 +1,4 @@
+/home/hatch/workspace/phong-than-offline/work/PhongThanSource/Sources/GameClient/NetConnect/NetConnectAgent.cpp:9:10: fatal error: 'objbase.h' file not found
+    9 | #include <objbase.h>
+      |          ^~~~~~~~~~~
+1 error generated.
