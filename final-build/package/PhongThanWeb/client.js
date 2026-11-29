@@ -5296,12 +5296,27 @@ var stringToUTF8Array = (str, heap, outIdx, maxBytesToWrite) => {
           var rowWords = pitchBytes >> 1;
           var words = new Uint16Array(HEAPU8.buffer, buffer, rowWords * height);
           var packed = words;
-          if (pitchBytes !== width * 2) {
-            // WebGL has no row-stride for these packed types: repack tightly.
+          if (format !== 565 || pitchBytes !== width * 2) {
+            // Repack tightly (WebGL has no row-stride for these packed
+            // types). For 555 there is a second, subtler job: the game's
+            // 555 layout keeps R in bits 14..10, G in 9..5, B in 4..0,
+            // but WebGL UNSIGNED_SHORT_5_5_5_1 expects R in bits 15..11,
+            // G in 10..6, B in 5..1 and alpha in bit 0. Uploading the raw
+            // words shifts every channel by one bit and solarises the
+            // picture (the Android Chrome bug: desktop checks used the
+            // Canvas2D path, phones take this GL path). Shift each word
+            // left by 1 and force the alpha bit opaque. 565 data matches
+            // UNSIGNED_SHORT_5_6_5 natively, so it is copied verbatim.
             packed = new Uint16Array(width * height);
             for (var y = 0; y < height; y++) {
-              packed.set(words.subarray(y * rowWords, y * rowWords + width),
-                         y * width);
+              var srcRow = y * rowWords, dstRow = y * width;
+              if (format === 565) {
+                packed.set(words.subarray(srcRow, srcRow + width), dstRow);
+              } else {
+                for (var x = 0; x < width; x++) {
+                  packed[dstRow + x] = (words[srcRow + x] << 1) | 1;
+                }
+              }
             }
           }
   

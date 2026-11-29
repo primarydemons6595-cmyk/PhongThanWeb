@@ -53,8 +53,9 @@ làm tham chiếu — xem `web-port/survey/web-emscripten-v1.md`.
   ~5.600 script Lua → `UiStart.ready`. Xem `final-build/REPORT.md` và
   `final-build/build/shot-login-final.png`.
 - **Đã boot tới màn hình đăng nhập trên điện thoại Android thật của user** qua link
-  tunnel công khai (29/11/2026, log stage Breathe.* chạy đều) — nhưng phát hiện
-  2 lỗi mobile ở mục 5(b).
+  tunnel công khai (29/11/2026, log stage Breathe.* chạy đều). Hai lỗi mobile
+  phát hiện ở lần test đó (màu sai trên WebGL + không gõ được) đã sửa và kiểm
+  chứng xong — xem mục 5(b).
 - Relay đã kiểm: WebSocket upgrade 101, whitelist chặn đúng (host lạ bị REJECT),
   gateway connect được tới Bishop khi có server nghe ở 127.0.0.1.
 - **CHƯA kiểm chứng qua được bước đăng nhập**: Bắt đầu → chọn server → danh sách
@@ -121,22 +122,38 @@ cd final-build && node server.js        # PTW_PORT=8931 mặc định, phục v�
 - **Tên file map là tiếng Trung mã GBK** — một số file GBK hiện nạp qua HTTP bị
   lỗi tên; cần chuẩn hoá mã hoá tên khi phục vụ/fetch (đây là lỗi đã biết, chưa sửa).
 
-### (b) Lỗi mobile — BẢN SỬA ĐANG DỞ tại thời điểm đóng gói
-- Triệu chứng (user test thật trên Android, 29/11 23:04): (1) hình nền đăng nhập
-  bị loang màu xanh lá/xanh ngọc/tím kiểu solarize trong khi desktop headless
-  đúng màu — nghi đường present WebGL trên điện thoại lệch ánh xạ kênh 555 so
-  với đường 2D đã kiểm chứng; (2) chạm vào ô Tài khoản/Mật khẩu **không bật được
-  bàn phím mềm Android** — cần cầu nối input ẩn (hidden input focus bridge) đưa
-  ký tự vào hàng đợi input hiện có, hoặc nút "Hiện bàn phím" trong shell.
-- Tại thời điểm đóng gói: một agent đang sửa `final-build/dist/client.html`
-  (lần sửa cuối 23:20 giờ VN 29/11; thư mục `final-build/backup-fixmobile/` là
-  backup trước khi sửa) nhưng **chưa có báo cáo hoàn thành `FIX-MOBILE.md`** —
-  coi phần sửa này là CHƯA XONG, cần kiểm tra lại diff trong dist/client.html
-  và kiểm chứng lại trên thiết bị thật trước khi tin là đã sửa.
-- Cơ chế bundle tiền nạp một file (mục 1) ĐÃ có trong dist
-  (`ptw-bundle.bin/.gz/.json` sinh 29/11) — thay cho kiểu nạp ~7.900 file lẻ
-  (~3 file/giây qua tunnel, 30–45 phút). Cần kiểm chứng lại tốc độ + tính đúng
-  đắn khi nạp qua bundle trên điện thoại.
+### (b) Lỗi mobile — ĐÃ SỬA + ĐÃ KIỂM CHỨNG (chi tiết: `final-build/FIX-MOBILE.md`)
+Hai lỗi lộ ra khi user test thật trên Android (29/11 23:04), đã sửa xong trong
+`dist/client.html` + `dist/client.js` và nguồn `web/ptweb-library.js`
+(backup trước sửa ở `final-build/backup-fixmobile/`, ảnh kiểm chứng ở
+`final-build/fix-mobile-shots/`):
+- **Màu solarize trên điện thoại:** đường present có 2 nhánh — desktop headless
+  đi nhánh Canvas2D (đúng), điện thoại có WebGL thật nên đi nhánh GL, mà nhánh
+  GL nạp pixel 555 thẳng vào texture `UNSIGNED_SHORT_5_5_5_1` (kỳ vọng kênh
+  lệch 1 bit) → mọi kênh lệch đúng 1 bit, rỉ sang nhau. Đã sửa: nhánh GL repack
+  từng word thành `(word << 1) | 1` khi format là 555. Kiểm chứng bằng so pixel
+  (PIL): RMSE của nhánh GL so với ảnh chuẩn 2D giảm từ **50,43 (trước sửa)
+  xuống 0,38 (sau sửa, lệch tối đa 2/255)** — hai nhánh cho ảnh như nhau.
+- **Không gõ được trên điện thoại:** ô `#ime` (neo bàn phím mềm) nằm ngoài
+  viewport (-9999px) nên Android Chrome từ chối mở bàn phím; canvas cướp lại
+  focus sau mousedown; không có nút gọi bàn phím. Đã sửa: `#ime` đưa vào trong
+  viewport, thêm nút **"⌨ Hiện bàn phím"**, chạm canvas thì preventDefault +
+  focus `#ime` (kể cả touchend/pointerup/dblclick), cầu nối nhập liệu viết lại
+  theo diff giá trị ô vào đúng `__ptwInputQueue` (xử lý composition tiếng Việt
+  + chống trùng keydown/input). Kiểm chứng bằng CDP (chạm mô phỏng +
+  Input.insertText): chạm ô Tài khoản → `#ime` nhận focus ✓; gõ `testweb`
+  hiện trong ô ✓; Backspace cả 2 kiểu (keydown trần và kiểu Gboard) đều xoá
+  đúng 1 ký tự ✓. Điểm duy nhất chưa xác nhận 100% là bàn phím Android *hiện
+  hình* trên máy thật của user (phụ thuộc cử chỉ chạm — đã xử lý cả 3 đường).
+- **Preload một file cũng đã hoàn thiện trong cùng vòng sửa này:** boot bằng
+  bundle ở local tới màn hình đăng nhập trong **~12 giây**; tải
+  `ptw-bundle.bin.gz` (10.014.862 B) qua tunnel Pinggy mất **8,44 giây**
+  (~1,19 MB/s) so với ~45 phút nạp lẻ trước đây; lần sau dùng cache IndexedDB
+  `phongthan-web-bundle`. Fallback nạp lẻ vẫn giữ nguyên khi gói lỗi.
+- LƯU Ý cho các lần đóng gói sau: bản trong `final-build/package/PhongThanWeb/`
+  của gói bàn giao này ĐÃ được nạp lại từ dist đã sửa (client.html/client.js/
+  client.wasm/data) — các bản zip cũ hơn (vd PhongThanWeb-Test-v1) vẫn chứa
+  bản chưa sửa, đừng dùng làm nguồn.
 
 ### (c) 88 file .spr trong update.pak dùng compression flag 17 — chưa trích được
 - Công cụ + phân tích ở `final-build/spr-flag17/` (extract_flag17.py, REPORT.md).

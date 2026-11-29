@@ -15,7 +15,7 @@ const ROOT = require('fs').existsSync(path.resolve(__dirname, 'dist', 'client.ht
   ? path.resolve(__dirname, 'dist')
   : __dirname;
 const PORT = parseInt(process.env.PTW_PORT || '8931', 10);
-const RELAY_WHITELIST = { '127.0.0.1': [5622, 6666] }; // 2026-11-29 correction (handover package): 160.30.200.169 + 125.253.114.252 are OTHER people's servers - removed; relay only to the user's local server
+const RELAY_WHITELIST = { '127.0.0.1': [5622, 6666] }; // 2026-11-29 correction (handover package): other people's servers removed; relay only to the user's local server
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

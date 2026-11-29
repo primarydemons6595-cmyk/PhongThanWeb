@@ -14,3 +14,6 @@
 [relay] tcp error connect ECONNREFUSED 127.0.0.1:5622
 [relay] REJECT 160.30.200.169 5622
 [ptweb] serving /home/hatch/workspace/phong-than-offline/web-port/final-build/dist on http://0.0.0.0:8931/client.html
+[ptweb] serving /home/hatch/workspace/phong-than-offline/web-port/final-build/dist on http://0.0.0.0:8931/client.html
+[relay] connect 127.0.0.1 5622
+[relay] tcp error connect ECONNREFUSED 127.0.0.1:5622

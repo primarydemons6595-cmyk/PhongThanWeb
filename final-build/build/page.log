@@ -55654,3 +55654,5648 @@ Can't executecode \Ui\autoexec.lua
 [err] [stage] tick enter
 [err] [stage] Breathe.enter
 [err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] UiPaint.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] UiPaint.render-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.fps-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] UiPaint.end-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] UiPaint.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.fps-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] REnd.enter
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.end-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.begin-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] UiPaint.render-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.fps-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] REnd.enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] UiPaint.end-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] UiPaint.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] UiPaint.enter
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] UiPaint.render-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.fps-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.begin-ok
+[err] [stage] REnd.enter
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.render-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] REnd.enter
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] UiPaint.end-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] REnd.enter
+[err] [stage] UiPaint.end-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] UiPaint.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] REnd.enter
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick enter
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] UiPaint.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] UiPaint.begin-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] UiPaint.render-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] UiPaint.fps-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] REnd.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.end-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] UiPaint.enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] UiPaint.render-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] UiPaint.pre-end
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] UiPaint.begin-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] UiPaint.fps-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] UiPaint.pre-end
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] REnd.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick net-done
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick core-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.res-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] UiPaint.enter
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.enter
+[err] [stage] tick enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] UiPaint.render-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] tick enter
+[err] [stage] HB.res-ok
+[err] [stage] tick net-pre
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] UiPaint.fps-ok
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] tick core-pre
+[err] [stage] tick net-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] tick core-pre
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick net-done
+[err] [stage] REnd.enter
+[err] [stage] Breathe.scene-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] tick net-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] HB.wnd-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick net-done
+[err] [stage] UiPaint.end-ok
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] tick enter
+[err] [stage] Breathe.enter
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick core-pre
+[err] [stage] HB.res-ok
+[err] [stage] Breathe.mainloop-ok
+[shell] [bundle] Bung gói: 7533 file…
+[shell] [bundle] Tiền nạp MEMFS từ gói: 7533 file xong
+[shell] onRuntimeInitialized
+[err] [stage] GameInit.begin
+[err] [ptw-loose] root='' marker='\loose_only.flag' attr=0x80 enabled=1
+[err] [ptw-loose] PtLooseOpen full='\loose_index.bin' file=0x137edc8
+[err] [stage] PAK.ready
+[err] [stage] after FindElemFile Setting.ini
+[err] [stage] CF.enter
+[err] [stage] CF.filter-created
+[err] [stage] CF.before-read nSize=41377
+[err] [stage] CF.after-read nFinal=41377
+[err] [stage] CF.line 10
+[err] [stage] CF.line 20
+[err] [stage] CF.line 30
+[err] [stage] CF.line 40
+[err] [stage] CF.line 50
+[err] [stage] CF.line 60
+[err] [stage] CF.line 70
+[err] [stage] CF.line 80
+[err] [stage] CF.line 90
+[err] [stage] CF.line 100
+[err] [stage] CF.line 110
+[err] [stage] CF.line 120
+[err] [stage] CF.line 130
+[err] [stage] CF.line 140
+[err] [stage] CF.line 150
+[err] [stage] CF.line 160
+[err] [stage] CF.line 170
+[err] [stage] CF.line 180
+[err] [stage] CF.line 190
+[err] [stage] CF.line 200
+[err] [stage] CF.line 210
+[err] [stage] CF.line 220
+[err] [stage] CF.line 230
+[err] [stage] CF.line 240
+[err] [stage] CF.line 250
+[err] [stage] CF.line 260
+[err] [stage] CF.line 270
+[err] [stage] CF.line 280
+[err] [stage] CF.line 290
+[err] [stage] CF.line 300
+[err] [stage] CF.line 310
+[err] [stage] CF.line 320
+[err] [stage] CF.line 330
+[err] [stage] CF.line 340
+[err] [stage] CF.line 350
+[err] [stage] CF.line 360
+[err] [stage] CF.line 370
+[err] [stage] CF.line 380
+[err] [stage] CF.line 390
+[err] [stage] CF.line 400
+[err] [stage] CF.line 410
+[err] [stage] CF.line 420
+[err] [stage] CF.line 430
+[err] [stage] CF.line 440
+[err] [stage] CF.line 450
+[err] [stage] CF.line 460
+[err] [stage] CF.line 470
+[err] [stage] CF.line 480
+[err] [stage] CF.line 490
+[err] [stage] CF.line 500
+[err] [stage] CF.line 510
+[err] [stage] CF.line 520
+[err] [stage] CF.line 530
+[err] [stage] CF.line 540
+[err] [stage] CF.line 550
+[err] [stage] CF.line 560
+[err] [stage] CF.line 570
+[err] [stage] CF.line 580
+[err] [stage] CF.line 590
+[err] [stage] CF.line 600
+[err] [stage] CF.line 610
+[err] [stage] CF.line 620
+[err] [stage] CF.line 630
+[err] [stage] CF.line 640
+[err] [stage] CF.line 650
+[err] [stage] CF.line 660
+[err] [stage] CF.line 670
+[err] [stage] CF.line 680
+[err] [stage] CF.line 690
+[err] [stage] CF.line 700
+[err] [stage] CF.line 710
+[err] [stage] CF.line 720
+[err] [stage] CF.line 730
+[err] [stage] CF.line 740
+[err] [stage] CF.line 750
+[err] [stage] CF.line 760
+[err] [stage] CF.line 770
+[err] [stage] CF.line 780
+[err] [stage] CF.line 790
+[err] [stage] CF.line 800
+[err] [stage] CF.line 810
+[err] [stage] CF.line 820
+[err] [stage] CF.line 830
+[err] [stage] CF.line 840
+[err] [stage] CF.line 850
+[err] [stage] CF.line 860
+[err] [stage] CF.line 870
+[err] [stage] CF.line 880
+[err] [stage] CF.line 890
+[err] [stage] CF.line 900
+[err] [stage] CF.line 910
+[err] [stage] CF.line 920
+[err] [stage] CF.line 930
+[err] [stage] CF.line 940
+[err] [stage] CF.line 950
+[err] [stage] CF.line 960
+[err] [stage] CF.line 970
+[err] [stage] CF.line 980
+[err] [stage] CF.line 990
+[err] [stage] CF.line 1000
+[err] [stage] CF.line 1010
+[err] [stage] CF.line 1020
+[err] [stage] CF.line 1030
+[err] [stage] CF.line 1040
+[err] [stage] CF.line 1050
+[err] [stage] CF.line 1060
+[err] [stage] CF.line 1070
+[err] [stage] CF.line 1080
+[err] [stage] CF.line 1090
+[err] [stage] CF.line 1100
+[err] [stage] CF.line 1110
+[err] [stage] CF.line 1120
+[err] [stage] CF.line 1130
+[err] [stage] CF.line 1140
+[err] [stage] CF.line 1150
+[err] [stage] CF.line 1160
+[err] [stage] CF.line 1170
+[err] [stage] CF.line 1180
+[err] [stage] CF.line 1190
+[err] [stage] CF.line 1200
+[err] [stage] CF.line 1210
+[err] [stage] CF.line 1220
+[err] [stage] CF.line 1230
+[err] [stage] CF.line 1240
+[err] [stage] CF.line 1250
+[err] [stage] CF.line 1260
+[err] [stage] CF.line 1270
+[err] [stage] CF.line 1280
+[err] [stage] CF.line 1290
+[err] [stage] CF.line 1300
+[err] [stage] CF.line 1310
+[err] [stage] CF.line 1320
+[err] [stage] CF.line 1330
+[err] [stage] CF.line 1340
+[err] [stage] CF.line 1350
+[err] [stage] CF.line 1360
+[err] [stage] CF.line 1370
+[err] [stage] CF.line 1380
+[err] [stage] CF.line 1390
+[err] [stage] CF.line 1400
+[err] [stage] CF.line 1410
+[err] [stage] CF.line 1420
+[err] [stage] CF.line 1430
+[err] [stage] CF.line 1440
+[err] [stage] CF.line 1450
+[err] [stage] CF.line 1460
+[err] [stage] CF.line 1470
+[err] [stage] CF.line 1480
+[err] [stage] CF.line 1490
+[err] [stage] CF.line 1500
+[err] [stage] CF.line 1510
+[err] [stage] CF.line 1520
+[err] [stage] CF.line 1530
+[err] [stage] CF.line 1540
+[err] [stage] CF.line 1550
+[err] [stage] CF.line 1560
+[err] [stage] CF.line 1570
+[err] [stage] CF.line 1580
+[err] [stage] CF.line 1590
+[err] [stage] CF.line 1600
+[err] [stage] CF.line 1610
+[err] [stage] CF.line 1620
+[err] [stage] CF.line 1630
+[err] [stage] CF.line 1640
+[err] [stage] CF.line 1650
+[err] [stage] CF.line 1660
+[err] [stage] CF.line 1670
+[err] [stage] CF.line 1680
+[err] [stage] CF.line 1690
+[err] [stage] CF.line 1700
+[err] [stage] CF.line 1710
+[err] [stage] CF.line 1720
+[err] [stage] CF.line 1730
+[err] [stage] CF.line 1740
+[err] [stage] CF.line 1750
+[err] [stage] CF.line 1760
+[err] [stage] CF.line 1770
+[err] [stage] CF.line 1780
+[err] [stage] CF.line 1790
+[err] [stage] CF.line 1800
+[err] [stage] CF.line 1810
+[err] [stage] CF.line 1820
+[err] [stage] CF.line 1830
+[err] [stage] CF.line 1840
+[err] [stage] CF.line 1850
+[err] [stage] CF.line 1860
+[err] [stage] CF.line 1870
+[err] [stage] CF.line 1880
+[err] [stage] CF.line 1890
+[err] [stage] CF.line 1900
+[err] [stage] CF.line 1910
+[err] [stage] CF.line 1920
+[err] [stage] CF.line 1930
+[err] [stage] CF.line 1940
+[err] [stage] CF.line 1950
+[err] [stage] CF.line 1960
+[err] [stage] CF.line 1970
+[err] [stage] CF.line 1980
+[err] [stage] CF.line 1990
+[err] [stage] CF.line 2000
+[err] [stage] CF.line 2010
+[err] [stage] CF.line 2020
+[err] [stage] CF.line 2030
+[err] [stage] CF.line 2040
+[err] [stage] CF.line 2050
+[err] [stage] CF.line 2060
+[err] [stage] CF.line 2070
+[err] [stage] CF.line 2080
+[err] [stage] CF.line 2090
+[err] [stage] CF.line 2100
+[err] [stage] CF.line 2110
+[err] [stage] CF.line 2120
+[err] [stage] CF.line 2130
+[err] [stage] CF.line 2140
+[err] [stage] CF.line 2150
+[err] [stage] CF.line 2160
+[err] [stage] CF.line 2170
+[err] [stage] CF.line 2180
+[err] [stage] CF.line 2190
+[err] [stage] CF.line 2200
+[err] [stage] CF.line 2210
+[err] [stage] CF.line 2220
+[err] [stage] CF.line 2230
+[err] [stage] CF.line 2240
+[err] [stage] CF.line 2250
+[err] [stage] CF.line 2260
+[err] [stage] CF.line 2270
+[err] [stage] CF.line 2280
+[err] [stage] CF.line 2290
+[err] [stage] CF.line 2300
+[err] [stage] CF.line 2310
+[err] [stage] CF.line 2320
+[err] [stage] CF.line 2330
+[err] [stage] CF.line 2340
+[err] [stage] CF.line 2350
+[err] [stage] CF.line 2360
+[err] [stage] CF.line 2370
+[err] [stage] CF.line 2380
+[err] [stage] CF.line 2390
+[err] [stage] CF.line 2400
+[err] [stage] CF.line 2410
+[err] [stage] CF.line 2420
+[err] [stage] CF.line 2430
+[err] [stage] CF.line 2440
+[err] [stage] CF.line 2450
+[err] [stage] CF.line 2460
+[err] [stage] CF.line 2470
+[err] [stage] CF.line 2480
+[err] [stage] CF.line 2490
+[err] [stage] CF.line 2500
+[err] [stage] CF.line 2510
+[err] [stage] CF.line 2520
+[err] [stage] CF.line 2530
+[err] [stage] CF.line 2540
+[err] [stage] CF.line 2550
+[err] [stage] CF.line 2560
+[err] [stage] CF.line 2570
+[err] [stage] CF.line 2580
+[err] [stage] CF.line 2590
+[err] [stage] CF.line 2600
+[err] [stage] CF.line 2610
+[err] [stage] CF.line 2620
+[err] [stage] CF.line 2630
+[err] [stage] CF.line 2640
+[err] [stage] CF.line 2650
+[err] [stage] CF.line 2660
+[err] [stage] CF.line 2670
+[err] [stage] CF.line 2680
+[err] [stage] CF.line 2690
+[err] [stage] CF.line 2700
+[err] [stage] CF.line 2710
+[err] [stage] CF.line 2720
+[err] [stage] CF.line 2730
+[err] [stage] CF.line 2740
+[err] [stage] CF.line 2750
+[err] [stage] CF.line 2760
+[err] [stage] CF.line 2770
+[err] [stage] CF.line 2780
+[err] [stage] CF.line 2790
+[err] [stage] CF.line 2800
+[err] [stage] CF.line 2810
+[err] [stage] CF.line 2820
+[err] [stage] CF.line 2830
+[err] [stage] CF.line 2840
+[err] [stage] CF.line 2850
+[err] [stage] CF.line 2860
+[err] [stage] CF.line 2870
+[err] [stage] CF.line 2880
+[err] [stage] CF.line 2890
+[err] [stage] CF.line 2900
+[err] [stage] CF.line 2910
+[err] [stage] CF.line 2920
+[err] [stage] CF.line 2930
+[err] [stage] CF.line 2940
+[err] [stage] CF.line 2960
+[err] [stage] CF.line 2950
+[err] [stage] CF.line 2970
+[err] [stage] CF.line 2980
+[err] [stage] CF.line 2990
+[err] [stage] CF.line 3000
+[err] [stage] CF.line 3010
+[err] [stage] CF.line 3020
+[err] [stage] CF.line 3030
+[err] [stage] CF.line 3040
+[err] [stage] CF.line 3050
+[err] [stage] CF.line 3060
+[err] [stage] CF.line 3070
+[err] [stage] CF.line 3080
+[err] [stage] CF.line 3090
+[err] [stage] CF.line 3100
+[err] [stage] CF.line 3110
+[err] [stage] CF.line 3120
+[err] [stage] CF.line 3130
+[err] [stage] CF.line 3140
+[err] [stage] CF.loop-done
+[err] [stage] after ChatFilter OK
+[err] [stage] after InitRepresentShell
+[err] [stage] before UiInit
+[err] [dbg] Can't open ini file : \UserData\UiCommon.ini
+[err] Invalid UTF-8 leading byte 0x000000b5 encountered when deserializing a UTF-8 string in wasm memory to a JS string!
+[err] [dbg] Can't open ini file : \Ui\ui3\��˵÷΄ז.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\UiInformation.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\UiInformation1.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\��˵÷΄ז.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\UiSelColor.ini
+[err] [stage] HB.pre-ir
+[err] [stage] HB.ir-ok
+[err] error: attempt to call global `AddCommand' (a nil value)
+[err] stack traceback:
+[err]    1:  main of string "?" at line 1
+[err] ScriptError 4:[1] () 
+Can't executecode \Ui\autoexec.lua
+[err] [dbg] Can't open ini file : \Ui\Emote.ini
+[err] [stage] UiPaint.begin
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [ptw-present] first frame 1024x768 pitch=2048 fmt=555 buf=47501288 nonzeroSamples=0
+[err] [ptw-present] GL path
+[err] [stage] UiPaint.end-ok
+[err] [stage] UiPaint.ready
+[err] [dbg] DirectSound init ok
+[err] [stage] CoreGetShell.begin
+[err] [dbg] Can't open tab file : \settings\item\MaskRes.txt
+[err] [dbg] Can not load \settings\item\MaskRes.txt
+[err] [dbg] Can't open tab file : \Settings\ThiefSkills.txt
+[err] [dbg] Can't open tab file : \settings\npcres\ȋί Ѝ.txt
+[err] [dbg] Can not load \settings\npcres\ȋί Ѝ.txt
+[err] Invalid UTF-8 leading byte 0x000000b6 encountered when deserializing a UTF-8 string in wasm memory to a JS string!
+[err] Invalid UTF-8 leading byte 0x000000b1 encountered when deserializing a UTF-8 string in wasm memory to a JS string!
+[err] [dbg] Can't open tab file : \settings\npcres\��񠺅񭮴xt
+[err] [dbg] Can't open tab file : \settings\npc\player\magic_level_exp.txt
+[err] [dbg] Can't open ini file : \settings\npc\player\stamina.ini
+[err] [stage] CoreGetShell.ready
+[err] [dbg] Can't open ini file : \UserData\UiCommon.ini
+[err] [dbg] [Gateway] connectted.
+[err] [stage] UiStart.ready
+[err] [stage] rawTick 0
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 0
+[err] [stage] NB.gotpack 0 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] rawTick 1
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 1
+[err] [stage] NB.gotpack 1 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] rawTick 2
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 2
+[err] [stage] NB.gotpack 2 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] rawTick 3
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 3
+[err] [stage] NB.gotpack 3 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.gotpack 4 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.gotpack 5 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [dbg] [Gateway] connection closed.
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[shell] [bundle] Bung gói: 7533 file…
+[shell] [bundle] Tiền nạp MEMFS từ gói: 7533 file xong
+[shell] onRuntimeInitialized
+[err] [stage] GameInit.begin
+[err] [ptw-loose] root='' marker='\loose_only.flag' attr=0x80 enabled=1
+[err] [ptw-loose] PtLooseOpen full='\loose_index.bin' file=0x137edc8
+[err] [stage] PAK.ready
+[err] [stage] after FindElemFile Setting.ini
+[err] [stage] CF.enter
+[err] [stage] CF.filter-created
+[err] [stage] CF.line 20
+[err] [stage] CF.before-read nSize=41377
+[err] [stage] CF.after-read nFinal=41377
+[err] [stage] CF.line 10
+[err] [stage] CF.line 30
+[err] [stage] CF.line 40
+[err] [stage] CF.line 50
+[err] [stage] CF.line 60
+[err] [stage] CF.line 70
+[err] [stage] CF.line 80
+[err] [stage] CF.line 90
+[err] [stage] CF.line 100
+[err] [stage] CF.line 110
+[err] [stage] CF.line 120
+[err] [stage] CF.line 130
+[err] [stage] CF.line 140
+[err] [stage] CF.line 150
+[err] [stage] CF.line 160
+[err] [stage] CF.line 170
+[err] [stage] CF.line 180
+[err] [stage] CF.line 190
+[err] [stage] CF.line 200
+[err] [stage] CF.line 210
+[err] [stage] CF.line 220
+[err] [stage] CF.line 230
+[err] [stage] CF.line 240
+[err] [stage] CF.line 250
+[err] [stage] CF.line 260
+[err] [stage] CF.line 270
+[err] [stage] CF.line 280
+[err] [stage] CF.line 290
+[err] [stage] CF.line 300
+[err] [stage] CF.line 310
+[err] [stage] CF.line 320
+[err] [stage] CF.line 330
+[err] [stage] CF.line 340
+[err] [stage] CF.line 350
+[err] [stage] CF.line 360
+[err] [stage] CF.line 370
+[err] [stage] CF.line 380
+[err] [stage] CF.line 390
+[err] [stage] CF.line 400
+[err] [stage] CF.line 410
+[err] [stage] CF.line 420
+[err] [stage] CF.line 430
+[err] [stage] CF.line 440
+[err] [stage] CF.line 450
+[err] [stage] CF.line 460
+[err] [stage] CF.line 470
+[err] [stage] CF.line 480
+[err] [stage] CF.line 490
+[err] [stage] CF.line 500
+[err] [stage] CF.line 510
+[err] [stage] CF.line 520
+[err] [stage] CF.line 530
+[err] [stage] CF.line 540
+[err] [stage] CF.line 550
+[err] [stage] CF.line 560
+[err] [stage] CF.line 570
+[err] [stage] CF.line 580
+[err] [stage] CF.line 590
+[err] [stage] CF.line 600
+[err] [stage] CF.line 610
+[err] [stage] CF.line 620
+[err] [stage] CF.line 630
+[err] [stage] CF.line 640
+[err] [stage] CF.line 650
+[err] [stage] CF.line 660
+[err] [stage] CF.line 670
+[err] [stage] CF.line 680
+[err] [stage] CF.line 690
+[err] [stage] CF.line 700
+[err] [stage] CF.line 710
+[err] [stage] CF.line 720
+[err] [stage] CF.line 730
+[err] [stage] CF.line 740
+[err] [stage] CF.line 750
+[err] [stage] CF.line 760
+[err] [stage] CF.line 770
+[err] [stage] CF.line 780
+[err] [stage] CF.line 790
+[err] [stage] CF.line 800
+[err] [stage] CF.line 810
+[err] [stage] CF.line 820
+[err] [stage] CF.line 830
+[err] [stage] CF.line 840
+[err] [stage] CF.line 850
+[err] [stage] CF.line 860
+[err] [stage] CF.line 870
+[err] [stage] CF.line 880
+[err] [stage] CF.line 890
+[err] [stage] CF.line 900
+[err] [stage] CF.line 910
+[err] [stage] CF.line 920
+[err] [stage] CF.line 930
+[err] [stage] CF.line 940
+[err] [stage] CF.line 950
+[err] [stage] CF.line 960
+[err] [stage] CF.line 970
+[err] [stage] CF.line 980
+[err] [stage] CF.line 990
+[err] [stage] CF.line 1000
+[err] [stage] CF.line 1010
+[err] [stage] CF.line 1020
+[err] [stage] CF.line 1030
+[err] [stage] CF.line 1040
+[err] [stage] CF.line 1050
+[err] [stage] CF.line 1060
+[err] [stage] CF.line 1070
+[err] [stage] CF.line 1080
+[err] [stage] CF.line 1090
+[err] [stage] CF.line 1100
+[err] [stage] CF.line 1110
+[err] [stage] CF.line 1120
+[err] [stage] CF.line 1130
+[err] [stage] CF.line 1140
+[err] [stage] CF.line 1150
+[err] [stage] CF.line 1160
+[err] [stage] CF.line 1170
+[err] [stage] CF.line 1180
+[err] [stage] CF.line 1190
+[err] [stage] CF.line 1200
+[err] [stage] CF.line 1210
+[err] [stage] CF.line 1220
+[err] [stage] CF.line 1230
+[err] [stage] CF.line 1240
+[err] [stage] CF.line 1250
+[err] [stage] CF.line 1260
+[err] [stage] CF.line 1280
+[err] [stage] CF.line 1290
+[err] [stage] CF.line 1270
+[err] [stage] CF.line 1300
+[err] [stage] CF.line 1310
+[err] [stage] CF.line 1320
+[err] [stage] CF.line 1330
+[err] [stage] CF.line 1340
+[err] [stage] CF.line 1350
+[err] [stage] CF.line 1360
+[err] [stage] CF.line 1370
+[err] [stage] CF.line 1380
+[err] [stage] CF.line 1390
+[err] [stage] CF.line 1400
+[err] [stage] CF.line 1410
+[err] [stage] CF.line 1420
+[err] [stage] CF.line 1430
+[err] [stage] CF.line 1440
+[err] [stage] CF.line 1450
+[err] [stage] CF.line 1460
+[err] [stage] CF.line 1470
+[err] [stage] CF.line 1480
+[err] [stage] CF.line 1490
+[err] [stage] CF.line 1500
+[err] [stage] CF.line 1510
+[err] [stage] CF.line 1520
+[err] [stage] CF.line 1530
+[err] [stage] CF.line 1540
+[err] [stage] CF.line 1550
+[err] [stage] CF.line 1560
+[err] [stage] CF.line 1570
+[err] [stage] CF.line 1580
+[err] [stage] CF.line 1590
+[err] [stage] CF.line 1600
+[err] [stage] CF.line 1610
+[err] [stage] CF.line 1620
+[err] [stage] CF.line 1630
+[err] [stage] CF.line 1640
+[err] [stage] CF.line 1650
+[err] [stage] CF.line 1660
+[err] [stage] CF.line 1670
+[err] [stage] CF.line 1680
+[err] [stage] CF.line 1690
+[err] [stage] CF.line 1700
+[err] [stage] CF.line 1710
+[err] [stage] CF.line 1720
+[err] [stage] CF.line 1730
+[err] [stage] CF.line 1740
+[err] [stage] CF.line 1750
+[err] [stage] CF.line 1760
+[err] [stage] CF.line 1770
+[err] [stage] CF.line 1780
+[err] [stage] CF.line 1790
+[err] [stage] CF.line 1800
+[err] [stage] CF.line 1810
+[err] [stage] CF.line 1820
+[err] [stage] CF.line 1830
+[err] [stage] CF.line 1840
+[err] [stage] CF.line 1850
+[err] [stage] CF.line 1860
+[err] [stage] CF.line 1870
+[err] [stage] CF.line 1880
+[err] [stage] CF.line 1890
+[err] [stage] CF.line 1900
+[err] [stage] CF.line 1910
+[err] [stage] CF.line 1920
+[err] [stage] CF.line 1930
+[err] [stage] CF.line 1940
+[err] [stage] CF.line 1950
+[err] [stage] CF.line 1960
+[err] [stage] CF.line 1970
+[err] [stage] CF.line 1980
+[err] [stage] CF.line 1990
+[err] [stage] CF.line 2000
+[err] [stage] CF.line 2010
+[err] [stage] CF.line 2020
+[err] [stage] CF.line 2030
+[err] [stage] CF.line 2040
+[err] [stage] CF.line 2050
+[err] [stage] CF.line 2060
+[err] [stage] CF.line 2070
+[err] [stage] CF.line 2080
+[err] [stage] CF.line 2090
+[err] [stage] CF.line 2100
+[err] [stage] CF.line 2110
+[err] [stage] CF.line 2120
+[err] [stage] CF.line 2130
+[err] [stage] CF.line 2140
+[err] [stage] CF.line 2150
+[err] [stage] CF.line 2160
+[err] [stage] CF.line 2170
+[err] [stage] CF.line 2180
+[err] [stage] CF.line 2190
+[err] [stage] CF.line 2200
+[err] [stage] CF.line 2210
+[err] [stage] CF.line 2220
+[err] [stage] CF.line 2230
+[err] [stage] CF.line 2240
+[err] [stage] CF.line 2250
+[err] [stage] CF.line 2260
+[err] [stage] CF.line 2270
+[err] [stage] CF.line 2280
+[err] [stage] CF.line 2290
+[err] [stage] CF.line 2300
+[err] [stage] CF.line 2310
+[err] [stage] CF.line 2320
+[err] [stage] CF.line 2330
+[err] [stage] CF.line 2340
+[err] [stage] CF.line 2350
+[err] [stage] CF.line 2360
+[err] [stage] CF.line 2370
+[err] [stage] CF.line 2380
+[err] [stage] CF.line 2390
+[err] [stage] CF.line 2400
+[err] [stage] CF.line 2410
+[err] [stage] CF.line 2420
+[err] [stage] CF.line 2430
+[err] [stage] CF.line 2440
+[err] [stage] CF.line 2450
+[err] [stage] CF.line 2460
+[err] [stage] CF.line 2480
+[err] [stage] CF.line 2470
+[err] [stage] CF.line 2490
+[err] [stage] CF.line 2500
+[err] [stage] CF.line 2510
+[err] [stage] CF.line 2520
+[err] [stage] CF.line 2530
+[err] [stage] CF.line 2540
+[err] [stage] CF.line 2550
+[err] [stage] CF.line 2560
+[err] [stage] CF.line 2570
+[err] [stage] CF.line 2580
+[err] [stage] CF.line 2590
+[err] [stage] CF.line 2600
+[err] [stage] CF.line 2610
+[err] [stage] CF.line 2620
+[err] [stage] CF.line 2630
+[err] [stage] CF.line 2640
+[err] [stage] CF.line 2650
+[err] [stage] CF.line 2660
+[err] [stage] CF.line 2670
+[err] [stage] CF.line 2680
+[err] [stage] CF.line 2690
+[err] [stage] CF.line 2700
+[err] [stage] CF.line 2710
+[err] [stage] CF.line 2720
+[err] [stage] CF.line 2730
+[err] [stage] CF.line 2740
+[err] [stage] CF.line 2750
+[err] [stage] CF.line 2760
+[err] [stage] CF.line 2770
+[err] [stage] CF.line 2780
+[err] [stage] CF.line 2790
+[err] [stage] CF.line 2800
+[err] [stage] CF.line 2810
+[err] [stage] CF.line 2820
+[err] [stage] CF.line 2830
+[err] [stage] CF.line 2840
+[err] [stage] CF.line 2850
+[err] [stage] CF.line 2860
+[err] [stage] CF.line 2870
+[err] [stage] CF.line 2880
+[err] [stage] CF.line 2890
+[err] [stage] CF.line 2900
+[err] [stage] CF.line 2910
+[err] [stage] CF.line 2920
+[err] [stage] CF.line 2930
+[err] [stage] CF.line 2940
+[err] [stage] CF.line 2950
+[err] [stage] CF.line 2960
+[err] [stage] CF.line 2970
+[err] [stage] CF.line 2980
+[err] [stage] CF.line 2990
+[err] [stage] CF.line 3000
+[err] [stage] CF.line 3010
+[err] [stage] CF.line 3020
+[err] [stage] CF.line 3030
+[err] [stage] CF.line 3040
+[err] [stage] CF.line 3050
+[err] [stage] CF.line 3060
+[err] [stage] CF.line 3070
+[err] [stage] CF.line 3080
+[err] [stage] CF.line 3090
+[err] [stage] CF.line 3100
+[err] [stage] CF.line 3110
+[err] [stage] CF.line 3120
+[err] [stage] CF.line 3130
+[err] [stage] CF.line 3140
+[err] [stage] CF.loop-done
+[err] [stage] after ChatFilter OK
+[err] [stage] after InitRepresentShell
+[err] [stage] before UiInit
+[err] [dbg] Can't open ini file : \UserData\UiCommon.ini
+[err] Invalid UTF-8 leading byte 0x000000b5 encountered when deserializing a UTF-8 string in wasm memory to a JS string!
+[err] [dbg] Can't open ini file : \Ui\ui3\��˵÷΄ז.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\UiInformation.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\UiInformation1.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\��˵÷΄ז.ini
+[err] [dbg] Can't open ini file : \Ui\ui3\UiSelColor.ini
+[err] [stage] HB.pre-ir
+[err] [stage] HB.ir-ok
+[err] error: attempt to call global `AddCommand' (a nil value)
+[err] stack traceback:
+[err]    1:  main of string "?" at line 1
+[err] ScriptError 4:[1] () 
+Can't executecode \Ui\autoexec.lua
+[err] [dbg] Can't open ini file : \Ui\Emote.ini
+[err] [stage] UiPaint.begin
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [ptw-present] first frame 1024x768 pitch=2048 fmt=555 buf=47501288 nonzeroSamples=0
+[err] [ptw-present] GL path
+[err] [stage] UiPaint.end-ok
+[err] [stage] UiPaint.ready
+[err] [dbg] DirectSound init ok
+[err] [stage] CoreGetShell.begin
+[err] [dbg] Can't open tab file : \settings\item\MaskRes.txt
+[err] [dbg] Can not load \settings\item\MaskRes.txt
+[err] [dbg] Can't open tab file : \Settings\ThiefSkills.txt
+[err] [dbg] Can't open tab file : \settings\npcres\ȋί Ѝ.txt
+[err] [dbg] Can not load \settings\npcres\ȋί Ѝ.txt
+[err] Invalid UTF-8 leading byte 0x000000b6 encountered when deserializing a UTF-8 string in wasm memory to a JS string!
+[err] Invalid UTF-8 leading byte 0x000000b1 encountered when deserializing a UTF-8 string in wasm memory to a JS string!
+[err] [dbg] Can't open tab file : \settings\npcres\��񠺅񭮴xt
+[err] [dbg] Can't open tab file : \settings\npc\player\magic_level_exp.txt
+[err] [dbg] Can't open ini file : \settings\npc\player\stamina.ini
+[err] [stage] CoreGetShell.ready
+[err] [dbg] Can't open ini file : \UserData\UiCommon.ini
+[err] [dbg] [Gateway] connectted.
+[err] [stage] UiStart.ready
+[err] [stage] rawTick 0
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 0
+[err] [stage] NB.gotpack 0 size=0
+[err] [stage] tick net-done
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] rawTick 1
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 1
+[err] [stage] NB.gotpack 1 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] rawTick 2
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 2
+[err] [stage] NB.gotpack 2 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] rawTick 3
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.enter 3
+[err] [stage] NB.gotpack 3 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.gotpack 4 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] NB.gotpack 5 size=0
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [dbg] [Gateway] connection closed.
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[shell] Đã đồng bộ 2 file userdata xuống IndexedDB (định kỳ)
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] UiPaint.enter
+[err] [stage] UiPaint.begin-ok
+[err] [stage] UiPaint.render-ok
+[err] [stage] UiPaint.fps-ok
+[err] [stage] UiPaint.pre-end
+[err] [stage] REnd.enter
+[err] [stage] REnd.lock-ok buf=0x2d4cfe8 pitch=2048
+[err] [stage] UiPaint.end-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
+[err] [stage] Breathe.mainloop-ok
+[err] [stage] Breathe.scene-ok
+[err] [stage] HB.wnd-ok
+[err] [stage] HB.res-ok
+[err] [stage] tick enter
+[err] [stage] tick net-pre
+[err] [stage] tick net-done
+[err] [stage] tick core-pre
+[err] [stage] Breathe.enter
+[err] [stage] Breathe.msgloop-ok
